@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Missing Years — gallery cards</title>
+<!-- SOURCE. Run `node docs/story/scripts/fill-talk.mjs` then `node docs/story/scripts/make-cards.mjs`. Numbers come from talk-keys.json. -->
+<style>
+@font-face { font-family: "Newsreader"; font-weight: 200 800; src: url(@@asset:newsreader.woff2@@) format("woff2"); }
+@font-face { font-family: "Newsreader"; font-style: italic; font-weight: 200 800; src: url(@@asset:newsreader-italic.woff2@@) format("woff2"); }
+@font-face { font-family: "Public Sans"; font-weight: 100 900; src: url(@@asset:public-sans.woff2@@) format("woff2"); }
+:root { --wall:#14110e; --wall2:#1f1b16; --paper:#f7f3ea; --soft:#d6cdbc; --muted:#a39a8b; --gap:#eab14a; --ok:#a3c8ab; --cant:#b4bdca; --seized:#e8917f; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#000; font-family:"Public Sans",system-ui,sans-serif; color:var(--paper); -webkit-font-smoothing:antialiased; }
+.card { position:relative; width:1600px; height:900px; overflow:hidden; background:radial-gradient(ellipse at 30% 20%,var(--wall2),var(--wall) 75%); padding:64px 80px; margin:0 0 20px; }
+.kick { font-size:24px; letter-spacing:.16em; text-transform:uppercase; color:var(--gap); font-weight:650; }
+.cap { font-family:"Newsreader",Georgia,serif; font-weight:500; font-size:84px; line-height:1.02; letter-spacing:-.015em; margin-top:18px; max-width:1100px; }
+.cap em { color:var(--gap); font-style:italic; }
+.sub { font-size:28px; line-height:1.35; color:var(--soft); margin-top:22px; max-width:900px; }
+.foot { position:absolute; left:80px; right:80px; bottom:34px; display:flex; justify-content:space-between; font-size:20px; color:var(--muted); letter-spacing:.04em; }
+.foot b { color:var(--paper); font-family:"Newsreader",serif; font-weight:500; font-size:24px; letter-spacing:0; }
+.shot { position:absolute; border-radius:20px; box-shadow:0 24px 60px rgba(0,0,0,.55); overflow:hidden; background:#f5f1ea; }
+.shot img { display:block; width:100%; }
+.big { font-family:"Newsreader",serif; font-weight:500; line-height:.9; color:var(--gap); letter-spacing:-.03em; }
+.strip { display:flex; gap:10px; }
+.strip i { width:84px; height:120px; border-radius:10px; background:repeating-linear-gradient(135deg,#f0dcae 0 8px,#e6c87f 8px 16px); display:block; }
+.yrs { display:flex; gap:10px; margin-top:8px; font:500 18px/1 monospace; color:var(--muted); } .yrs span { width:84px; text-align:center; }
+table { border-collapse:separate; border-spacing:0 14px; font-size:40px; width:1440px; } th { text-align:left; font-size:20px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); font-weight:600; padding:0 28px 4px 0; }
+td { padding:12px 28px 12px 0; background:rgba(255,255,255,.05); } td:first-child { padding-left:24px; border-radius:12px 0 0 12px; font-family:"Newsreader",serif; font-size:44px; } td:last-child { border-radius:0 12px 12px 0; }
+td.g { color:var(--gap); font-weight:700; } td.c { color:var(--cant); }
+.flow { display:flex; align-items:stretch; gap:18px; margin-top:90px; }
+.step { flex:1; background:rgba(255,255,255,.06); border-radius:20px; padding:34px 26px 60px; font-size:30px; line-height:1.3; color:var(--soft); }
+.step h3 { font-family:"Newsreader",serif; font-weight:500; font-size:44px; color:var(--paper); margin-bottom:10px; line-height:1.05; }
+.step small { display:block; margin-top:14px; font-size:20px; color:var(--muted); }
+.arrow { align-self:center; font-size:44px; color:var(--gap); }
+.ph { position:absolute; right:80px; top:56px; font-size:18px; letter-spacing:.14em; text-transform:uppercase; border:2px solid var(--seized); color:var(--seized); padding:8px 16px; border-radius:999px; }
+ul.lim { list-style:none; margin-top:44px; font-size:38px; line-height:1.3; color:var(--soft); max-width:1300px; } ul.lim li { padding:12px 0 12px 44px; position:relative; } ul.lim li:before { content:""; position:absolute; left:0; top:26px; width:20px; height:20px; border-radius:6px; background:var(--gap); } ul.lim b { color:var(--paper); }
+</style></head><body>
+
+<section class="card" id="c01" data-name="headline-number"><div class="kick">Missing Years</div>
+<div class="big" style="font-size:340px;margin-top:20px">{{aic_gap_pct}}%</div>
+<div class="cap" style="font-size:64px;margin-top:8px;max-width:1300px">of sampled Art Institute of Chicago works have <em>no owner on record</em> for 1933–1945.</div>
+<div class="sub" style="font-size:24px">Likely range {{aic_gap_lo}}–{{aic_gap_hi}}% · {{aic_sample_n}} random works · a gap is not proof of wrongdoing</div>
+<div style="position:absolute;right:80px;top:70px"><div class="strip" style="flex-direction:column;gap:8px"><i style="width:240px;height:36px"></i><i style="width:240px;height:36px"></i><i style="width:240px;height:36px"></i><i style="width:240px;height:36px"></i></div></div>
+<div class="foot"><b>Missing Years</b><span>missing-years.vercel.app · 1 / 12</span></div></section>
+
+<section class="card" id="c02" data-name="ask-the-museum"><div class="kick">The action</div>
+<div class="cap">See a gap? <em>Ask the museum.</em></div>
+<div class="sub">One button writes a polite email to the museum's own published provenance address. You read it and edit it. Nothing is sent by the app.</div>
+<div class="shot" style="left:80px;right:80px;top:470px;height:300px"><img src="cards/shots/ask-box.png" style="margin-top:-8px;width:112%"></div>
+<div class="foot"><b>Missing Years</b><span>missing-years.vercel.app · 2 / 12</span></div></section>
+
+<section class="card" id="c03" data-name="year-strip"><div class="kick">One real work · Cleveland Museum of Art</div>
+<div class="cap">Thirteen years. <em>Zero owners named.</em></div>
+<div class="sub">Covered Tureen on Stand. The museum's record names nobody for 1933 to 1945.</div>
+<div class="shot" style="left:120px;top:400px;width:1360px;height:410px"><img src="cards/shots/work-strip.png"></div>
+<div class="foot"><b>Missing Years</b><span>source: Cleveland Museum of Art open data · 3 / 12</span></div></section>
+
+<section class="card" id="c04" data-name="six-museums"><div class="kick">{{museum_count}} museums · {{works_in_scope}} European works before 1946</div>
+<div class="cap" style="font-size:64px">Most records are too vague to say.</div>
+<table style="margin-top:26px"><tr><th>Museum (random sample)</th><th>Has a gap</th><th>Can't tell</th></tr>
+<tr><td>Art Institute of Chicago</td><td class="g">{{aic_gap_pct}}%</td><td class="c">{{aic_cant_tell_pct}}%</td></tr>
+<tr><td>Cleveland Museum of Art</td><td class="g">{{cma_gap_pct}}%</td><td class="c">{{cma_cant_tell_pct}}%</td></tr>
+<tr><td>National Gallery of Art</td><td class="g">{{nga_gap_pct}}%</td><td class="c">{{nga_cant_tell_pct}}%</td></tr>
+<tr><td>Rijksmuseum</td><td class="g">{{rijks_gap_pct}}%</td><td class="c">{{rijks_cant_tell_pct}}%</td></tr>
+<tr><td>Princeton University Art Museum</td><td class="g">{{puam_gap_pct}}%</td><td class="c">{{puam_cant_tell_pct}}%</td></tr>
+<tr><td>Minneapolis Institute of Art</td><td class="g">{{mia_gap_pct}}%</td><td class="c">{{mia_cant_tell_pct}}%</td></tr></table>
+<div class="foot"><span>Samples are small, so the site shows ranges and does not rank museums.</span><span>4 / 12</span></div></section>
+
+<section class="card" id="c05" data-name="proof"><div class="kick">The proof</div>
+<div class="big" style="font-size:300px;margin-top:20px">{{key_gap_agree}} of {{key_gap_said}}</div>
+<div class="cap" style="font-size:60px;margin-top:6px">"has a gap" calls matched the answer key.</div>
+<div class="sub">A {{key_n}}-work key, made by a second AI reading only the written rules. It is AI and rules, <b style="color:var(--paper)">not a human expert</b>. Overall the tool matched it on {{key_agree}} of {{key_n}}: a sanity check, not an accuracy rate.</div>
+<div class="foot"><b>Missing Years</b><span>missing-years.vercel.app/method · 5 / 12</span></div></section>
+
+<section class="card" id="c06" data-name="phone"><div class="kick">Built for a phone first</div>
+<div class="cap" style="max-width:760px">Same record, <em>in your hand.</em></div>
+<div class="sub" style="max-width:700px">Year strip, the museum's own sentence and the "Ask the museum" button, all at 375 pixels wide.</div>
+<div class="shot" style="left:1000px;top:60px;width:390px;height:812px;border:10px solid #0b0907;border-radius:46px"><img src="cards/shots/phone-work.png"></div>
+<div class="foot"><b>Missing Years</b><span style="margin-right:640px">6 / 12</span></div></section>
+
+<section class="card" id="c07" data-name="how-it-works"><div class="kick">How it works</div>
+<div class="cap" style="font-size:72px">AI reads. <em>Code decides.</em></div>
+<div class="flow">
+<div class="step"><h3>1. The museum's text</h3>Open data from {{museum_count}} museums.<small>Their words, untouched</small></div><div class="arrow">→</div>
+<div class="step"><h3>2. AI lists events</h3>Owner, place, years, and the exact sentence it used.<small>Claude, through the API</small></div><div class="arrow">→</div>
+<div class="step"><h3>3. Sentence check</h3>Not found word for word in the text? The event is thrown out.<small>Plain code, no AI</small></div><div class="arrow">→</div>
+<div class="step"><h3>4. Code picks the label</h3>Same events, same answer, every time. Four labels.<small>Plus the sentence on the page</small></div></div>
+<div class="foot"><b>Missing Years</b><span>missing-years.vercel.app/method · 7 / 12</span></div></section>
+
+<section class="card" id="c08" data-name="expert"><div class="kick">What an expert told me</div>
+<div class="cap" style="font-size:72px;max-width:1350px">A provenance researcher warned me: <em>name matches can be wrong.</em></div>
+<div class="sub" style="font-size:32px;max-width:1250px">Names are common and spelled many ways. So a match is never shown as a finding. A work only gets "a person should look closer" when it also has a verified gap: {{look_n}} works.</div>
+<div class="big" style="position:absolute;left:80px;top:560px;font-size:200px">{{look_n}}</div><div class="sub" style="position:absolute;left:300px;top:610px;font-size:34px;max-width:900px">works get the flag. Each needs a person to confirm.</div>
+<div class="foot"><span>Paraphrased from an email. No name: permission to quote was asked and not given.</span><span>8 / 12</span></div></section>
+
+<section class="card" id="c09" data-name="explore"><div class="kick">Explore</div>
+<div class="cap" style="font-size:68px;max-width:1300px">Every museum, every year, <em>one picture.</em></div>
+<div class="shot" style="left:80px;right:80px;top:290px;height:490px"><img src="cards/shots/explore-grid.png" style="margin-top:-170px"></div>
+<div class="foot"><b>Missing Years</b><span style="text-shadow:0 0 6px #000">missing-years.vercel.app/explore · 9 / 12</span></div></section>
+
+<section class="card" id="c10" data-name="lens"><div class="kick">Chrome extension</div>
+<div class="cap" style="font-size:72px;max-width:800px">The year strip, on the museum's <em>own page.</em></div>
+<div class="sub" style="max-width:720px">Open an object page at the Art Institute, Cleveland or the National Gallery. A small panel shows the 1933–1945 strip and the museum's own line. It reads only the page address, so nothing about you leaves your browser.</div>
+<div class="shot" style="left:1010px;top:24px;width:500px;height:800px"><img src="cards/shots/lens-panel.png"></div>
+<div class="foot"><span>Real extension on a saved Art Institute page (Sunset, artworks/61608). A gap is not proof of wrongdoing.</span><span>10 / 12</span></div></section>
+
+<section class="card" id="c11" data-name="data"><div class="kick">Open data</div>
+<div class="cap">Take the data. <em>Cite it.</em></div>
+<div class="sub">All {{works_in_scope}} works, every label, a codebook and a short method paper. Every number on the site comes from this data, with its source and date.</div>
+<div class="shot" style="left:80px;right:80px;top:450px;height:330px"><img src="cards/shots/data.png" style="margin-top:-80px"></div>
+<div class="foot"><b>Missing Years</b><span style="text-shadow:0 0 6px #000">missing-years.vercel.app/data · 11 / 12</span></div></section>
+
+<section class="card" id="c12" data-name="limits"><div class="kick">What it can't do</div>
+<div class="cap" style="font-size:72px">Honest about the limits.</div>
+<ul class="lim">
+<li><b>A gap is not proof of wrongdoing.</b> It means no record of who owned the work has been published.</li>
+<li><b>The AI has read {{ai_checked_total}}</b> of {{works_in_scope}} works so far, mostly random samples.</li>
+<li><b>Most records are "can't tell"</b> ({{aic_cant_tell_pct}}% at Chicago). I show that instead of guessing.</li>
+<li><b>The answer key is AI plus rules</b>, not a human expert. No expert has checked my labels yet.</li></ul>
+<div class="foot"><b>Missing Years</b><span>missing-years.vercel.app/about · 12 / 12</span></div></section>
+
+<section class="card vid" id="v-end" data-name="end-card"><div class="kick" style="text-align:center;margin-top:150px">InnovArt 2027</div>
+<div class="cap" style="text-align:center;margin:20px auto 0;font-size:150px;max-width:1400px">Missing <em>Years</em></div>
+<div class="sub" style="text-align:center;margin:30px auto 0;font-size:36px;max-width:1100px">Museum ownership records for 1933–1945, read year by year. A gap is not proof of wrongdoing.</div>
+<div style="display:flex;justify-content:center;margin-top:60px"><div style="background:var(--gap);color:#14110e;font-weight:700;font-size:44px;padding:20px 48px;border-radius:999px">missing-years.vercel.app</div></div>
+<div class="foot" style="justify-content:center"><span>Made by Vedhanth · Built with Claude Code · Data from six museums' open data</span></div></section>
+
+<section class="card vid" id="v-thumb" data-name="thumbnail"><div class="kick">Missing Years · demo video</div>
+<div class="big" style="font-size:400px;margin-top:50px">{{aic_gap_pct}}%</div>
+<div class="cap" style="font-size:92px;max-width:1440px;margin-top:40px">of sampled Chicago artworks have <em>no owner on record</em> for 1933–45</div>
+<div class="strip" style="position:absolute;right:80px;top:70px;flex-direction:column;gap:10px"><i style="width:260px;height:50px"></i><i style="width:260px;height:50px"></i><i style="width:260px;height:50px"></i></div></section>
+</body></html>

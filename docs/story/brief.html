@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Missing Years brief</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="" />
+  <style>body{font:10.2pt/1.38 Georgia,'Times New Roman',serif;color:#1c1a17;max-width:7.3in;margin:0 auto}
+  h1.title{font-size:19pt;margin:0 0 4pt}h2{font:600 11.5pt system-ui,sans-serif;margin:10pt 0 3pt;color:#7a5a12}
+  p,li{margin:3pt 0}table{border-collapse:collapse;width:100%;font-size:9.2pt;margin:4pt 0}th,td{padding:3pt 6pt;text-align:left;background:#f6f2e9;border-bottom:3px solid #fff}
+  th{background:#e9e1cf}ol,ul{padding-left:18pt;margin:3pt 0}a{color:inherit}</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Missing Years — a research brief</h1>
+</header>
+<p><strong>Missing Years: which museum ownership histories leave
+1933–1945 unaccounted for?</strong> Vedhanth · high-school student ·
+vmellamputi3@gmail.com · InnovArt 2027 · numbers computed 2026-12-19</p>
+<h2 id="question">Question</h2>
+<p>Museums publish who owned each artwork, but as free text. For
+European works made before 1946, how many ownership histories say who
+held the work in each year of 1933–1945, how many leave years with no
+named owner, and how many are too vague to tell? A gap is
+<strong>not</strong> evidence of wrongdoing; it means no owner is
+recorded for those years in the museum’s published text.</p>
+<h2 id="data">Data</h2>
+<p>Open data from six museums: the Art Institute of Chicago (AIC),
+Cleveland Museum of Art (CMA), National Gallery of Art (NGA),
+Rijksmuseum (Rijks), Princeton University Art Museum (Princeton) and
+Minneapolis Institute of Art (Mia): <strong>72,352</strong> works that
+look European, made before 1946, with provenance text. Works the museum
+itself held through all of 1933–45 are set aside. Owner names are
+compared with the public ERR Jeu de Paume database and the 1946 ALIU
+red-flag list. No scraping; official data and APIs only.</p>
+<h2 id="method">Method</h2>
+<ol type="1">
+<li><strong>Read.</strong> An AI (Claude) lists ownership events and
+must quote the exact sentence; an event whose sentence is not
+word-for-word in the text is dropped (0 dropped in the check set).</li>
+<li><strong>Decide.</strong> Plain code (not the AI) places owners on a
+1933–1945 timeline and assigns one of four labels: <em>Fully
+documented</em>, <em>Has a gap</em>, <em>Mentions seizure or forced
+sale</em> (only when the museum’s text says so), <em>Can’t tell</em>.
+Written rules: LABEL-RULES.</li>
+<li><strong>Second reader.</strong> A separate rule-based parser, with
+no AI, labels the same works. Rules and prompt were frozen before the
+held-out test.</li>
+<li><strong>Samples.</strong> Random samples of works made 1500–1945 per
+museum, so percentages describe each collection and carry 95% (Wilson)
+ranges. The AI has read 18,039 works; the rest have only the unverified
+rule label and are not reported as findings.</li>
+</ol>
+<h2 id="validation">Validation</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Check</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Held-out, both readers, 60 random works</td>
+<td>same label on 93%; where either gave a definite label, 12 of 16</td>
+</tr>
+<tr>
+<td>Answer key, 60 works (blind AI re-labelling, each disagreement
+re-checked by a second, careful AI review (not a person))</td>
+<td>product matched 58 of 60 (96.7%; the 60 were picked to include every
+label, so this is a sanity check, not an accuracy rate)</td>
+</tr>
+<tr>
+<td>Answer key, “Has a gap” calls only</td>
+<td>14 of 16 right; gap years identical in 13 of 13 when both said
+gap</td>
+</tr>
+</tbody>
+</table>
+<p>The key is <strong>AI plus rules, not a human expert</strong>, and
+gaps were over-sampled, so it is a per-label check, not a population
+rate; a simple-random-sample range does not apply.</p>
+<h2 id="findings">Findings</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Sample (population)</th>
+<th>Has a gap</th>
+<th>95% range</th>
+<th>Can’t tell</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AIC</td>
+<td>450 (5,797)</td>
+<td>11.3%</td>
+<td>8.7–14.6%</td>
+<td>73%</td>
+</tr>
+<tr>
+<td>CMA</td>
+<td>300 (9,295)</td>
+<td>4.3%</td>
+<td>2.5–7.3%</td>
+<td>90%</td>
+</tr>
+<tr>
+<td>NGA</td>
+<td>300 (30,402)</td>
+<td>2.7%</td>
+<td>1.4–5.2%</td>
+<td>83%</td>
+</tr>
+<tr>
+<td>Rijks</td>
+<td>300 (1,074)</td>
+<td>2.0%</td>
+<td>0.9–4.3%</td>
+<td>62%</td>
+</tr>
+<tr>
+<td>Princeton</td>
+<td>300 (3,962)</td>
+<td>2.0%</td>
+<td>0.9–4.3%</td>
+<td>85%</td>
+</tr>
+<tr>
+<td>Mia</td>
+<td>300 (4,220)</td>
+<td>2.3%</td>
+<td>1.1–4.7%</td>
+<td>94%</td>
+</tr>
+</tbody>
+</table>
+<ol type="1">
+<li><strong>Most texts are too vague to tell</strong> (73% at AIC, 90%
+CMA, 83% NGA; 62% Rijks, 85% Princeton, 94% Mia).</li>
+<li><strong>Gap rates differ in these samples.</strong> AIC’s range
+(8.7–14.6%) is above the other five; the other five overlap each other,
+and the three newest rows are small samples with wide ranges. These are
+rates over all works, so they depend on how much each museum writes
+down; they are not a ranking of museums. About 1 in 8 gap calls was
+wrong in my key, so read them as upper bounds.</li>
+<li><strong>A museum’s own Nazi-era flag does not predict a
+gap.</strong> All 463 CMA-flagged works were checked: 20 (4.3%,
+2.8–6.6%) have a gap or seizure line, against 13 of 290 (4.5%, 2.6–7.5%)
+unflagged random works. No difference in gap rate is detectable. Flagged
+works are more often fully documented (13% vs 5%), which fits
+<em>researched</em>, not <em>gap</em>.</li>
+<li><strong>Princeton’s own Nazi-era list (689 works in scope, read in
+full by the AI):</strong> 17 (2.5%, 1.5–3.9%) have a gap or seizure line
+and 93% are “can’t tell”. The museum’s API does not explain what its two
+list names mean, so a listing is not a finding.</li>
+</ol>
+<p>Seizure or forced sale appears in 34 works, each with the museum’s
+own words. The ERR list names victims, dealers and others alike, so a
+match does not say which way it cuts. Of 3,108 works with an owner name
+on the lists, only 6 works also have a verified gap (of 103 verified
+gaps); these are marked “a person should look closer”, never as a
+finding.</p>
+<h2 id="limits">Limits</h2>
+<ul>
+<li>The answer key is not a human expert key and has only 60 works. A
+human check on the “has a gap” calls is the most useful next step.</li>
+<li>A known parser error: the seller in “purchased from X” is dropped,
+producing some false gaps (16 gap calls checked, 2 wrong). Rules were
+not changed after the held-out test.</li>
+<li>Name matches are exact-string matches against lists; common names
+and spellings give false matches. Every one needs a person and the
+underlying records.</li>
+<li>Only 18,039 of 72,352 works have a verified label. The only per-work
+museum lists I could use are Cleveland’s and Princeton’s (NGA blocked
+automated access; AIC has none).</li>
+<li>Rijks, Princeton and Mia have 300-work samples each, so their ranges
+are wide. For Rijks two reader misses (loans; the museum’s own
+missing-link marks) were fixed after a second, careful AI review (not a
+person); those fixes are kept in a separate file. No person has checked
+the labels yet. Mia dates are read from free text (“19th century”
+becomes 1800–1899).</li>
+<li>Princeton’s data has no stated licence; I used it as its API
+documentation invites, and I have not yet asked the museum to confirm.
+Princeton’s and the National Gallery’s web links are unchecked by me
+(blocked to automated access).</li>
+<li>Samples cover works made 1500–1945; different eras or museums may
+differ. No finite-population correction, so ranges are slightly
+wide.</li>
+</ul>
+<h2 id="open-questions-i-would-like-help-with">Open questions I would
+like help with</h2>
+<ol type="1">
+<li>How should a human-checked answer key be built so it is useful to
+provenance researchers (sample, labels, agreement between
+reviewers)?</li>
+<li>Are the four labels and the unknown-start rule the right ones for
+provenance work? What would you change?</li>
+<li>Which gap patterns are most worth a researcher’s time: by year,
+owner type, object type or country?</li>
+<li>How should name matching against persecution lists be reported so it
+informs without implying more than it shows?</li>
+</ol>
+<h2 id="data-and-contact">Data and contact</h2>
+<p>The labels, quotes and code are free to use; the museums’ underlying
+data is open (CC0 for five of the six; Princeton’s has no stated
+licence). Ask and I will send the files and a codebook, and I am happy
+to run checks on works you choose. Contact:
+<strong>vmellamputi3@gmail.com</strong>. Code:
+github.com/Vedu-2011/missing-years-research.</p>
+</body>
+</html>

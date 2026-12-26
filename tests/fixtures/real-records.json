@@ -1,0 +1,781 @@
+[
+ {
+  "raw": {
+   "id": "aic-100226",
+   "museum": "AIC",
+   "museumId": "100226",
+   "title": "Daisies",
+   "artist": "Henri Matisse",
+   "placeOfOrigin": "France",
+   "dateDisplay": "1939",
+   "dateStart": 1939,
+   "museumUrl": "https://www.artic.edu/artworks/100226",
+   "license": "CC0",
+   "provenanceText": "Paul Rosenberg (1881–1959), Paris and Bordeaux [Cultural Plunder by the Einsatzstab Reichsleiter Rosenberg: Database of Art Objects at the Jeu de Paume, Paul Rosenberg Collection, ERR inventory no. PR 25; photocopy in curatorial object file]. Confiscated by the Einsatzstab Reichsleiter Rosenberg (ERR), German Embassy, Paris [ERR inventory card mentioned above]. Transferred to the Musée du Louvre, Paris, Nov. 1940 [ERR database mentioned above]; transferred to the Jeu de Paume, Paris, from Sep. 5, 1941 [ERR inventory card mentioned above]. Restituted to Paul Rosenberg, New York, by Nov. 1, 1945 [Edsel and Witter 2009; email from Nicholas Smith, Victoria and Albert Museum Archive, Aug. 18, 2011; photocopy in curatorial object file]; sold to Helen Pauling Donnelley (1896–1984), Chicago and Sausalito, CA, by Feb. 15, 1952 [Letters from Paul Rosenberg & Co. to Mrs. H. P. Donnelley, Feb. 15 and Feb. 26, 1952, Museum of Modern Art Archives, Paul Rosenberg Archives, II.H.7, copies in curatorial object file]; given to the Art Institute of Chicago, Apr. 18, 1983."
+  },
+  "label": {
+   "museum": "AIC",
+   "label": "Mentions seizure or forced sale",
+   "status": "ai_checked",
+   "rule_label": "Mentions seizure or forced sale",
+   "whole_window": false,
+   "how": "rule and AI agree",
+   "ai_label": "Mentions seizure or forced sale",
+   "gap_years": [],
+   "quote": "Paul Rosenberg (1881–1959), Paris and Bordeaux [Cultural Plunder by the Einsatzstab Reichsleiter Rosenberg: Database of Art Objects at the Jeu de Paume, Paul Rosenberg Collection, ERR inventory no. PR 25; photocopy in curatorial object file]."
+  }
+ },
+ {
+  "raw": {
+   "id": "aic-100264",
+   "museum": "AIC",
+   "museumId": "100264",
+   "title": "Hercules and the Hydra of Lerna",
+   "artist": "Gustave Moreau",
+   "placeOfOrigin": "France",
+   "dateDisplay": "c. 1876",
+   "dateStart": 1866,
+   "museumUrl": "https://www.artic.edu/artworks/100264",
+   "license": "CC0",
+   "provenanceText": "Gustave Duruflé (1834–1909), Paris [invoice and Mathieu 1976].  Georges Wildenstein (1892–1963), Paris; confiscated by the Einsatzstab Reichsleiter Rosenberg (E.R.R.), before January 15, 1943 [January 15, 1943 is the date the drawing was entered into the E.R.R.’s records at the Jeu de Paume Museum in Paris; see ERR card W162]; recovered by the American Forces’ Monuments, Fine Arts, and Archives Service (M.F.A.A.) and processed at the Munich Central Art Collecting Point, June 27, 1945 [Central Collecting Point card]; repatriated to France, October 10, 1946 and restituted to Georges Wildenstein (date unknown) [Central Collecting Point card; Cultural Plunder by the Einsatzstab Reichsleiter Rosenberg: Database of Art Objects at the Jeu de Paume (on-line)]; by descent to his son, Daniel Wildenstein (1917–2001), 1963–at least 1976 [Mathieu, 1976].  Sold by Galerie Claude Bernard, Paris, to the Art Institute, 1983."
+  },
+  "label": {
+   "museum": "AIC",
+   "label": "Mentions seizure or forced sale",
+   "status": "ai_checked",
+   "rule_label": "Mentions seizure or forced sale",
+   "whole_window": false,
+   "how": "rule and AI agree",
+   "ai_label": "Mentions seizure or forced sale",
+   "gap_years": [],
+   "quote": "confiscated by the Einsatzstab Reichsleiter Rosenberg (E.R.R.), before January 15, 1943 [January 15, 1943 is the date the drawing was entered into the E.R.R.’s records at the Jeu de Paume Museum in Paris; see ERR card W162]"
+  }
+ },
+ {
+  "raw": {
+   "id": "aic-10040",
+   "museum": "AIC",
+   "museumId": "10040",
+   "title": "Denarius (Coin) Portraying Emperor Caracalla",
+   "artist": "Ancient Roman",
+   "placeOfOrigin": "Roman Empire",
+   "dateDisplay": "213",
+   "dateStart": 213,
+   "museumUrl": "https://www.artic.edu/artworks/10040",
+   "license": "CC0",
+   "provenanceText": "Mrs. William Nelson (Helen T.) Pelouze (1866-1953), Chicago; given to the Art Institute of Chicago, 1923."
+  },
+  "label": {
+   "museum": "AIC",
+   "label": "Fully documented",
+   "status": "ai_checked",
+   "rule_label": "Fully documented",
+   "whole_window": true,
+   "how": "rule and AI agree",
+   "ai_label": "Fully documented",
+   "gap_years": []
+  }
+ },
+ {
+  "raw": {
+   "id": "aic-10062",
+   "museum": "AIC",
+   "museumId": "10062",
+   "title": "Antoninianus (Coin) Portraying Mariniana",
+   "artist": "Ancient Roman",
+   "placeOfOrigin": "Rome",
+   "dateDisplay": "254",
+   "dateStart": 254,
+   "museumUrl": "https://www.artic.edu/artworks/10062",
+   "license": "CC0",
+   "provenanceText": "Mrs. William Nelson (Helen T.) Pelouze (1866-1953), Chicago; given to the Art Institute of Chicago, 1923."
+  },
+  "label": {
+   "museum": "AIC",
+   "label": "Fully documented",
+   "status": "ai_checked",
+   "rule_label": "Fully documented",
+   "whole_window": true,
+   "how": "rule and AI agree",
+   "ai_label": "Fully documented",
+   "gap_years": []
+  }
+ },
+ {
+  "raw": {
+   "id": "aic-101077",
+   "museum": "AIC",
+   "museumId": "101077",
+   "title": "Adam and Eve in Paradise",
+   "artist": "Francesco Solimena",
+   "placeOfOrigin": "Italy",
+   "dateDisplay": "c. 1700",
+   "dateStart": 1695,
+   "museumUrl": "https://www.artic.edu/artworks/101077",
+   "license": "CC0",
+   "provenanceText": "Paolo B. and Giuliana Trambusti, Kalamazoo, Michigan, by 1983; given to Art Institute, 1983."
+  },
+  "label": {
+   "museum": "AIC",
+   "label": "Can't tell",
+   "status": "ai_checked",
+   "rule_label": "Can't tell",
+   "whole_window": false,
+   "how": "rule and AI agree",
+   "ai_label": "Can't tell",
+   "gap_years": []
+  }
+ },
+ {
+  "raw": {
+   "id": "aic-109478",
+   "museum": "AIC",
+   "museumId": "109478",
+   "title": "Bust of Pierre François Leonard Fontaine",
+   "artist": "Louis Messidor Lebon Petitot",
+   "placeOfOrigin": "France",
+   "dateDisplay": "1839",
+   "dateStart": 1839,
+   "museumUrl": "https://www.artic.edu/artworks/109478",
+   "license": "CC0",
+   "provenanceText": "Galerie Martel Greiner, Paris, before 1988 [according to Robert Kashey, Director, Shepherd Gallery, telephone conversation, March 4, 2003, notes in curatorial file]; sold to Robert Kashey, Shepherd Gallery, New York, 1988; sold to the Art Institute, 1988."
+  },
+  "label": {
+   "museum": "AIC",
+   "label": "Can't tell",
+   "status": "ai_checked",
+   "rule_label": "Can't tell",
+   "whole_window": false,
+   "how": "rule and AI agree",
+   "ai_label": "Can't tell",
+   "gap_years": []
+  }
+ },
+ {
+  "raw": {
+   "id": "aic-109819",
+   "museum": "AIC",
+   "museumId": "109819",
+   "title": "Lozenge Composition with Yellow, Black, Blue, Red, and Gray",
+   "artist": "Piet Mondrian",
+   "placeOfOrigin": "Netherlands",
+   "dateDisplay": "1921",
+   "dateStart": 1921,
+   "museumUrl": "https://www.artic.edu/artworks/109819",
+   "license": "CC0",
+   "provenanceText": "The artist, Paris; consigned to Léonce Rosenberg (1879–1947), Paris (Galerie de L’Effort Moderne), Nov. 1921; sold to Jakob van Domselaer (1890–1960) and Maaike von Domselaer-Middelkoop (1892–1978), Bergen, The Netherlands, Oct. 1922 [Paris 2010]; sold to John Rädecker (1885-1956), Groet, The Netherlands, by 1945 and until c. 1948 [Joosten 1998]. John L. Senior, Jr. (1916–1982), New York, by 1949 [this and the two following according to letter from Sidney Janis Gallery, Apr. 9, 1979, in curatorial object file]; sold to Sidney Janis Gallery, New York, probably after 1951; sold to Edgar Kaufmann, Jr. (1910–1989), New York, by 1957; given to the Art Institute, Nov. 7, 1957."
+  },
+  "label": {
+   "museum": "AIC",
+   "label": "Can't tell",
+   "status": "ai_checked",
+   "rule_label": "Can't tell",
+   "whole_window": false,
+   "how": "rule and AI agree",
+   "ai_label": "Can't tell",
+   "gap_years": []
+  }
+ },
+ {
+  "raw": {
+   "id": "aic-110456",
+   "museum": "AIC",
+   "museumId": "110456",
+   "title": "Fragment (Dress Fabric)",
+   "artist": null,
+   "placeOfOrigin": "France",
+   "dateDisplay": "18th century",
+   "dateStart": 1701,
+   "museumUrl": "https://www.artic.edu/artworks/110456",
+   "license": "CC0",
+   "provenanceText": "Field Museum of Natural History [The Field Museum], Chicago, by 1907 [note in Ledger Book, 1900–1913, 229; memo R5771, May 1935; copy in curatorial object file]; sold to the Art Institute of Chicago, 1907."
+  },
+  "label": {
+   "museum": "AIC",
+   "label": "Fully documented",
+   "status": "ai_checked",
+   "rule_label": "Fully documented",
+   "whole_window": true,
+   "how": "rule and AI agree",
+   "ai_label": "Fully documented",
+   "gap_years": []
+  }
+ },
+ {
+  "raw": {
+   "id": "aic-100738",
+   "museum": "AIC",
+   "museumId": "100738",
+   "title": "Man's Cap",
+   "artist": null,
+   "placeOfOrigin": "England",
+   "dateDisplay": "1601/25",
+   "dateStart": 1601,
+   "museumUrl": "https://www.artic.edu/artworks/100738",
+   "license": "CC0",
+   "provenanceText": "Mayorcas, Ltd., London, by Nov. 7, 1983 [invoice, Nov. 22, 1983; inventory no. 3801; incoming receipt RX14336, Nov. 7, 1983; copy in curatorial object file]; sold to the Art Institute of Chicago, 1983."
+  },
+  "label": {
+   "museum": "AIC",
+   "label": null,
+   "status": "rule_only_unverified",
+   "rule_label": "Can't tell",
+   "whole_window": false
+  }
+ },
+ {
+  "raw": {
+   "id": "aic-10001",
+   "museum": "AIC",
+   "museumId": "10001",
+   "title": "Denarius (Coin) Portraying Emperor Vitellius",
+   "artist": "Ancient Roman",
+   "placeOfOrigin": "Roman Empire",
+   "dateDisplay": "69 (late April-December)",
+   "dateStart": 69,
+   "museumUrl": "https://www.artic.edu/artworks/10001",
+   "license": "CC0",
+   "provenanceText": "Mrs. William Nelson (Helen T.) Pelouze (1866-1953), Chicago; given to the Art Institute of Chicago, 1923."
+  },
+  "label": {
+   "museum": "AIC",
+   "label": null,
+   "status": "rule_only_unverified",
+   "rule_label": "Fully documented",
+   "whole_window": true
+  }
+ },
+ {
+  "raw": {
+   "id": "aic-100026",
+   "museum": "AIC",
+   "museumId": "100026",
+   "title": "Studies of Pierre Renoir; His Mother, Aline Charigot; Nudes; and Landscape",
+   "artist": "Pierre-Auguste Renoir",
+   "placeOfOrigin": "France",
+   "dateDisplay": "1885–86",
+   "dateStart": 1885,
+   "museumUrl": "https://www.artic.edu/artworks/100026",
+   "license": "CC0",
+   "provenanceText": "Probably Dr. Prat, Renoir’s physician at Cagnes [according to New York 1958].  Mr. and Mrs. Lazarus Phillips, Montreal, bought through John Rewald in Paris in France in October 1958 [according to Ivan E. Phillips’ letter of April 27, 1982, in curatorial file]; by descent to the Phillips family, Montreal; given to the Art Institute, 1983."
+  },
+  "label": {
+   "museum": "AIC",
+   "label": null,
+   "status": "rule_only_unverified",
+   "rule_label": "Can't tell",
+   "whole_window": false
+  }
+ },
+ {
+  "raw": {
+   "id": "cma-124245",
+   "museum": "CMA",
+   "museumId": "124245",
+   "title": "La Vie",
+   "artist": "Pablo Picasso",
+   "placeOfOrigin": "Spain",
+   "dateDisplay": "1903",
+   "dateStart": 1903,
+   "museumUrl": "https://clevelandart.org/art/1945.24",
+   "license": "Copyrighted",
+   "provenanceText": "1904: Sebastià Junyent [1865-1908], Barcelona, Spain (acquired from Picasso along with The Old Jews in 1904 for 500 pesetas)\n(Ambroise Vollard, Paris, France)\n1926: (Justin K. Thannhauser [1892-1976], Munich/Berlin/Lucerne, acquired by 1926)\n1931: (Reid & Lefevre, London, United Kingdom, by 1931, shared with Thannhauser)\n1932: (Etienne Bignou, Paris,France, by 1932, shared with Thannhauser and Reid & Lefevre)\n1937: Rhode Island School of Design, Providence, RI, 1937\n1944: (Theodore Schempp [1904-1988], New York, NY,1944)\n1944-1945: (Jacques Seligmann and Company, New York, NY,1944)\n1945: (Jacques Seligmann and Company, New York, NY, 1945 sold to the Cleveland Museum of Art)\n1945-: The Cleveland Museum of Art, Cleveland, OH"
+  },
+  "label": {
+   "museum": "CMA",
+   "label": "Fully documented",
+   "status": "ai_checked",
+   "rule_label": "Fully documented",
+   "whole_window": false,
+   "how": "rule and AI agree",
+   "ai_label": "Fully documented",
+   "gap_years": []
+  }
+ },
+ {
+  "raw": {
+   "id": "cma-135382",
+   "museum": "CMA",
+   "museumId": "135382",
+   "title": "The Red Kerchief",
+   "artist": "Claude Monet",
+   "placeOfOrigin": "France",
+   "dateDisplay": "c. 1868–73",
+   "dateStart": 1868,
+   "museumUrl": "https://clevelandart.org/art/1958.39",
+   "license": "CC0",
+   "provenanceText": "1931-1939: Michel Monet [1878-1966] Giverny, France, bequeathed from the artist's estate to his son, 1931\n1939-1948: Edouard Molyneux [1891-1974] Paris, France, 1939\n1948: (Carroll Carstairs Gallery, New York, NY, September 16, 1948, sold to Leonard C. Hanna, Jr.)\n1948-1958: Leonard C. Hanna, Jr. [1889-1958], Cleveland, OH, bequeathed to the Cleveland Museum of Art\n1958-: The Cleveland Museum of Art, Cleveland, OH"
+  },
+  "label": {
+   "museum": "CMA",
+   "label": "Fully documented",
+   "status": "ai_checked",
+   "rule_label": "Fully documented",
+   "whole_window": false,
+   "how": "rule and AI agree",
+   "ai_label": "Fully documented",
+   "gap_years": []
+  }
+ },
+ {
+  "raw": {
+   "id": "cma-128391",
+   "museum": "CMA",
+   "museumId": "128391",
+   "title": "Portrait of a Family Playing Music",
+   "artist": "Pieter de Hooch",
+   "placeOfOrigin": "Netherlands",
+   "dateDisplay": "1663",
+   "dateStart": 1663,
+   "museumUrl": "https://clevelandart.org/art/1951.355",
+   "license": "CC0",
+   "provenanceText": "James A. Stuart-Wortley-Mackenzie, First Baron Wharncliffe (1776-1845), 1833;\nJohn Smith, London;\nWilliam Theobald, London, 1842 (sale: Christies’s, London, May 10, 1851, no. 76);\nprivate collection, Yorkshire;\nE. E. Cook, Bath;\n[Scott & Fowles, New York], sold to the Cleveland Museum of Art, 1951."
+  },
+  "label": {
+   "museum": "CMA",
+   "label": "Can't tell",
+   "status": "ai_checked",
+   "rule_label": "Can't tell",
+   "whole_window": false,
+   "how": "rule and AI agree",
+   "ai_label": "Can't tell",
+   "gap_years": []
+  }
+ },
+ {
+  "raw": {
+   "id": "cma-129265",
+   "museum": "CMA",
+   "museumId": "129265",
+   "title": "Interior with an Etruscan Vase (Intérieur au vase étrusque)",
+   "artist": "Henri Matisse",
+   "placeOfOrigin": "France, 20th century",
+   "dateDisplay": "1940",
+   "dateStart": 1940,
+   "museumUrl": "https://clevelandart.org/art/1952.153",
+   "license": "Copyrighted",
+   "provenanceText": "The artist\n1940: Paul Rosenberg (1881-1959), Bordeaux, France\nConfiscated by Nazi ERR (Einsatzstab Reichsleiter Rosenberg), sent to Paris\n1941: Hermann Goering (1893-1946)\nTraded to Gustav Rochlitz (1889-1972)\n1946: Recovered by Allied Forces, Munich Central Collection Point, Germany\n1946: [Restituted to Paul Rosenberg Gallery, New York, NY]\nabout 1947: Leigh Block, Chicago, IL\n[Paul Rosenberg Gallery, New York]\naround 1952: [Pierre Matisse Gallery, New York]"
+  },
+  "label": {
+   "museum": "CMA",
+   "label": "Mentions seizure or forced sale",
+   "status": "ai_checked",
+   "rule_label": "Mentions seizure or forced sale",
+   "whole_window": false,
+   "how": "rule and AI agree",
+   "ai_label": "Mentions seizure or forced sale",
+   "gap_years": [],
+   "quote": "Confiscated by Nazi ERR (Einsatzstab Reichsleiter Rosenberg), sent to Paris"
+  }
+ },
+ {
+  "raw": {
+   "id": "cma-160885",
+   "museum": "CMA",
+   "museumId": "160885",
+   "title": "Portrait of Tieleman Roosterman",
+   "artist": "Frans Hals",
+   "placeOfOrigin": "Netherlands",
+   "dateDisplay": "1634",
+   "dateStart": 1634,
+   "museumUrl": "https://clevelandart.org/art/1999.173",
+   "license": "CC0",
+   "provenanceText": "probably by 1866: Friedrich Jacob Gsell (b. 1811 or 1812 in Bischofweiler [Alsace], settled in Vienna circa 1850, died 1871)\n1872: ([Georg Plach] Künstlerhause, Vienna, Friedrich Jacob Gsell sale, March 14, 1872 (and successive days), lot 40 [\"Ein Bravourstück des genialen Meisters\"; sold for 15,200 fl. to Plach, probably on behalf of Baron Anselm von Rothschild).\n1872 - 1874: Baron Anselm Mayer von Rothschild (1803-1874), Vienna (inv. no. AR866)\n1874 - 1911: Baron Albert von Rothschild (1844-1911), Vienna\n1911 - 1938: Baron Alphonse von Rothschild (1878-1942), Vienna\nfrom 1938: In the possession of the Nazis. Stored initially at Kremsmünster (?); intended for the Tiroler Landesmuseum Ferdinandeum, Innsbruck, Austria\nc. 1944 - May 1946: While in the possession of the Nazis, moved from Kremsmünster to the salt mines at Alt Aussee, where it was stored until released to the Austrian government in May 1946.\n1947 - 1999: Recovered by Alphonse von Rothschild's widow, Clarice von Rothschild (1894-1967), and \"donated\" by her for display at the Kunsthistorisches Museum, Vienna (inv. no. 9009)\n1999: Restituted to the Heirs of Barons Alphonse and Louis von Rothschild\n1999 -: (Christie's, London, Heirs of the Barons Alphonse and Louis von Rothschild sale, July 8, 1999, no. 219, to the Cleveland Museum of Art.)\n1999-: The Cleveland Museum of Art, Cleveland, OH"
+  },
+  "label": {
+   "museum": "CMA",
+   "label": "Can't tell",
+   "status": "ai_checked",
+   "rule_label": "Fully documented",
+   "whole_window": false,
+   "how": "paths disagree and third pass agrees with neither",
+   "ai_label": "Can't tell",
+   "gap_years": []
+  }
+ },
+ {
+  "raw": {
+   "id": "cma-135428",
+   "museum": "CMA",
+   "museumId": "135428",
+   "title": "Hunting near Hartenfels Castle",
+   "artist": "Lucas Cranach the Elder",
+   "placeOfOrigin": "Germany",
+   "dateDisplay": "1540",
+   "dateStart": 1540,
+   "museumUrl": "https://clevelandart.org/art/1958.425",
+   "license": "CC0",
+   "provenanceText": "1540-1950s: Royal Collection of Saxony, Schloss Hartenfels and Schloss Moritzburg, consigned to M.H. Drey\nUntil 1958: (M.H. Drey, London, sold to the Cleveland Museum of Art)\n1958-: The Cleveland Museum of Art, Cleveland, Ohio"
+  },
+  "label": {
+   "museum": "CMA",
+   "label": "Can't tell",
+   "status": "ai_checked",
+   "rule_label": "Can't tell",
+   "whole_window": false,
+   "how": "rule and AI agree",
+   "ai_label": "Can't tell",
+   "gap_years": []
+  }
+ },
+ {
+  "raw": {
+   "id": "cma-148758",
+   "museum": "CMA",
+   "museumId": "148758",
+   "title": "The Crucifixion of Saint Andrew",
+   "artist": "Caravaggio",
+   "placeOfOrigin": "Italy, Naples",
+   "dateDisplay": "1606–7",
+   "dateStart": 1606,
+   "museumUrl": "https://clevelandart.org/art/1976.2",
+   "license": "CC0",
+   "provenanceText": "1603–1610: Don Juan Alonso Pimentel y Herrera, Eighth Conde de Benavente, Spanish viceroy in Naples.\nuntil c. 1652–3: Don Juan Francisco Alonso Pimentel y Ponce de Léon (grandson of above, inherited and lived 1584–1652) Tenth Conde de Benavente, Valladolid.\nAn unidentified convent in Castilla, Spain.\nA. Tors, Madrid.\n1973: José Manuel Arnaiz, Madrid.\n24 February 1976: Legatt Brothers (London) sold by Arnaiz to the Cleveland Museum of Art."
+  },
+  "label": {
+   "museum": "CMA",
+   "label": "Can't tell",
+   "status": "ai_checked",
+   "rule_label": "Can't tell",
+   "whole_window": false,
+   "how": "rule and AI agree",
+   "ai_label": "Can't tell",
+   "gap_years": []
+  }
+ },
+ {
+  "raw": {
+   "id": "cma-135661",
+   "museum": "CMA",
+   "museumId": "135661",
+   "title": "Diana and Her Nymphs Departing for the Hunt",
+   "artist": "Peter Paul Rubens",
+   "placeOfOrigin": "Flanders",
+   "dateDisplay": "c. 1615",
+   "dateStart": 1610,
+   "museumUrl": "https://clevelandart.org/art/1959.190",
+   "license": "CC0",
+   "provenanceText": "1959-: The Cleveland Museum of Art, Cleveland, Ohio\n1959: (Rosenberg & Stiebel, New York, NY, sold to the Cleveland Museum of Art)\n1948-1959: Édouard [1868-1949] and Germaine [1884-1975] de Rothschild, Chantilly, sold to Rosenberg & Stiebel through Robert Leclerc1\n1945-1948: In possession of the Allies; restituted to Édouard and Germaine de Rothschild1\n1942-1945: In possession of Hermann Goering [1893-1946], probably Carinhall, Brandenburg1\n1940-1942: In possession of the Einsatzstab Reichsleiter Rosenberg (ERR), selected by Hermann Goering for his collection1\nProbably 1905-1940: Édouard [1868-1949] and Germaine [1884-1975] de Rothschild, Ferrières, confiscated by the Einsatzstab Reichsleiter Rosenberg (ERR)1\nProbably by 1899-1905: Mayer Alphonse de Rothschild [1827-1905], Ferrières, by descent to his son, Édouard de Rothschild\n1873-probably by 1889: Thomas George Baring, First Earl of Northbrook [1826-1904], sold to Mayer Alphonse de Rothschild1\nBy 1857-1873: Thomas Baring, Esq. [1799-1873], London, by descent to his nephew Thomas George Baring1\n1840-by 1854: C. Nieuwenhuys, sold to Thomas Baring\n1840: (Clarke sale, Christie's, London, May 8-9, 1840, no. 52, sold to C. Nieuwenhuys)\n1803-1840: Sir Simon H. Clarke, 10th Baronet Clarke [1818-1849], Oakhill, Hertfordshire\n1803: (Sale, Greenwood & Co., London, Feb. 19, 1803, probably sold to Simon H. Clarke)1\n1802-1803: (Michael Bryan, London?)1\n1802: (Clarke/Hibbert sale, Christie's, London, May 14-15, 1802, no. 71, sold to Michael Bryan)1\nProbably 1798-1802: Sir Simon Haughton Clarke, 9th Baronet Clarke [1764-1832], Oakhill, Hertfordshire, and George Hibbert [1757-1837]1\n1798: (Coxe, Burrel & Foster, London, Bryan sale, May 17, 1798, no. 42, sold to Simon H. Clarke)1\nUntil 1798: Michael Bryan [1757 – 1821], London1\n1796=: Van Coevorden1\n1796: (C. Blasius, et.al., Amsterdam, Hooft estate sale, August 31, 1796, no. 32, sold to van Coevorden)\n1784-1796: Elisabeth Hooft [c. 1711-1796], Amsterdam\nUntil 1784: Wouter Valckenier and family [1705-1784], Amsterdam, by descent to his widow, Elisabeth Hooft"
+  },
+  "label": {
+   "museum": "CMA",
+   "label": "Can't tell",
+   "status": "ai_checked",
+   "rule_label": "Mentions seizure or forced sale",
+   "whole_window": false,
+   "how": "paths disagree and third pass agrees with neither",
+   "ai_label": "Fully documented",
+   "gap_years": []
+  }
+ },
+ {
+  "raw": {
+   "id": "cma-97155",
+   "museum": "CMA",
+   "museumId": "97155",
+   "title": "Portrait of a Couple",
+   "artist": null,
+   "placeOfOrigin": "Northern Italy, late 16th century",
+   "dateDisplay": "c. 1580–88",
+   "dateStart": 1580,
+   "museumUrl": "https://clevelandart.org/art/1916.793",
+   "license": "CC0",
+   "provenanceText": "James Jackson Jarves (1884).\nMrs. Liberty E. Holden, Cleveland."
+  },
+  "label": {
+   "museum": "CMA",
+   "label": null,
+   "status": "rule_only_unverified",
+   "rule_label": "Can't tell",
+   "whole_window": false
+  }
+ },
+ {
+  "raw": {
+   "id": "cma-135299",
+   "museum": "CMA",
+   "museumId": "135299",
+   "title": "Adeline Ravoux",
+   "artist": "Vincent van Gogh",
+   "placeOfOrigin": "Netherlands",
+   "dateDisplay": "1890",
+   "dateStart": 1890,
+   "museumUrl": "https://clevelandart.org/art/1958.31",
+   "license": "CC0",
+   "provenanceText": "Johanna Van Gogh-Bonger [1862-1925], the wife of Theo van Gogh, Amsterdam, Netherlands.\n1912: (Artz and de Bois, The Hague, Netherlands)\n1912-1929: Katherine S. Dreier [1877-1952], New York, NY\n-1939: Mrs. Cornelius Sullivan [1877-1939], New York, NY\n1939: (Parke-Bernet Galleries, New York, NY, December 6-7, 1939, sold to Leonard C. Hanna Jr.)\n1939-1958: Leonard C. Hanna Jr. [1889-1957], Cleveland, OH, bequeathed to the Cleveland Museum of Art\n1958-: The Cleveland Museum of Art, Cleveland, OH"
+  },
+  "label": {
+   "museum": "CMA",
+   "label": null,
+   "status": "rule_only_unverified",
+   "rule_label": "Can't tell",
+   "whole_window": false
+  }
+ },
+ {
+  "raw": {
+   "id": "cma-93014",
+   "museum": "CMA",
+   "museumId": "93014",
+   "title": "View of Schroon Mountain, Essex County, New York, After a Storm",
+   "artist": "Thomas Cole",
+   "placeOfOrigin": "United States",
+   "dateDisplay": "1838",
+   "dateStart": 1838,
+   "museumUrl": "https://clevelandart.org/art/1917.1335",
+   "license": "CC0",
+   "provenanceText": "1838: Dr. George Ackerly [d. 1842], New York, NY, to his daughter, Emma Ackerly1\nBy `839 - `847: Emma Ackerly\n1847-: Jonathan G. and Emma Ackerly Chapman, sold to Nicholas Matthews1\nUntil 1914: Nicholas M. Matthews [1858-1930], Baltimore, MD\n1914: (American Art Association, Matthews collection sale, Feb. 17, 1914, no. 61, possibly sold to T. Austin)\n1914-1916: Possibly T. Austin\n1916: (Anderson Galleries, New York, NY, Matthews collection sale, Jan. 17, 1916, no. 55, sold to Holland Galleries)\n1916-1917: (Holland Galleries, New York, NY, sold to the Cleveland Museum of Art)\n1917-: The Cleveland Museum of Art, Cleveland, Ohio"
+  },
+  "label": {
+   "museum": "CMA",
+   "label": null,
+   "status": "rule_only_unverified",
+   "rule_label": "Fully documented",
+   "whole_window": true
+  }
+ },
+ {
+  "raw": {
+   "id": "nga-29",
+   "museum": "NGA",
+   "museumId": "29",
+   "title": "The Crucifixion with the Virgin, Saint John, Saint Jerome, and Saint Mary Magdalene [left panel]",
+   "artist": "Pietro Perugino",
+   "placeOfOrigin": "",
+   "dateDisplay": "c. 1482/1485",
+   "dateStart": 1482,
+   "museumUrl": "https://www.nga.gov/artworks/29",
+   "license": "CC0",
+   "provenanceText": "Probably commissioned by Bartolommeo Bartoli (or di Bartolo), Bishop of Cagli [d. 1497];[1] by gift from him to the church of San Domenico, San Gimignano; seized 1796/1797 by Napoleonic troops; acquired 1796/1797 by Dr. Buzzi, and sold soon thereafter to Prince Alexander Mikhailovich Galitzin [1772-1821], Russian ambassador to Rome; by inheritance to his son, Theodore Alexandrovich Galitzin [d. 1848], Palazzo Galitzin, Rome; by inheritance to his nephew, Sergei Mikhailovich Galitzin [1843-1915], Moscow; displayed from 1865 at the Museum of Western European Painting of Prince S.M. Galitzin, Moscow;[2] purchased 1886 with the Galitzin collection by the Imperial Hermitage Gallery, Saint Petersburg; purchased April 1931 through (Matthiesen Gallery, Berlin; P. & D. Colnaghi & Co., London and New York; and M. Knoedler & Co., New York and London) by Andrew W. Mellon, Pittsburgh and Washington, D.C.; deeded 5 June 1931 to The A.W. Mellon Educational and Charitable Trust, Pittsburgh;[3] gift 1937 to NGA.\n\n\n\n[1] The frame on the painting is modern and thus the coats-of-arms decorating it have no bearing on the provenance.\n\n\n\n[2] A.A. Vasilchikoff, \"The Artworks of Raphael in Russsia,\" _Viestnik iziashnych iskusstv [Fine Arts Herald]_ I, no. 3 (1883): 390-393, provides this history of ownership. He also notes that Buzzi had the French artist Baron François Xavier Fabre treat the picture, and that after Theodore Galitzin's death, the painting languished in a storage closet of his palace until 1862.  According to Brüiningk and Somov (E. Brüiningk and Andrei Ivanovich Somov, _Ermitage Impérial. Catalogue de la Galerie des Tableaux. Les Écoles d'Italie et d'Espagne_, Saint Petersburg, 1891: 134), a Livornese painter named Gazzarini offered a somewhat different account of the pre-Galitzin ownership of the picture, which cannot today be substantiated. See also R.P. Gray, \"The Golitsyn and Kushelev-Bezborodko Collections and their Role in the Evolution of Public Art Collections in Russia,\" _Oxford Slavonic Papers_ n.s. 31 (1998): 54-57 [51-67].\n\n\n\n[3] Mellon purchase date and date deeded to Mellon Trust are according to Mellon collection files in NGA curatorial records and David Finley's notebook (donated to the National Gallery of Art in 1977, now in the Gallery Archives)."
+  },
+  "label": {
+   "museum": "NGA",
+   "label": "Fully documented",
+   "status": "ai_checked",
+   "rule_label": "Fully documented",
+   "whole_window": false,
+   "how": "third pass agrees with rule path",
+   "ai_label": "Mentions seizure or forced sale",
+   "gap_years": []
+  }
+ },
+ {
+  "raw": {
+   "id": "nga-30",
+   "museum": "NGA",
+   "museumId": "30",
+   "title": "The Crucifixion with the Virgin, Saint John, Saint Jerome, and Saint Mary Magdalene [middle panel]",
+   "artist": "Pietro Perugino",
+   "placeOfOrigin": "",
+   "dateDisplay": "c. 1482/1485",
+   "dateStart": 1482,
+   "museumUrl": "https://www.nga.gov/artworks/30",
+   "license": "CC0",
+   "provenanceText": "Probably commissioned by Bartolommeo Bartoli (or di Bartolo), Bishop of Cagli [d. 1497];[1] by gift from him to the church of San Domenico, San Gimignano; seized 1796/1797 by Napoleonic troops; acquired 1796/1797 by Dr. Buzzi, and sold soon thereafter to Prince Alexander Mikhailovich Galitzin [1772-1821], Russian ambassador to Rome; by inheritance to his son, Theodore Alexandrovich Galitzin [d. 1848], Palazzo Galitzin, Rome; by inheritance to his nephew, Sergei Mikhailovich Galitzin [1843-1915], Moscow; displayed from 1865 at the Museum of Western European Painting of Prince S.M. Galitzin, Moscow;[2] purchased 1886 with the Galitzin collection by the Imperial Hermitage Gallery, St. Petersburg; purchased April 1931 through (Matthiesen Gallery, Berlin; P. & D. Colnaghi & Co., London and New York; and M. Knoedler & Co., New York and London) by Andrew W. Mellon, Pittsburgh and Washington, D.C.; deeded 5 June 1931 to The A.W. Mellon Educational and Charitable Trust, Pittsburgh;[3] gift 1937 to NGA.\n\n\n\n[1] The frame on the painting is modern and thus the coats-of-arms decorating it have no bearing on the provenance.\n\n\n\n[2] A.A. Vasilchikoff, \"The Artworks of Raphael in Russsia,\" _Viestnik iziashnych iskusstv [Fine Arts Herald]_ I, no. 3 (1883):  390-393, provides this history of ownership. He also notes that Buzzi had the French artist Baron François Xavier Fabre treat the picture, and that after Theodore Galitzin's death, the painting languished in a storage closet of his palace until 1862.  According to Brüiningk and Somov (E. Brüiningk and Andrei Ivanovich Somov, _Ermitage Impérial. Catalogue de la Galerie des Tableaux. Les Écoles d'Italie et d'Espagne_, St. Petersburg, 1891: 134), a Livornese painter named Gazzarini offered a somewhat different account of the pre-Galitzin ownership of the picture, which cannot today be substantiated. See also R.P. Gray, \"The Golitsyn and Kushelev-Bezborodko Collections and their Role in the Evolution of Public Art Collections in Russia,\" _Oxford Slavonic Papers_ n.s. 31 (1998): 54-57 [51-67].\n\n\n\n[3] Mellon purchase date and date deeded to Mellon Trust are according to Mellon collection files in NGA curatorial records and David Finley's notebook (donated to the National Gallery of Art in 1977, now in the Gallery Archives)."
+  },
+  "label": {
+   "museum": "NGA",
+   "label": "Fully documented",
+   "status": "ai_checked",
+   "rule_label": "Fully documented",
+   "whole_window": false,
+   "how": "rule and AI agree",
+   "ai_label": "Fully documented",
+   "gap_years": []
+  }
+ },
+ {
+  "raw": {
+   "id": "nga-31",
+   "museum": "NGA",
+   "museumId": "31",
+   "title": "The Crucifixion with the Virgin, Saint John, Saint Jerome, and Saint Mary Magdalene [right panel]",
+   "artist": "Pietro Perugino",
+   "placeOfOrigin": "",
+   "dateDisplay": "c. 1482/1485",
+   "dateStart": 1482,
+   "museumUrl": "https://www.nga.gov/artworks/31",
+   "license": "CC0",
+   "provenanceText": "Probably commissioned by Bartolommeo Bartoli (or di Bartolo), Bishop of Cagli [d. 1497];[1] by gift from him to the church of San Domenico, San Gimignano; seized 1796/1797 by Napoleonic troops; acquired 1796/1797 by Dr. Buzzi, and sold soon thereafter to Prince Alexander Mikhailovich Galitzin [1772-1821], Russian ambassador to Rome; by inheritance to his son, Theodore Alexandrovich Galitzin [d. 1848], Palazzo Galitzin, Rome; by inheritance to his nephew, Sergei Mikhailovich Galitzin [1843-1915], Moscow; displayed from 1865 at the Museum of Western European Painting of Prince S.M. Galitzin, Moscow;[2] purchased 1886 with the Galitzin collection by the Imperial Hermitage Gallery, St. Petersburg; purchased April 1931 through (Matthiesen Gallery, Berlin; P. & D. Colnaghi & Co., London and New York; and M. Knoedler & Co., New York and London) by Andrew W. Mellon, Pittsburgh and Washington, D.C.; deeded 5 June 1931 to The A.W. Mellon Educational and Charitable Trust, Pittsburgh;[3] gift 1937 to NGA.\n\n\n\n[1] The frame on the painting is modern and thus the coats-of-arms decorating it have no bearing on the provenance.\n\n\n\n[2] A.A. Vasilchikoff, \"The Artworks of Raphael in Russsia,\" _Viestnik iziashnych iskusstv [Fine Arts Herald]_ I, no. 3 (1883):  390-393, provides this history of ownership. He also notes that Buzzi had the French artist Baron François Xavier Fabre treat the picture, and that after Theodore Galitzin's death, the painting languished in a storage closet of his palace until 1862.  According to Brüiningk and Somov (E. Brüiningk and Andrei Ivanovich Somov, _Ermitage Impérial. Catalogue de la Galerie des Tableaux. Les Écoles d'Italie et d'Espagne_, St. Petersburg, 1891: 134), a Livornese painter named Gazzarini offered a somewhat different account of the pre-Galitzin ownership of the picture, which cannot today be substantiated. See also R.P. Gray, \"The Golitsyn and Kushelev-Bezborodko Collections and their Role in the Evolution of Public Art Collections in Russia,\" _Oxford Slavonic Papers_ n.s. 31 (1998): 54-57 [51-67].\n\n\n\n[3] Mellon purchase date and date deeded to Mellon Trust are according to Mellon collection files in NGA curatorial records and David Finley's notebook (donated to the National Gallery of Art in 1977, now in the Gallery Archives)."
+  },
+  "label": {
+   "museum": "NGA",
+   "label": "Fully documented",
+   "status": "ai_checked",
+   "rule_label": "Fully documented",
+   "whole_window": false,
+   "how": "rule and AI agree",
+   "ai_label": "Fully documented",
+   "gap_years": []
+  }
+ },
+ {
+  "raw": {
+   "id": "nga-891",
+   "museum": "NGA",
+   "museumId": "891",
+   "title": "Saint Mary Magdalene, with an Angel [left panel]",
+   "artist": "Pietro Lorenzetti",
+   "placeOfOrigin": "",
+   "dateDisplay": "probably 1340",
+   "dateStart": 1340,
+   "museumUrl": "https://www.nga.gov/artworks/891",
+   "license": "CC0",
+   "provenanceText": "Probably the art market, Florence, by 1924;[1] (Alessandro Contini, Rome), by 1926;[2] sold 1927 to Felix M. Warburg [1871-1937], New York;[3] by inheritance to his wife, Frieda Schiff Warburg [1876-1958], New York; gift 1941 to NGA.\n\n\n[1] Raimond van Marle (_The Development of the Italian Schools of Painting_, The Hague, 1924: 2:363) reports, rather imprecisely, “A short time ago . . . half-length figures [similar, according to NGA systematic catalogue Miklós Boskovits, to Pietro’s panels nos. 79, 81 and 82 in the Pinacoteca Nazionale in Siena] were offered for sale in Florence.” Nonetheless, adds the author, “these may have been products of Pietro’s bottega only.” Miklós Boskovits did not know of other panels of half-length saints attributable to the elder Lorenzetti on the art market at that time and thought it very likely that van Marle was referring to the NGA paintings.\n\n[2] Contini (later Contini Bonacossi) gathered expertises (in NGA curatorial files) on the triptych in 1926, so it must have been in his possession by then.\n\n[3] Correspondence about the panels among Warburg, Contini, Paul Sachs (Warburg’s advisor), and the restorers Hammond Smith and Stephen Pichetto began in 1926, but stops in 1927, the year Warburg probably bought the three panels (correspondence in NGA curatorial files). When Ernest Theodore De Wald published the triptych in 1929 (_Art Studies: Medieval Renaissance and Modern_ [1929]: 34 n. 1, and figs. 99-101), it already belonged to the Warburg collection."
+  },
+  "label": {
+   "museum": "NGA",
+   "label": "Can't tell",
+   "status": "ai_checked",
+   "rule_label": "Can't tell",
+   "whole_window": false,
+   "how": "rule and AI agree",
+   "ai_label": "Can't tell",
+   "gap_years": []
+  }
+ },
+ {
+  "raw": {
+   "id": "nga-892",
+   "museum": "NGA",
+   "museumId": "892",
+   "title": "Madonna and Child, with the Blessing Christ [middle panel]",
+   "artist": "Pietro Lorenzetti",
+   "placeOfOrigin": "",
+   "dateDisplay": "probably 1340",
+   "dateStart": 1340,
+   "museumUrl": "https://www.nga.gov/artworks/892",
+   "license": "CC0",
+   "provenanceText": "Probably the art market, Florence, by 1924;[1] (Alessandro Contini, Rome), by 1926;[2] sold 1927 to Felix M. Warburg [1871-1937], New York;[3] by inheritance to his wife, Frieda Schiff Warburg [1876-1958], New York; gift 1941 to NGA.\n\n\n[1] Raimond van Marle (_The Development of the Italian Schools of Painting_, The Hague, 1924: 2:363) reports, rather imprecisely, “A short time ago . . . half-length figures [similar, according to NGA systematic catalogue Miklós Boskovits, to Pietro’s panels nos. 79, 81 and 82 in the Pinacoteca Nazionale in Siena] were offered for sale in Florence.” Nonetheless, adds the author, “these may have been products of Pietro’s bottega only.” Miklós Boskovits did not know of other panels of half-length saints attributable to the elder Lorenzetti on the art market at that time and thought it very likely that van Marle was referring to the NGA paintings.\n\n[2] Contini (later Contini Bonacossi) gathered expertises (in NGA curatorial files) on the triptych in 1926, so it must have been in his possession by then.\n\n[3] Correspondence about the panels among Warburg, Contini, Paul Sachs (Warburg’s advisor), and the restorers Hammond Smith and Stephen Pichetto began in 1926, but stops in 1927, the year Warburg probably bought the three panels (correspondence in NGA curatorial files). When Ernest Theodore De Wald published the triptych in 1929 (_Art Studies: Medieval Renaissance and Modern_ [1929]: 34 n. 1, and figs. 99-101), it already belonged to the Warburg collection."
+  },
+  "label": {
+   "museum": "NGA",
+   "label": "Can't tell",
+   "status": "ai_checked",
+   "rule_label": "Can't tell",
+   "whole_window": false,
+   "how": "rule and AI agree",
+   "ai_label": "Can't tell",
+   "gap_years": []
+  }
+ },
+ {
+  "raw": {
+   "id": "nga-893",
+   "museum": "NGA",
+   "museumId": "893",
+   "title": "Saint Catherine of Alexandria, with an Angel [right panel]",
+   "artist": "Pietro Lorenzetti",
+   "placeOfOrigin": "",
+   "dateDisplay": "probably 1340",
+   "dateStart": 1340,
+   "museumUrl": "https://www.nga.gov/artworks/893",
+   "license": "CC0",
+   "provenanceText": "Probably the art market, Florence, by 1924;[1] (Alessandro Contini, Rome), by 1926;[2] sold 1927 to Felix M. Warburg [1871-1937], New York;[3] by inheritance to his wife, Frieda Schiff Warburg [1876-1958], New York; gift 1941 to NGA.\n\n\n[1] Raimond van Marle (_The Development of the Italian Schools of Painting_, The Hague, 1924: 2:363) reports, rather imprecisely, “A short time ago . . . half-length figures [similar, according to NGA systematic catalogue Miklós Boskovits, to Pietro’s panels nos. 79, 81 and 82 in the Pinacoteca Nazionale in Siena] were offered for sale in Florence.” Nonetheless, adds the author, “these may have been products of Pietro’s bottega only.” Miklós Boskovits did not know of other panels of half-length saints attributable to the elder Lorenzetti on the art market at that time and thought it very likely that van Marle was referring to the NGA paintings.\n\n[2] Contini (later Contini Bonacossi) gathered expertises (in NGA curatorial files) on the triptych in 1926, so it must have been in his possession by then.\n\n[3] Correspondence about the panels among Warburg, Contini, Paul Sachs (Warburg’s advisor), and the restorers Hammond Smith and Stephen Pichetto began in 1926, but stops in 1927, the year Warburg probably bought the three panels (correspondence in NGA curatorial files). When Ernest Theodore De Wald published the triptych in 1929 (_Art Studies: Medieval Renaissance and Modern_ [1929]: 34 n. 1, and figs. 99-101), it already belonged to the Warburg collection."
+  },
+  "label": {
+   "museum": "NGA",
+   "label": "Can't tell",
+   "status": "ai_checked",
+   "rule_label": "Can't tell",
+   "whole_window": false,
+   "how": "rule and AI agree",
+   "ai_label": "Can't tell",
+   "gap_years": []
+  }
+ },
+ {
+  "raw": {
+   "id": "nga-1192",
+   "museum": "NGA",
+   "museumId": "1192",
+   "title": "Bianca Maria Sforza",
+   "artist": "Ambrogio de Predis",
+   "placeOfOrigin": "",
+   "dateDisplay": "probably 1493",
+   "dateStart": 1493,
+   "museumUrl": "https://www.nga.gov/artworks/1192",
+   "license": "CC0",
+   "provenanceText": "Private collection, England; purchased summer 1888 by Dr. Friedrich Lippmann [1838-1903], Berlin; by inheritance to his son, Friedrich Lippmann, Berlin;[1] acquired 1904 on joint account by (Durlacher Brothers, New York) and (P & D Colnaghi's, London and New York); sold 1904 to (Eugène Fischhof, Paris and New York); acquired 1904 from or through (Fischhof) by Peter A.B. Widener, Lynnewood Hall, Elkins Park, Pennsylvania; inheritance from Estate of Peter A.B. Widener by gift through power of appointment of Joseph E. Widener, Elkins Park; gift 1942 to NGA.\n\n[1] Describing Italian paintings in private Berlin collections, Fritz Harck, \"Quadri di maestri italiani in possesso di private a Berlino,\" _Arch_ 2 (1889): 213, states that Lippmann, the director of the Kupferstichkabinett (and a frequent traveler for personal and institutional acquisitions), had bought the portrait in England in summer 1888. Fern Rusk Shapley (_Catalogue of the Italian Paintings_, 2 vols., Washington, D.C., 1979: 1:382 n. 8) speculates that the painting may have been among those confiscated from the Sforza family in Milan by King Louis XII of France in 1499. She cites as evidence an inventory of Italian portraits belonging to his queen, Anne de Bretagne, which includes an \"autre tableau sur boys peint d'une autre femme de Italie, ayant les cheveux troussés, et dessus ung chappelet faict en fasson de perles\" (Jean Adhémar, \"Une galerie de portraits italiens à Amboise en 1500,\" _Gazette des Beaux Arts_ 86, no. 1281 [October 1975]: 102). But the reference could describe any of a large number of portraits produced in Milan in the late fifteenth century. Nor can another reference--specifically to a portrait of Bianca Maria Sforza--be definitely connected with the NGA painting; the commentator, Marcantonio Michiel, describes, in the house of Taddeo Contarini in Venice in 1525, a \"retratto in profilo insino alle spalle de Madonna...fiola del signor Lodovico da Milano maritata nello Imperatore Massimiliano fu de mano de...Milanese\" (_Notizia d'opere di disegno_, 2nd rev. ed., ed Gustavo Frizzoni, Bologna, 1884: 166). But this portrait of Bianca Maria, whom Michiel wrongly identifies as Ludovico's daughter rather than his niece, is specifically said to be only bust-length (\"alle spalle\")."
+  },
+  "label": {
+   "museum": "NGA",
+   "label": "Can't tell",
+   "status": "ai_checked",
+   "rule_label": "Can't tell",
+   "whole_window": false,
+   "how": "rule and AI agree",
+   "ai_label": "Can't tell",
+   "gap_years": []
+  }
+ },
+ {
+  "raw": {
+   "id": "nga-1198",
+   "museum": "NGA",
+   "museumId": "1198",
+   "title": "The Apostle Paul",
+   "artist": "Rembrandt van Rijn (and Workshop?)",
+   "placeOfOrigin": "",
+   "dateDisplay": "c. 1657",
+   "dateStart": 1657,
+   "museumUrl": "https://www.nga.gov/artworks/1198",
+   "license": "CC0",
+   "provenanceText": "Johan van Schuylenburg, The Hague; (his sale, The Hague, 20 September 1735, no. 31); Backer. Pierre-Louis Éveillard de Livois [1736-1790], Angers;[1] (his estate sale, by Sentout, Angers, unknown date in 1791, no. 65); Gamba;[2] (his sale, by Paillet and Geoffroy, Paris, 17-18 December 1811, 1st day, no. 26, bought in); purchased soon after this sale by Ferdinando Marescalchi [1754-1816], Bologna.[3] Sir George Hayter [1792-1871], London, by 1841;[4] (his sale, Christie & Manson, London, 3 May 1845, no. 82, as _Portrait of Cornelius Von Schrevellier [Schrevellius Translater(sic) of Homer_); (Nieuwenhuys).[5] James-Alexandre, comte de Pourtalès-Gorgier [1776-1855], Paris; (his sale, at his residence, Paris, 27 March-4 April 1865 [this lot 31 March], no. 182); purchased by (Otto Mündler, Paris) for Ivor Bertie Guest, 1st baron Wimborne [1835-1914], Canford Manor, Dorsetshire.[6] (Arthur J. Sulley & Co., London); Peter A.B. Widener, Lynnewood Hall, Elkins Park, Pennsylvania, by 1912; inheritance from Estate of Peter A.B. Widener by gift through power of appointment of Joseph E. Widener, Elkins Park, Pennsylvania; gift 1942 to NGA.\n\n\n[1] Burton Fredericksen brought to the Gallery’s attention details of the provenance from Livois through Marescalchi; see his 14 February 1991 letter to Suzannah Fabing, in NGA curatorial files. Further details have been found in the The Getty Provenance Index© Databases.\n\n[2] This was possibly Bartolomeo Gamba (1776-1841), bibliographer, publisher, and librarian of the Biblioteca Nazionale Marciana in Venice.\n\n[3] An 1813 inventory of Marescalchi's collection includes the painting: “Una mezza figura in grande rappresentante una Persona in meditazione o studiosa, di grande maniera, comprata alla vendita di Monsieur Gamba negozio di Parigi, come dal suo Catalogo. Quadro grande in piedi” (Monica Proni, “Per la ricostruzione della quadreria del Conte Ferdinando Marescalchi (1753-1816),” _Antologia di Belle Arti_, nos. 33/34 [1988]: 39). It is also included in later inventories of the Marescalchi collection made in 1817 and 1824 (Monica Preti Hamard, _Ferdinando Marescalchi (1754-1816): Un collezionista italiano nella Parigi napoleonica_, 2 vols., Bologna, 2005: 1:384, fig. 48; 2:131-132).\n\n[4] Hayter lent the painting an exhibition in 1841.\n\n[5] The dealer’s name is written below lot 82 in a copy of the sale catalogue annotated by Lord Northwick, now at Yale University (copy in NGA curatorial files). \n\n[6] _A Catalogue of the Pictures at Canford Manor in the Possession of Lord Wimborne_, Edinburgh, 1888: 63-64, no. 154. The entry on the painting, page 63, prints an extract from a letter of 31 March 1865 to Lord Wimborne from Otto Mündler in which Mündler wrote that he had purchased \"the Rembrandt 185, representing St. Paul.\" However, either Mündler recorded the wrong lot number or the catalogue transcribed the number from the letter inaccurately, as on p. 64 the catalogue lists the Rembrandt under \"copy of the auctioneer's note,\" as sale catalogue number 182."
+  },
+  "label": {
+   "museum": "NGA",
+   "label": "Can't tell",
+   "status": "ai_checked",
+   "rule_label": "Fully documented",
+   "whole_window": false,
+   "how": "third pass agrees with AI path",
+   "ai_label": "Can't tell",
+   "gap_years": []
+  }
+ },
+ {
+  "raw": {
+   "id": "nga-14",
+   "museum": "NGA",
+   "museumId": "14",
+   "title": "Claudia Quinta",
+   "artist": "Neroccio de' Landi",
+   "placeOfOrigin": "",
+   "dateDisplay": "c. 1490/1495",
+   "dateStart": 1490,
+   "museumUrl": "https://www.nga.gov/artworks/14",
+   "license": "CC0",
+   "provenanceText": "Probably commissioned by the Piccolomini family, Siena. art market, Florence, c. 1850/1860; Louis Charles Timbal [1821-1880], Paris; sold 1872 with his collection to Gustave Dreyfus [1837-1914], Paris;[1] his heirs;[2] purchased 1930 with the entire Dreyfus collection by (Duveen Brothers, Inc., London and New York); purchased 15 December 1936 by The A.W. Mellon Educational and Charitable Trust, Pittsburgh;[3] gift 1937 to NGA.\n\n\n[1] Timbal sold his first collection, assembled over the previous 20 years, during the German siege of Paris on 29 November 1872 to Dreyfus; see Douglas Lewis, \"Gustave Dreyfus,\" in _The Dictionary of Art_, ed. Jane Turner, London, 1996: 9:298.\n\n\n\n[2] See Dora Landau, \"Notes from Abroad,\" _International Studio_ (August 1930): 62, and August L. Mayer, \"Die Sammlung Gustave Dreyfus,\" _Pantheon_ 4, no. 1 (January 1931): 17-18.\n\n\n\n[3] The original Duveen Brothers invoice is in Gallery Archives, copy in NGA curatorial files."
+  },
+  "label": {
+   "museum": "NGA",
+   "label": null,
+   "status": "rule_only_unverified",
+   "rule_label": "Fully documented",
+   "whole_window": false
+  }
+ },
+ {
+  "raw": {
+   "id": "nga-17",
+   "museum": "NGA",
+   "museumId": "17",
+   "title": "Matteo Olivieri (?)",
+   "artist": "Florentine 15th Century",
+   "placeOfOrigin": "",
+   "dateDisplay": "1430s",
+   "dateStart": 1430,
+   "museumUrl": "https://www.nga.gov/artworks/17",
+   "license": "CC0",
+   "provenanceText": "(Stefano Bardini [1836-1922], Florence); sold 1924 to (Duveen Brothers, Inc., London and New York);[1] purchased 15 December 1936 by The A.W. Mellon Educational and Charitable Trust, Pittsburgh;[2] gift 1937 to NGA.\n\n[1] A 16 November 1923 cable from the Duveen Paris office describes the _Matteo Olivieri_ and _Michele Oliveri_ and notes \"Bardini wants 8000 Pounds pair.\" Payments were made on 21 January and 7 March 1924. This provenance is given in the Duveen Brothers records (Box 299, Folder 3, accession number 960015, Research Library, The Getty Research Institute, Los Angeles), and in _Duveen Pictures in Public Collections of America_, New York, 1941: no. 41. The painting cannot be securely identified with any of those listed as belonging to Bardini by F. Scalia and C. De Benedictis, _Il Museo Bardini_, Florence, 1984: 1:121-125.\n\n\n\n[2] The original Duveen Brothers invoice is in Gallery Archives, copy in NGA curatorial files."
+  },
+  "label": {
+   "museum": "NGA",
+   "label": null,
+   "status": "rule_only_unverified",
+   "rule_label": "Fully documented",
+   "whole_window": false
+  }
+ }
+]

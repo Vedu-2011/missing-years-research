@@ -1,0 +1,608 @@
+[
+ {
+  "artwork": {
+   "museum": "aic",
+   "object_id": "S-101",
+   "title": "SAMPLE — Harbor at Low Tide",
+   "artist": "SAMPLE Artist Elise Moran",
+   "date_made": "1898",
+   "place_made": "France",
+   "url": "https://example.org/sample/aic/S-101",
+   "image_url": null,
+   "license": "SAMPLE (made up)",
+   "provenance_text": "Marta Vellin, Lyon, by 1912. Sold to Oskar Brandt, Munich, 1931. By 1940, Hugo Lenz, Zurich. Sold to the museum, 1958."
+  },
+  "events": [
+   {
+    "owner": "Marta Vellin",
+    "place": "Lyon",
+    "from": {
+     "year": 1912,
+     "qualifier": "by"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "unknown",
+    "source_sentence": "Marta Vellin, Lyon, by 1912."
+   },
+   {
+    "owner": "Oskar Brandt",
+    "place": "Munich",
+    "from": {
+     "year": 1931,
+     "qualifier": "exact"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "sale",
+    "source_sentence": "Sold to Oskar Brandt, Munich, 1931."
+   },
+   {
+    "owner": "Hugo Lenz",
+    "place": "Zurich",
+    "from": {
+     "year": 1940,
+     "qualifier": "by"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "unknown",
+    "source_sentence": "By 1940, Hugo Lenz, Zurich."
+   },
+   {
+    "owner": "The museum",
+    "place": null,
+    "from": {
+     "year": 1958,
+     "qualifier": "exact"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "sale",
+    "source_sentence": "Sold to the museum, 1958."
+   }
+  ]
+ },
+ {
+  "artwork": {
+   "museum": "aic",
+   "object_id": "S-102",
+   "title": "SAMPLE — Portrait of a Woman in Green",
+   "artist": "SAMPLE Artist Tomas Reil",
+   "date_made": "1905",
+   "place_made": "Austria",
+   "url": "https://example.org/sample/aic/S-102",
+   "image_url": null,
+   "license": "SAMPLE (made up)",
+   "provenance_text": "Painted for Count Aurel Desseny, Vienna, 1905. By inheritance to his daughter Klara Desseny, Vienna, 1929. Sold to Gallery Fennick, London, 1947. Sold to Ruth Calder, Chicago, 1951. Given to the museum, 1974."
+  },
+  "events": [
+   {
+    "owner": "Count Aurel Desseny",
+    "place": "Vienna",
+    "from": {
+     "year": 1905,
+     "qualifier": "exact"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "unknown",
+    "source_sentence": "Painted for Count Aurel Desseny, Vienna, 1905."
+   },
+   {
+    "owner": "Klara Desseny",
+    "place": "Vienna",
+    "from": {
+     "year": 1929,
+     "qualifier": "exact"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "inheritance",
+    "source_sentence": "By inheritance to his daughter Klara Desseny, Vienna, 1929."
+   },
+   {
+    "owner": "Gallery Fennick",
+    "place": "London",
+    "from": {
+     "year": 1947,
+     "qualifier": "exact"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "sale",
+    "source_sentence": "Sold to Gallery Fennick, London, 1947."
+   },
+   {
+    "owner": "Ruth Calder",
+    "place": "Chicago",
+    "from": {
+     "year": 1951,
+     "qualifier": "exact"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "sale",
+    "source_sentence": "Sold to Ruth Calder, Chicago, 1951."
+   },
+   {
+    "owner": "The museum",
+    "place": null,
+    "from": {
+     "year": 1974,
+     "qualifier": "exact"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "gift",
+    "source_sentence": "Given to the museum, 1974."
+   }
+  ]
+ },
+ {
+  "artwork": {
+   "museum": "aic",
+   "object_id": "S-103",
+   "title": "SAMPLE — Still Life with Lemons",
+   "artist": "SAMPLE Artist unknown",
+   "date_made": "c. 1880",
+   "place_made": "Netherlands",
+   "url": "https://example.org/sample/aic/S-103",
+   "image_url": null,
+   "license": "SAMPLE (made up)",
+   "provenance_text": "Possibly with a dealer in Paris, c. 1930. Private collection, Europe. Given to the museum by an anonymous donor."
+  },
+  "events": [
+   {
+    "owner": "A dealer in Paris",
+    "place": "Paris",
+    "from": {
+     "year": 1930,
+     "qualifier": "circa"
+    },
+    "to": {
+     "year": 1930,
+     "qualifier": "circa"
+    },
+    "method": "unknown",
+    "source_sentence": "Possibly with a dealer in Paris, c. 1930."
+   },
+   {
+    "owner": "Private collection",
+    "place": "Europe",
+    "from": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "unknown",
+    "source_sentence": "Private collection, Europe."
+   },
+   {
+    "owner": "The museum",
+    "place": null,
+    "from": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "gift",
+    "source_sentence": "Given to the museum by an anonymous donor."
+   }
+  ]
+ },
+ {
+  "artwork": {
+   "museum": "cma",
+   "object_id": "S-201",
+   "title": "SAMPLE — River Landscape with Mill",
+   "artist": "SAMPLE Artist Pieter Haal",
+   "date_made": "1660s",
+   "place_made": "Netherlands",
+   "url": "https://example.org/sample/cma/S-201",
+   "image_url": null,
+   "license": "SAMPLE (made up)",
+   "provenance_text": "Jakob Sternau, Berlin, by 1925. Confiscated from Jakob Sternau by state authorities, Berlin, 1938. Returned to the heirs of Jakob Sternau, 1950. Sold by the heirs to the museum, 1962."
+  },
+  "events": [
+   {
+    "owner": "Jakob Sternau",
+    "place": "Berlin",
+    "from": {
+     "year": 1925,
+     "qualifier": "by"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "unknown",
+    "source_sentence": "Jakob Sternau, Berlin, by 1925."
+   },
+   {
+    "owner": "State authorities",
+    "place": "Berlin",
+    "from": {
+     "year": 1938,
+     "qualifier": "exact"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "seizure",
+    "source_sentence": "Confiscated from Jakob Sternau by state authorities, Berlin, 1938."
+   },
+   {
+    "owner": "Heirs of Jakob Sternau",
+    "place": null,
+    "from": {
+     "year": 1950,
+     "qualifier": "exact"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "restitution",
+    "source_sentence": "Returned to the heirs of Jakob Sternau, 1950."
+   },
+   {
+    "owner": "The museum",
+    "place": null,
+    "from": {
+     "year": 1962,
+     "qualifier": "exact"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "sale",
+    "source_sentence": "Sold by the heirs to the museum, 1962."
+   }
+  ]
+ },
+ {
+  "artwork": {
+   "museum": "cma",
+   "object_id": "S-202",
+   "title": "SAMPLE — Dancers Resting",
+   "artist": "SAMPLE Artist Lucie Fournel",
+   "date_made": "1889",
+   "place_made": "France",
+   "url": "https://example.org/sample/cma/S-202",
+   "image_url": null,
+   "license": "SAMPLE (made up)",
+   "provenance_text": "Henri Daubry, Paris, 1890 to 1934. Sold to Louise Marchet, Paris, 1934. By descent to her son Paul Marchet, Paris, 1946. Sold to the museum, 1966."
+  },
+  "events": [
+   {
+    "owner": "Henri Daubry",
+    "place": "Paris",
+    "from": {
+     "year": 1890,
+     "qualifier": "exact"
+    },
+    "to": {
+     "year": 1934,
+     "qualifier": "exact"
+    },
+    "method": "unknown",
+    "source_sentence": "Henri Daubry, Paris, 1890 to 1934."
+   },
+   {
+    "owner": "Louise Marchet",
+    "place": "Paris",
+    "from": {
+     "year": 1934,
+     "qualifier": "exact"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "sale",
+    "source_sentence": "Sold to Louise Marchet, Paris, 1934."
+   },
+   {
+    "owner": "Paul Marchet",
+    "place": "Paris",
+    "from": {
+     "year": 1946,
+     "qualifier": "exact"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "inheritance",
+    "source_sentence": "By descent to her son Paul Marchet, Paris, 1946."
+   },
+   {
+    "owner": "The museum",
+    "place": null,
+    "from": {
+     "year": 1966,
+     "qualifier": "exact"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "sale",
+    "source_sentence": "Sold to the museum, 1966."
+   }
+  ]
+ },
+ {
+  "artwork": {
+   "museum": "cma",
+   "object_id": "S-203",
+   "title": "SAMPLE — Girl Reading by a Window",
+   "artist": "SAMPLE Artist Anna Kessel",
+   "date_made": "1911",
+   "place_made": "Germany",
+   "url": "https://example.org/sample/cma/S-203",
+   "image_url": null,
+   "license": "SAMPLE (made up)",
+   "provenance_text": "Erna Holt, Hamburg, until 1936. Sold under duress by Erna Holt, Hamburg, 1936, to Galerie Wendt, Cologne. By 1952, with a dealer in New York. Bought by the museum, 1955."
+  },
+  "events": [
+   {
+    "owner": "Erna Holt",
+    "place": "Hamburg",
+    "from": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "to": {
+     "year": 1936,
+     "qualifier": "exact"
+    },
+    "method": "unknown",
+    "source_sentence": "Erna Holt, Hamburg, until 1936."
+   },
+   {
+    "owner": "Galerie Wendt",
+    "place": "Cologne",
+    "from": {
+     "year": 1936,
+     "qualifier": "exact"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "forced_sale",
+    "source_sentence": "Sold under duress by Erna Holt, Hamburg, 1936, to Galerie Wendt, Cologne."
+   },
+   {
+    "owner": "A dealer in New York",
+    "place": "New York",
+    "from": {
+     "year": 1952,
+     "qualifier": "by"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "unknown",
+    "source_sentence": "By 1952, with a dealer in New York."
+   },
+   {
+    "owner": "The museum",
+    "place": null,
+    "from": {
+     "year": 1955,
+     "qualifier": "exact"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "sale",
+    "source_sentence": "Bought by the museum, 1955."
+   }
+  ]
+ },
+ {
+  "artwork": {
+   "museum": "nga",
+   "object_id": "S-301",
+   "title": "SAMPLE — Madonna in a Garden",
+   "artist": "SAMPLE Workshop of the Garden Master",
+   "date_made": "c. 1480",
+   "place_made": "Italy",
+   "url": "https://example.org/sample/nga/S-301",
+   "image_url": null,
+   "license": "SAMPLE (made up)",
+   "provenance_text": "Villa Corsetti, Florence, by 1900 until 1937. Sold to Bernard Hale, London, 1937. On loan to a London gallery, 1939 to 1945. Bequest of Bernard Hale to the museum, 1960."
+  },
+  "events": [
+   {
+    "owner": "Villa Corsetti",
+    "place": "Florence",
+    "from": {
+     "year": 1900,
+     "qualifier": "by"
+    },
+    "to": {
+     "year": 1937,
+     "qualifier": "exact"
+    },
+    "method": "unknown",
+    "source_sentence": "Villa Corsetti, Florence, by 1900 until 1937."
+   },
+   {
+    "owner": "Bernard Hale",
+    "place": "London",
+    "from": {
+     "year": 1937,
+     "qualifier": "exact"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "sale",
+    "source_sentence": "Sold to Bernard Hale, London, 1937."
+   },
+   {
+    "owner": "The museum",
+    "place": null,
+    "from": {
+     "year": 1960,
+     "qualifier": "exact"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "bequest",
+    "source_sentence": "Bequest of Bernard Hale to the museum, 1960."
+   }
+  ]
+ },
+ {
+  "artwork": {
+   "museum": "nga",
+   "object_id": "S-302",
+   "title": "SAMPLE — Two Pears on a Plate",
+   "artist": "SAMPLE Artist Willem Doorn",
+   "date_made": "1925",
+   "place_made": "Netherlands",
+   "url": "https://example.org/sample/nga/S-302",
+   "image_url": null,
+   "license": "SAMPLE (made up)",
+   "provenance_text": "Owned by Sophie Arndt, Dresden, c. 1920s. With a dealer, Amsterdam, after 1945. Gift to the museum, 1970."
+  },
+  "events": [
+   {
+    "owner": "Sophie Arndt",
+    "place": "Dresden",
+    "from": {
+     "year": 1925,
+     "qualifier": "circa"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "unknown",
+    "source_sentence": "Owned by Sophie Arndt, Dresden, c. 1920s."
+   },
+   {
+    "owner": "A dealer in Amsterdam",
+    "place": "Amsterdam",
+    "from": {
+     "year": 1945,
+     "qualifier": "after"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "unknown",
+    "source_sentence": "With a dealer, Amsterdam, after 1945."
+   },
+   {
+    "owner": "The museum",
+    "place": null,
+    "from": {
+     "year": 1970,
+     "qualifier": "exact"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "gift",
+    "source_sentence": "Gift to the museum, 1970."
+   }
+  ]
+ },
+ {
+  "artwork": {
+   "museum": "nga",
+   "object_id": "S-303",
+   "title": "SAMPLE — Sheep in an Evening Field",
+   "artist": "SAMPLE Artist Thomas Grieve",
+   "date_made": "1868",
+   "place_made": "England",
+   "url": "https://example.org/sample/nga/S-303",
+   "image_url": null,
+   "license": "SAMPLE (made up)",
+   "provenance_text": "Lord Edwin Marsh, Bath, 1870. By descent to his grandson Arthur Marsh, Bath, 1921. Sold by Arthur Marsh to the museum, 1948."
+  },
+  "events": [
+   {
+    "owner": "Lord Edwin Marsh",
+    "place": "Bath",
+    "from": {
+     "year": 1870,
+     "qualifier": "exact"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "unknown",
+    "source_sentence": "Lord Edwin Marsh, Bath, 1870."
+   },
+   {
+    "owner": "Arthur Marsh",
+    "place": "Bath",
+    "from": {
+     "year": 1921,
+     "qualifier": "exact"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "inheritance",
+    "source_sentence": "By descent to his grandson Arthur Marsh, Bath, 1921."
+   },
+   {
+    "owner": "The museum",
+    "place": null,
+    "from": {
+     "year": 1948,
+     "qualifier": "exact"
+    },
+    "to": {
+     "year": null,
+     "qualifier": "unknown"
+    },
+    "method": "sale",
+    "source_sentence": "Sold by Arthur Marsh to the museum, 1948."
+   }
+  ]
+ }
+]

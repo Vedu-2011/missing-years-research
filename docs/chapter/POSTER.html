@@ -1,0 +1,195 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Missing Years — poster</title><style>
+@page{size:36in 24in;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{width:36in;height:24in;background:#f6f1e7;color:#1d1b18;font-family:"Iowan Old Style",Georgia,serif;font-size:23pt;line-height:1.28;overflow:hidden}
+.page{display:grid;grid-template-rows:auto 1fr auto;height:24in;padding:.6in .8in .45in}
+header{display:flex;justify-content:space-between;align-items:flex-end;gap:1in;padding-bottom:.28in}
+h1{font-size:100pt;line-height:.95;margin:0;letter-spacing:-1.5pt}
+.sub{font-size:38pt;line-height:1.12;margin:.12in 0 0;max-width:22in}
+.by{font-family:"Avenir Next","Helvetica Neue",sans-serif;font-size:21pt;text-align:right;color:#4a443b;line-height:1.5}
+.warn{background:#1d1b18;color:#f6f1e7;border-radius:.18in;padding:.22in .35in;font-size:24pt;margin-top:.12in;text-align:left}
+main{display:grid;grid-template-columns:10.6in 13.6in 9.3in;gap:.45in;min-height:0}
+section{background:#fffdf8;border-radius:.25in;padding:.32in .4in;box-shadow:0 6px 22px rgba(60,45,20,.08);margin-bottom:.3in}
+.col{display:flex;flex-direction:column}
+.col section:last-child{flex:1;margin-bottom:0}
+h2{font-family:"Avenir Next","Helvetica Neue",sans-serif;font-size:32pt;margin:0 0 .1in;letter-spacing:-.3pt}
+h3{font-family:"Avenir Next","Helvetica Neue",sans-serif;font-size:24pt;margin:.16in 0 .06in}
+p{margin:.1in 0}
+.big{display:grid;grid-template-columns:1fr 1fr;gap:.15in;margin:.14in 0 0}
+.big div{background:#efe7d8;border-radius:.16in;padding:.12in .18in}
+.big b{display:block;font-family:"Avenir Next","Helvetica Neue",sans-serif;font-size:48pt;line-height:1}
+.big span{font-size:18pt;line-height:1.2;display:block;margin-top:.06in}
+ul.scope{list-style:none;padding:0;margin:.1in 0;font-size:22pt}
+ul.scope li{display:flex;justify-content:space-between;padding:.05in .12in}
+ul.scope li:nth-child(odd){background:#f4eee3;border-radius:.08in}
+.flow{display:flex;flex-direction:column;gap:.1in;margin-top:.08in}
+.step{display:grid;grid-template-columns:.62in 1fr;gap:.18in;align-items:start;background:#f4eee3;border-radius:.16in;padding:.1in .16in}
+.step i{font-style:normal;font-family:"Avenir Next","Helvetica Neue",sans-serif;font-weight:700;font-size:30pt;background:#1d1b18;color:#f6f1e7;border-radius:50%;width:.62in;height:.62in;display:flex;align-items:center;justify-content:center}
+.step b{font-family:"Avenir Next","Helvetica Neue",sans-serif;font-size:22pt;display:block}
+.step span{font-size:19pt;line-height:1.24;display:block}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:.14in;margin-top:.08in}
+.two div{background:#fffdf8;border-radius:.1in;padding:.06in .1in;font-size:18pt;line-height:1.25}
+.bars{width:100%;margin:.1in 0 0}
+.bars .mname{font-family:"Avenir Next","Helvetica Neue",sans-serif;font-size:27px;font-weight:600;fill:#1d1b18}
+.bars .mn{font-size:21px;fill:#5a5246}
+.bars .seg{font-family:"Avenir Next","Helvetica Neue",sans-serif;font-size:24px;font-weight:600;fill:#fff}
+.bars .seg.dark{fill:#3b342a}
+.legend{display:flex;flex-wrap:wrap;gap:.1in .35in;font-size:20pt;margin:.05in 0 .1in}
+.lg i{display:inline-block;width:.32in;height:.32in;border-radius:.06in;vertical-align:-.05in;margin-right:.1in}
+.takeaways{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.15in;margin:.1in 0 .05in}
+.takeaways div{background:#efe7d8;border-radius:.16in;padding:.12in .18in;font-size:19pt;line-height:1.25}
+.takeaways b{display:block;font-family:"Avenir Next","Helvetica Neue",sans-serif;font-size:38pt;line-height:1.05;margin-bottom:.05in}
+table{border-collapse:collapse;width:100%;font-size:20pt}
+th{font-family:"Avenir Next","Helvetica Neue",sans-serif;font-size:16.5pt;text-align:left;padding:.07in .1in;background:#efe7d8;line-height:1.15;vertical-align:bottom}
+td{padding:.03in .1in;vertical-align:top}
+tbody tr:nth-child(even) td{background:#f7f2e8}
+td.num,th.num{text-align:right}
+td.num span{color:#6a6152;font-size:15pt;margin-left:.08in;white-space:nowrap}
+td.num{white-space:nowrap}
+.note{font-size:17pt;color:#4a443b;line-height:1.3}
+.strip{display:grid;grid-template-columns:repeat(13,1fr);gap:.05in;margin:.15in 0 .1in}
+.yr{border-radius:.08in;padding:.08in .02in;text-align:center;font-family:"Avenir Next","Helvetica Neue",sans-serif}
+.yr b{display:block;font-size:17pt}
+.yr span{display:block;font-size:11pt;line-height:1.1}
+.yr.none{background:#9c3a1f;color:#fff}
+.yr.own{background:#3d6b7a;color:#fff}
+blockquote{margin:.06in 0;padding:.08in .16in;background:#f4eee3;border-radius:.12in;font-style:italic;font-size:19pt}
+.val td:first-child{width:62%}
+ul.limits{padding-left:.32in;margin:.03in 0;font-size:19pt;line-height:1.24}
+ul.limits li{margin:.04in 0}
+.qr{display:grid;grid-template-columns:2.7in 1fr;gap:.3in;align-items:center;margin-top:.05in}
+.qr svg{width:2.7in;height:2.7in;display:block}
+.qr p{font-size:18pt;margin:.06in 0}
+.url{font-family:"Avenir Next","Helvetica Neue",sans-serif;font-weight:700;font-size:25pt;word-break:break-all}
+footer{font-family:"Avenir Next","Helvetica Neue",sans-serif;font-size:12.5pt;color:#5a5246;line-height:1.3;padding-top:.15in}
+</style></head><body><div class="page">
+<header>
+  <div>
+    <h1>Missing Years</h1>
+    <p class="sub">Which museum artworks have no recorded owner for some year between 1933 and 1945?</p>
+  </div>
+  <div class="by">Vedhanth · InnovArt 2027<br>Museum data pulled 2026-12-17 · numbers built 2026-12-19
+    <div class="warn">A gap is not proof of wrongdoing. It means the museum's published text names no owner for those years.</div>
+  </div>
+</header>
+<main>
+<div class="col">
+  <section>
+    <h2>The question</h2>
+    <p>Museums publish who owned each artwork and when. For European works, 1933–1945 matters most: the 1998 Washington Principles and US museum guidelines ask museums to find and publish gaps in those years. In the text museums already publish, how often is a year missing an owner, and how often is the text too vague to say?</p>
+    <div class="big">
+      <div><b>72,352</b><span>European works made before 1946 with an ownership text</span></div>
+      <div><b>6</b><span>museums, official open data only</span></div>
+      <div><b>18,039</b><span>works read by two separate readers</span></div>
+      <div><b>1,950</b><span>works in random samples for the rates</span></div>
+    </div>
+  </section>
+  <section>
+    <h2>How it works</h2>
+    <div class="flow">
+      <div class="step"><i>1</i><div><b>Read the museum's own text</b><span>Only the published ownership history. No scraping.</span></div></div>
+      <div class="step"><i>2</i><div><b>Two readers pull out owners and dates</b>
+        <div class="two"><div>A rule parser using punctuation and keywords</div><div>Claude, which must copy the exact sentence; if it is not found word for word, the event is dropped</div></div></div></div>
+      <div class="step"><i>3</i><div><b>Plain code builds a year table</b><span>Each year 1933–1945 becomes owner on record, unclear, or no record.</span></div></div>
+      <div class="step"><i>4</i><div><b>Fixed rules give one label</b><span>Seizure mention (quoted from the museum) → Has a gap → Can't tell → Fully documented.</span></div></div>
+      <div class="step"><i>5</i><div><b>Both readers must agree</b><span>If not, a third AI reading breaks the tie, or the work becomes Can't tell.</span></div></div>
+    </div>
+  </section>
+  <section>
+    <h2>One real example</h2>
+    <p><b>Writing Casket</b>, Severo da Ravenna, c. 1525 · Cleveland Museum of Art. Label: <b>Has a gap</b> (rule and AI agree).</p>
+    <div class="strip"><div class="yr none"><b>1933</b><span>no record</span></div><div class="yr none"><b>1934</b><span>no record</span></div><div class="yr none"><b>1935</b><span>no record</span></div><div class="yr none"><b>1936</b><span>no record</span></div><div class="yr none"><b>1937</b><span>no record</span></div><div class="yr none"><b>1938</b><span>no record</span></div><div class="yr none"><b>1939</b><span>no record</span></div><div class="yr none"><b>1940</b><span>no record</span></div><div class="yr own"><b>1941</b><span>owner on record</span></div><div class="yr own"><b>1942</b><span>owner on record</span></div><div class="yr own"><b>1943</b><span>owner on record</span></div><div class="yr own"><b>1944</b><span>owner on record</span></div><div class="yr own"><b>1945</b><span>owner on record</span></div></div>
+    <blockquote>“1941: Hermann Goldschmidt (London, England), sold to the Cleveland Museum of Art, 1941.”</blockquote>
+    <p class="note" style="margin:0">The museum's text names no owner for 1933–1940. That is a question to ask the museum, not an answer.</p>
+  </section>
+</div>
+
+<div class="col">
+  <section>
+    <h2>What I found in random samples</h2>
+    <p class="note">Works made 1500–1945, leaving out works the museum's text shows with one holder for all of 1933–45. Bars show the share of each label in each sample.</p>
+    <div class="legend"><span class="lg"><i style="background:#3d6b7a"></i>Fully documented</span><span class="lg"><i style="background:#9c3a1f"></i>Has a gap</span><span class="lg"><i style="background:#d49a2a"></i>Mentions seizure or forced sale</span><span class="lg"><i style="background:#ddd2bf"></i>Can't tell</span></div>
+    <svg viewBox="0 0 1500 512" class="bars" role="img" aria-label="Share of each label in each museum's random sample"><text x="312" y="38" text-anchor="end" class="mname">Chicago</text>
+      <text x="312" y="64" text-anchor="end" class="mn">n = 450</text><rect x="330" y="10" width="176.33333333333331" height="60" fill="#3d6b7a"/><text x="418.16666666666663" y="50" text-anchor="middle" class="seg ">15.3%</text><rect x="506.3333333333333" y="10" width="130.33333333333331" height="60" fill="#9c3a1f"/><text x="571.5" y="50" text-anchor="middle" class="seg ">11.3%</text><rect x="636.6666666666666" y="10" width="7.666666666666667" height="60" fill="#d49a2a"/><rect x="644.3333333333333" y="10" width="835.6666666666666" height="60" fill="#ddd2bf"/><text x="1062.1666666666665" y="50" text-anchor="middle" class="seg dark">72.7%</text><text x="312" y="120" text-anchor="end" class="mname">Cleveland</text>
+      <text x="312" y="146" text-anchor="end" class="mn">n = 300</text><rect x="330" y="92" width="61.333333333333336" height="60" fill="#3d6b7a"/><rect x="391.3333333333333" y="92" width="49.833333333333336" height="60" fill="#9c3a1f"/><rect x="441.16666666666663" y="92" width="3.8333333333333335" height="60" fill="#d49a2a"/><rect x="444.99999999999994" y="92" width="1035" height="60" fill="#ddd2bf"/><text x="962.5" y="132" text-anchor="middle" class="seg dark">90.0%</text><text x="312" y="202" text-anchor="end" class="mname">Washington (NGA)</text>
+      <text x="312" y="228" text-anchor="end" class="mn">n = 300</text><rect x="330" y="174" width="168.66666666666666" height="60" fill="#3d6b7a"/><text x="414.3333333333333" y="214" text-anchor="middle" class="seg ">14.7%</text><rect x="498.66666666666663" y="174" width="30.666666666666668" height="60" fill="#9c3a1f"/><rect x="529.3333333333333" y="174" width="0" height="60" fill="#d49a2a"/><rect x="529.3333333333333" y="174" width="950.6666666666666" height="60" fill="#ddd2bf"/><text x="1004.6666666666665" y="214" text-anchor="middle" class="seg dark">82.7%</text><text x="312" y="284" text-anchor="end" class="mname">Rijksmuseum</text>
+      <text x="312" y="310" text-anchor="end" class="mn">n = 300</text><rect x="330" y="256" width="410.1666666666667" height="60" fill="#3d6b7a"/><text x="535.0833333333334" y="296" text-anchor="middle" class="seg ">35.7%</text><rect x="740.1666666666667" y="256" width="23" height="60" fill="#9c3a1f"/><rect x="763.1666666666667" y="256" width="0" height="60" fill="#d49a2a"/><rect x="763.1666666666667" y="256" width="716.8333333333333" height="60" fill="#ddd2bf"/><text x="1121.5833333333335" y="296" text-anchor="middle" class="seg dark">62.3%</text><text x="312" y="366" text-anchor="end" class="mname">Princeton</text>
+      <text x="312" y="392" text-anchor="end" class="mn">n = 300</text><rect x="330" y="338" width="149.5" height="60" fill="#3d6b7a"/><text x="404.75" y="378" text-anchor="middle" class="seg ">13.0%</text><rect x="479.5" y="338" width="23" height="60" fill="#9c3a1f"/><rect x="502.5" y="338" width="0" height="60" fill="#d49a2a"/><rect x="502.5" y="338" width="977.5" height="60" fill="#ddd2bf"/><text x="991.25" y="378" text-anchor="middle" class="seg dark">85.0%</text><text x="312" y="448" text-anchor="end" class="mname">Minneapolis (Mia)</text>
+      <text x="312" y="474" text-anchor="end" class="mn">n = 300</text><rect x="330" y="420" width="46" height="60" fill="#3d6b7a"/><rect x="376" y="420" width="26.833333333333336" height="60" fill="#9c3a1f"/><rect x="402.8333333333333" y="420" width="0" height="60" fill="#d49a2a"/><rect x="402.8333333333333" y="420" width="1077.1666666666667" height="60" fill="#ddd2bf"/><text x="941.4166666666667" y="460" text-anchor="middle" class="seg dark">93.7%</text></svg>
+    <div class="takeaways">
+      <div><b>62.3–93.7%</b>of each sample is Can't tell: the text is too vague to place an owner in every year.</div>
+      <div><b>2.0–11.3%</b>of each sample has a year with no owner on record.</div>
+      <div><b>84 of 91</b>sampled gaps have no owner on record for any of the 13 years. That usually means the record starts after the war.</div>
+    </div>
+    <h3>Each rate with its 95% range</h3>
+    <table class="ranges"><thead><tr><th>Museum</th><th class="num">n</th><th class="num">Has a gap</th>
+    <th class="num">Gap, owner named in other years</th><th class="num">Can't tell</th><th class="num">Gap, among works that could be decided</th></tr></thead>
+    <tbody><tr><td>Chicago</td><td class="num">450</td><td class="num"><b>11.3</b> <span>8.7–14.6</span></td>
+      <td class="num">0.2 <span>0.0–1.2</span></td>
+      <td class="num">72.7 <span>68.4–76.6</span></td>
+      <td class="num">41.5 <span>33.1–50.3</span></td></tr><tr><td>Cleveland</td><td class="num">300</td><td class="num"><b>4.3</b> <span>2.5–7.3</span></td>
+      <td class="num">1.0 <span>0.3–2.9</span></td>
+      <td class="num">90.0 <span>86.1–92.9</span></td>
+      <td class="num">43.3 <span>27.4–60.8</span></td></tr><tr><td>Washington (NGA)</td><td class="num">300</td><td class="num"><b>2.7</b> <span>1.4–5.2</span></td>
+      <td class="num">0.0 <span>0.0–1.3</span></td>
+      <td class="num">82.7 <span>78.0–86.5</span></td>
+      <td class="num">15.4 <span>8.0–27.5</span></td></tr><tr><td>Rijksmuseum</td><td class="num">300</td><td class="num"><b>2.0</b> <span>0.9–4.3</span></td>
+      <td class="num">0.7 <span>0.2–2.4</span></td>
+      <td class="num">62.3 <span>56.7–67.6</span></td>
+      <td class="num">5.3 <span>2.5–11.1</span></td></tr><tr><td>Princeton</td><td class="num">300</td><td class="num"><b>2.0</b> <span>0.9–4.3</span></td>
+      <td class="num">0.3 <span>0.1–1.9</span></td>
+      <td class="num">85.0 <span>80.5–88.6</span></td>
+      <td class="num">13.3 <span>6.3–26.2</span></td></tr><tr><td>Minneapolis (Mia)</td><td class="num">300</td><td class="num"><b>2.3</b> <span>1.1–4.7</span></td>
+      <td class="num">0.0 <span>0.0–1.3</span></td>
+      <td class="num">93.7 <span>90.3–95.9</span></td>
+      <td class="num">36.8 <span>19.1–59.0</span></td></tr></tbody></table>
+    <p class="note">Percent of each sample; the smaller numbers beside it are the 95% range (Wilson). "Could be decided" means Fully documented, Has a gap or seizure mention. Can't tell rates differ a lot by museum, so raw gap rates are not a ranking of museums.</p>
+    <h3>When the museum's own text says it</h3>
+    <p class="note" style="margin-top:0">88 checked works quote seizure or forced-sale words from the museum's own text (1 more is marked for a wording check). One of them:</p>
+    <blockquote>“Confiscated by the Einsatzstab Reichsleiter Rosenberg (ERR), German Embassy, Paris [ERR inventory card mentioned above].”</blockquote>
+    <p class="note">Daisies, Henri Matisse, 1939 · Art Institute of Chicago · https://www.artic.edu/artworks/100226</p>
+  </section>
+</div>
+
+<div class="col">
+  <section>
+    <h2>How far to trust it</h2>
+    <table class="val"><tbody>
+      <tr><td>Two readers agree, 60 held-out works (Chicago, Cleveland, NGA)</td><td class="num"><b>56/60</b><span>93.3%, κ 0.821</span></td></tr>
+      <tr><td>… only where either reader gave a definite label</td><td class="num"><b>12/16</b></td></tr>
+      <tr><td>Final label vs an AI + rules answer key (not a human expert)</td><td class="num"><b>58/60</b><span>96.7%, range 88.6–99.1</span></td></tr>
+      <tr><td>"Has a gap" labels the key agreed with</td><td class="num"><b>14/16</b></td></tr>
+      <tr><td>Two readers agree, Rijksmuseum (rules not built on it)</td><td class="num"><b>227/300</b><span>75.7%, κ 0.51</span></td></tr><tr><td>Two readers agree, Princeton (rules not built on it)</td><td class="num"><b>253/300</b><span>84.3%, κ 0.505</span></td></tr><tr><td>Two readers agree, Minneapolis (Mia) (rules not built on it)</td><td class="num"><b>281/300</b><span>93.7%, κ 0.542</span></td></tr>
+    </tbody></table>
+    <h3>The museums' own lists</h3>
+    <p class="note">Of 463 works on Cleveland's Nazi-era research list, 20 (4.3%, range 2.8–6.6) show a gap or seizure mention; 13 of 290 random unlisted works do. At Princeton, 14 of 547 comparable listed works vs 5 of 261 unlisted; the difference (-2.1 to +2.7 points) includes zero. Listed works have been researched, so their text is fuller or carefully hedged: the lists and this tool measure different things.</p>
+  </section>
+  <section>
+    <h2>Limits</h2>
+    <ul class="limits">
+      <li>No human expert answer key yet. Checks are AI, code rules and my own review; I am not a provenance expert.</li>
+      <li>Published text only. A gap may be filled in the museum's files.</li>
+      <li>Most works are Can't tell, and the works that can be decided may differ from the rest.</li>
+      <li>Rules were shaped on Chicago, Cleveland and NGA text, so they travel less well to other museums.</li>
+      <li>Name matches (1,564 checked works name someone on a public list) mean a name is on a list, nothing more.</li>
+      <li>The tool never says looted or stolen in its own voice. Seizure labels quote the museum's own sentence.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>See it, use the data</h2>
+    <div class="qr"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" shape-rendering="crispEdges"><path stroke="#1d1b18" d="M0 0.5h7m3 0h4m2 0h1m2 0h1m2 0h7M0 1.5h1m5 0h1m2 0h1m1 0h5m2 0h1m3 0h1m5 0h1M0 2.5h1m1 0h3m1 0h1m3 0h1m2 0h1m2 0h5m1 0h1m1 0h3m1 0h1M0 3.5h1m1 0h3m1 0h1m2 0h2m1 0h4m2 0h1m3 0h1m1 0h3m1 0h1M0 4.5h1m1 0h3m1 0h1m2 0h2m2 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1M0 5.5h1m5 0h1m1 0h1m1 0h1m1 0h3m3 0h2m2 0h1m5 0h1M0 6.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M11 7.5h1m2 0h1m2 0h3M0 8.5h1m2 0h1m1 0h2m1 0h1m3 0h1m2 0h1m4 0h2m1 0h1M1 9.5h2m2 0h1m5 0h1m2 0h2m1 0h2m1 0h3m2 0h1m2 0h1M2 10.5h1m1 0h5m7 0h5m1 0h2m1 0h3M0 11.5h1m4 0h1m2 0h1m5 0h2m4 0h1m5 0h2M0 12.5h7m1 0h1m1 0h3m3 0h2m3 0h3m1 0h1m1 0h2M2 13.5h4m1 0h3m5 0h1m1 0h1m1 0h3M0 14.5h2m1 0h2m1 0h1m2 0h2m1 0h1m2 0h2m1 0h1m1 0h2m3 0h4M2 15.5h1m1 0h1m4 0h2m2 0h2m1 0h4m1 0h3m1 0h1m1 0h1M6 16.5h3m1 0h6m1 0h1m1 0h3m1 0h1m3 0h1M1 17.5h5m2 0h1m2 0h2m2 0h1m5 0h3m1 0h1m2 0h1M0 18.5h1m1 0h2m1 0h5m1 0h3m2 0h1m4 0h4m2 0h2M3 19.5h1m3 0h2m2 0h1m1 0h1m1 0h4m1 0h1m2 0h2m2 0h2M0 20.5h1m3 0h4m2 0h1m1 0h1m1 0h1m5 0h5m1 0h1M8 21.5h2m1 0h3m2 0h1m2 0h2m3 0h1m1 0h3M0 22.5h7m2 0h1m2 0h3m5 0h1m1 0h1m1 0h1m2 0h1M0 23.5h1m5 0h1m1 0h1m2 0h3m1 0h1m4 0h1m3 0h4M0 24.5h1m1 0h3m1 0h1m3 0h2m2 0h1m2 0h2m1 0h5m3 0h1M0 25.5h1m1 0h3m1 0h1m1 0h1m2 0h2m1 0h1m4 0h1m1 0h7M0 26.5h1m1 0h3m1 0h1m3 0h1m2 0h1m6 0h1m3 0h3m1 0h1M0 27.5h1m5 0h1m4 0h1m2 0h2m1 0h1m2 0h1m1 0h1m4 0h1M0 28.5h7m1 0h1m1 0h5m2 0h1m2 0h2m1 0h1m1 0h1m1 0h1"/></svg>
+<div>
+      <p class="url">missing-years.vercel.app</p>
+      <p>Every work links to the museum's page. The data page has 72,352 works, 164,991 ownership events and 479,974 year rows, with a codebook and checksums (labels CC BY 4.0).</p>
+      <p class="note">I'd love to hear from provenance researchers: what would make this useful to you?</p>
+    </div></div>
+  </section>
+</div>
+</main>
+<footer>
+Sources: open data of the Art Institute of Chicago, Cleveland Museum of Art, National Gallery of Art, Rijksmuseum, Princeton University Art Museum, Minneapolis Institute of Art (https://api.artic.edu/docs/ · https://openaccess-api.clevelandart.org/ · https://github.com/NationalGalleryOfArt/opendata · https://data.rijksmuseum.nl/policy/ · https://github.com/Princeton-University-Art-Museum/puam-api-docs · https://github.com/artsmia/collection), pulled 2026-12-17. Numbers: public/data/manifest.json and data/live/stats.json, read by docs/chapter/tools/poster.cjs on 2026-12-19; example from public/data/timeline.csv and events.csv. 95% ranges are Wilson intervals.
+Prior work: Mariani (2023), Structured Provenance Events Dataset from the Art Institute of Chicago, https://doi.org/10.5281/zenodo.15655528 (Mariani 2023, CC-BY 4.0): 11,392 AIC records turned into events, no gap labels. References: Washington Conference Principles on Nazi-Confiscated Art (1998); AAM Guidelines Concerning the Unlawful Appropriation of Objects During the Nazi Era (1999, amended 2001).
+Built with Claude Code (Anthropic) and Claude (Sonnet) as the AI reader. Name lists: ERR Project owner list; 1946 OSS ALIU Red Flag Names.
+</footer>
+</div></body></html>

@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Missing Years lens",
+  "short_name": "Missing Years",
+  "version": "0.1.0",
+  "description": "On an Art Institute of Chicago, Cleveland Museum of Art or National Gallery of Art work page, shows who the museum records as owning it in 1933–45.",
+  "background": { "service_worker": "src/background.js" },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.artic.edu/artworks/*",
+        "https://artic.edu/artworks/*",
+        "https://www.clevelandart.org/art/*",
+        "https://clevelandart.org/art/*",
+        "https://www.nga.gov/artworks/*",
+        "https://www.nga.gov/collection/art-object-page.*"
+      ],
+      "js": ["src/lens-core.js", "src/content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "permissions": []
+}

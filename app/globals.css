@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f5f1e8;
+  --paper-deep: #ece5d6;
+  --card: #fbf9f4;
+  --ink: #1f1c18;
+  --ink-soft: #57504a;
+  --accent: #6b2f2a;
+  --era: #e6dcc6;
+  --gap: #c9902b;
+  --gap-soft: #f3e2bf;
+  --unclear: #8c95a3;
+  --seized: #8a3a32;
+  --ok: #4f6b55;
+  --cant: #66707d;
+  --shadow: 0 1px 2px rgb(31 28 24 / 0.05), 0 8px 24px -12px rgb(31 28 24 / 0.18);
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-deep: var(--paper-deep);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-accent: var(--accent);
+  --color-era: var(--era);
+  --color-gap: var(--gap);
+  --color-gap-soft: var(--gap-soft);
+  --font-serif: var(--font-newsreader);
+  --font-sans: var(--font-public-sans);
+  --shadow-soft: var(--shadow);
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.hatch-gap {
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--gap-soft) 0 6px,
+    #e9cf98 6px 9px
+  );
+}
+
+.hatch-unclear {
+  background: repeating-linear-gradient(
+    90deg,
+    #dfe2e7 0 4px,
+    #c9ced6 4px 6px
+  );
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .grow-in {
+    animation: grow 700ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    transform-origin: left center;
+  }
+  @keyframes grow {
+    from { transform: scaleX(0.6); opacity: 0; }
+    to { transform: scaleX(1); opacity: 1; }
+  }
+}

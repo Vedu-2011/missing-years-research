@@ -1,0 +1,1820 @@
+{
+  "_about": "Placeholder -> where the number lives. files: short name -> path (relative to IA_READER_DIR, default ~/Hackathons/_data/innovart/reader). op: get (default) | len | sum | sumlen | ratio (100*paths[0]/paths[1]) | wilson_lo / wilson_hi (95% Wilson range in %, paths[0]=hits, paths[1]=n). Array steps may be integers. fmt: int | pct1 | pct0 | raw. Round 2 (Dec 17 2026): gap shares are one decimal; answer key + flag comparison + look-closer added. Every number is read from the _data files, never typed.",
+  "files": {
+    "stats": "out/stats.json",
+    "agree": "results/agreement.json",
+    "flags": "results/museum-flags-compare.json",
+    "key": "results/answer-key.json",
+    "look": "out/look_closer.json",
+    "site": "@repo/data/live/stats.json",
+    "r5agree": "results/r5-agreement.json",
+    "puamlist": "results/princeton-nazi-list-check.json",
+    "explore": "@repo/data/live/explore.json"
+  },
+  "keys": {
+    "stats_made": {
+      "file": "stats",
+      "path": [
+        "made"
+      ],
+      "fmt": "raw"
+    },
+    "works_in_scope": {
+      "file": "site",
+      "op": "sum",
+      "paths": [
+        [
+          "museums",
+          0,
+          "works_total"
+        ],
+        [
+          "museums",
+          1,
+          "works_total"
+        ],
+        [
+          "museums",
+          2,
+          "works_total"
+        ],
+        [
+          "museums",
+          3,
+          "works_total"
+        ],
+        [
+          "museums",
+          4,
+          "works_total"
+        ],
+        [
+          "museums",
+          5,
+          "works_total"
+        ]
+      ],
+      "fmt": "int"
+    },
+    "ai_checked_total": {
+      "file": "site",
+      "path": [
+        "ai_checked_total"
+      ],
+      "fmt": "int"
+    },
+    "aic_sample_n": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "AIC",
+        "random_sample",
+        "n"
+      ],
+      "fmt": "int"
+    },
+    "cma_sample_n": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "CMA",
+        "random_sample",
+        "n"
+      ],
+      "fmt": "int"
+    },
+    "nga_sample_n": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "NGA",
+        "random_sample",
+        "n"
+      ],
+      "fmt": "int"
+    },
+    "aic_cant_tell_pct": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "AIC",
+        "random_sample",
+        "final_label_pct",
+        "Can't tell"
+      ],
+      "fmt": "pct0"
+    },
+    "cma_cant_tell_pct": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "CMA",
+        "random_sample",
+        "final_label_pct",
+        "Can't tell"
+      ],
+      "fmt": "pct0"
+    },
+    "nga_cant_tell_pct": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "NGA",
+        "random_sample",
+        "final_label_pct",
+        "Can't tell"
+      ],
+      "fmt": "pct0"
+    },
+    "aic_gap_pct": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "AIC",
+        "random_sample",
+        "final_label_pct",
+        "Has a gap"
+      ],
+      "fmt": "pct1"
+    },
+    "aic_gap_lo": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "AIC",
+        "random_sample",
+        "has_gap_95ci_pct",
+        0
+      ],
+      "fmt": "pct1"
+    },
+    "aic_gap_hi": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "AIC",
+        "random_sample",
+        "has_gap_95ci_pct",
+        1
+      ],
+      "fmt": "pct1"
+    },
+    "cma_gap_pct": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "CMA",
+        "random_sample",
+        "final_label_pct",
+        "Has a gap"
+      ],
+      "fmt": "pct1"
+    },
+    "cma_gap_lo": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "CMA",
+        "random_sample",
+        "has_gap_95ci_pct",
+        0
+      ],
+      "fmt": "pct1"
+    },
+    "cma_gap_hi": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "CMA",
+        "random_sample",
+        "has_gap_95ci_pct",
+        1
+      ],
+      "fmt": "pct1"
+    },
+    "seizure_total": {
+      "file": "stats",
+      "op": "sumlen",
+      "paths": [
+        [
+          "museums",
+          "AIC",
+          "verified_seizure_mentions"
+        ],
+        [
+          "museums",
+          "CMA",
+          "verified_seizure_mentions"
+        ],
+        [
+          "museums",
+          "NGA",
+          "verified_seizure_mentions"
+        ],
+        [
+          "museums",
+          "RIJKS",
+          "verified_seizure_mentions"
+        ],
+        [
+          "museums",
+          "PUAM",
+          "verified_seizure_mentions"
+        ],
+        [
+          "museums",
+          "MIA",
+          "verified_seizure_mentions"
+        ]
+      ],
+      "fmt": "int"
+    },
+    "heldout_n": {
+      "file": "agree",
+      "path": [
+        "headline_spec_set_random_60",
+        "n"
+      ],
+      "fmt": "int"
+    },
+    "heldout_agree_pct": {
+      "file": "agree",
+      "path": [
+        "headline_spec_set_random_60",
+        "label_agreement_pct"
+      ],
+      "fmt": "pct0"
+    },
+    "definite_agree": {
+      "file": "agree",
+      "path": [
+        "headline_spec_set_random_60",
+        "definite_labels_agree"
+      ],
+      "fmt": "int"
+    },
+    "definite_n": {
+      "file": "agree",
+      "path": [
+        "headline_spec_set_random_60",
+        "works_where_either_path_gave_definite_label"
+      ],
+      "fmt": "int"
+    },
+    "dropped_not_verbatim": {
+      "file": "agree",
+      "path": [
+        "heldout_all_90",
+        "ai_events_dropped_not_verbatim"
+      ],
+      "fmt": "int"
+    },
+    "cma_flagged_in_scope": {
+      "file": "flags",
+      "path": [
+        "cma_flagged_in_scope"
+      ],
+      "fmt": "int"
+    },
+    "cma_flag_checked": {
+      "file": "flags",
+      "path": [
+        "ai_checked"
+      ],
+      "fmt": "int"
+    },
+    "cma_flag_gap_or_seizure": {
+      "file": "flags",
+      "path": [
+        "has_gap_or_seizure"
+      ],
+      "fmt": "int"
+    },
+    "cma_flag_cant_tell": {
+      "file": "flags",
+      "path": [
+        "final_label_counts",
+        "Can't tell"
+      ],
+      "fmt": "int"
+    },
+    "cma_flag_fully_doc": {
+      "file": "flags",
+      "path": [
+        "final_label_counts",
+        "Fully documented"
+      ],
+      "fmt": "int"
+    },
+    "ai_spend_usd": {
+      "file": "stats",
+      "path": [
+        "ai_spend_usd_logged"
+      ],
+      "fmt": "pct1"
+    },
+    "heldout90_agree": {
+      "file": "agree",
+      "path": [
+        "heldout_all_90",
+        "label_agree"
+      ],
+      "fmt": "int"
+    },
+    "heldout90_n": {
+      "file": "agree",
+      "path": [
+        "heldout_all_90",
+        "n"
+      ],
+      "fmt": "int"
+    },
+    "nga_gap_lo": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "NGA",
+        "random_sample",
+        "has_gap_95ci_pct",
+        0
+      ],
+      "fmt": "pct1"
+    },
+    "nga_gap_hi": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "NGA",
+        "random_sample",
+        "has_gap_95ci_pct",
+        1
+      ],
+      "fmt": "pct1"
+    },
+    "aic_gap_n": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "AIC",
+        "random_sample",
+        "final_label_counts",
+        "Has a gap"
+      ],
+      "fmt": "int"
+    },
+    "aic_population": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "AIC",
+        "random_sample",
+        "population"
+      ],
+      "fmt": "int"
+    },
+    "aic_est_lo": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "AIC",
+        "random_sample",
+        "estimated_has_a_gap_works",
+        0
+      ],
+      "fmt": "int"
+    },
+    "aic_est_hi": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "AIC",
+        "random_sample",
+        "estimated_has_a_gap_works",
+        1
+      ],
+      "fmt": "int"
+    },
+    "aic_cant_lo": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "AIC",
+        "random_sample",
+        "cant_tell_95ci_pct",
+        0
+      ],
+      "fmt": "pct0"
+    },
+    "aic_cant_hi": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "AIC",
+        "random_sample",
+        "cant_tell_95ci_pct",
+        1
+      ],
+      "fmt": "pct0"
+    },
+    "cma_gap_n": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "CMA",
+        "random_sample",
+        "final_label_counts",
+        "Has a gap"
+      ],
+      "fmt": "int"
+    },
+    "cma_population": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "CMA",
+        "random_sample",
+        "population"
+      ],
+      "fmt": "int"
+    },
+    "cma_est_lo": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "CMA",
+        "random_sample",
+        "estimated_has_a_gap_works",
+        0
+      ],
+      "fmt": "int"
+    },
+    "cma_est_hi": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "CMA",
+        "random_sample",
+        "estimated_has_a_gap_works",
+        1
+      ],
+      "fmt": "int"
+    },
+    "cma_cant_lo": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "CMA",
+        "random_sample",
+        "cant_tell_95ci_pct",
+        0
+      ],
+      "fmt": "pct0"
+    },
+    "cma_cant_hi": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "CMA",
+        "random_sample",
+        "cant_tell_95ci_pct",
+        1
+      ],
+      "fmt": "pct0"
+    },
+    "nga_gap_pct": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "NGA",
+        "random_sample",
+        "final_label_pct",
+        "Has a gap"
+      ],
+      "fmt": "pct1"
+    },
+    "nga_gap_n": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "NGA",
+        "random_sample",
+        "final_label_counts",
+        "Has a gap"
+      ],
+      "fmt": "int"
+    },
+    "nga_population": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "NGA",
+        "random_sample",
+        "population"
+      ],
+      "fmt": "int"
+    },
+    "nga_est_lo": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "NGA",
+        "random_sample",
+        "estimated_has_a_gap_works",
+        0
+      ],
+      "fmt": "int"
+    },
+    "nga_est_hi": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "NGA",
+        "random_sample",
+        "estimated_has_a_gap_works",
+        1
+      ],
+      "fmt": "int"
+    },
+    "nga_cant_lo": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "NGA",
+        "random_sample",
+        "cant_tell_95ci_pct",
+        0
+      ],
+      "fmt": "pct0"
+    },
+    "nga_cant_hi": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "NGA",
+        "random_sample",
+        "cant_tell_95ci_pct",
+        1
+      ],
+      "fmt": "pct0"
+    },
+    "key_n": {
+      "file": "key",
+      "path": [
+        "n"
+      ],
+      "fmt": "int"
+    },
+    "key_agree": {
+      "file": "key",
+      "path": [
+        "product_vs_final_key",
+        "agree"
+      ],
+      "fmt": "int"
+    },
+    "key_pct": {
+      "file": "key",
+      "path": [
+        "product_vs_final_key",
+        "pct"
+      ],
+      "fmt": "pct1"
+    },
+    "key_lo": {
+      "file": "key",
+      "path": [
+        "product_vs_final_key",
+        "wilson_95_pct",
+        0
+      ],
+      "fmt": "pct1"
+    },
+    "key_hi": {
+      "file": "key",
+      "path": [
+        "product_vs_final_key",
+        "wilson_95_pct",
+        1
+      ],
+      "fmt": "pct1"
+    },
+    "key_blind_agree": {
+      "file": "key",
+      "path": [
+        "product_vs_blind_opus",
+        "agree"
+      ],
+      "fmt": "int"
+    },
+    "key_gap_said": {
+      "file": "key",
+      "path": [
+        "by_product_label",
+        "Has a gap",
+        "product_said"
+      ],
+      "fmt": "int"
+    },
+    "key_gap_agree": {
+      "file": "key",
+      "path": [
+        "by_product_label",
+        "Has a gap",
+        "key_agrees"
+      ],
+      "fmt": "int"
+    },
+    "key_fd_said": {
+      "file": "key",
+      "path": [
+        "by_product_label",
+        "Fully documented",
+        "product_said"
+      ],
+      "fmt": "int"
+    },
+    "key_seiz_said": {
+      "file": "key",
+      "path": [
+        "by_product_label",
+        "Mentions seizure or forced sale",
+        "product_said"
+      ],
+      "fmt": "int"
+    },
+    "key_cant_said": {
+      "file": "key",
+      "path": [
+        "by_product_label",
+        "Can't tell",
+        "product_said"
+      ],
+      "fmt": "int"
+    },
+    "key_gap_years_same": {
+      "file": "key",
+      "path": [
+        "gap_years_when_both_say_gap",
+        "identical"
+      ],
+      "fmt": "int"
+    },
+    "key_gap_years_of": {
+      "file": "key",
+      "path": [
+        "gap_years_when_both_say_gap",
+        "of"
+      ],
+      "fmt": "int"
+    },
+    "cma_flag_pct": {
+      "file": "flags",
+      "path": [
+        "has_gap_or_seizure_pct"
+      ],
+      "fmt": "pct1"
+    },
+    "cma_flag_lo": {
+      "file": "flags",
+      "path": [
+        "has_gap_or_seizure_95ci_pct",
+        0
+      ],
+      "fmt": "pct1"
+    },
+    "cma_flag_hi": {
+      "file": "flags",
+      "path": [
+        "has_gap_or_seizure_95ci_pct",
+        1
+      ],
+      "fmt": "pct1"
+    },
+    "cma_flag_gap": {
+      "file": "flags",
+      "path": [
+        "final_label_counts",
+        "Has a gap"
+      ],
+      "fmt": "int"
+    },
+    "cma_flag_seizure": {
+      "file": "flags",
+      "path": [
+        "final_label_counts",
+        "Mentions seizure or forced sale"
+      ],
+      "fmt": "int"
+    },
+    "unflag_n": {
+      "file": "flags",
+      "path": [
+        "cma_random_sample_not_flagged",
+        "n"
+      ],
+      "fmt": "int"
+    },
+    "unflag_hit": {
+      "file": "flags",
+      "path": [
+        "cma_random_sample_not_flagged",
+        "has_gap_or_seizure"
+      ],
+      "fmt": "int"
+    },
+    "unflag_pct": {
+      "file": "flags",
+      "op": "ratio",
+      "paths": [
+        [
+          "cma_random_sample_not_flagged",
+          "has_gap_or_seizure"
+        ],
+        [
+          "cma_random_sample_not_flagged",
+          "n"
+        ]
+      ],
+      "fmt": "pct1"
+    },
+    "unflag_lo": {
+      "file": "flags",
+      "op": "wilson_lo",
+      "paths": [
+        [
+          "cma_random_sample_not_flagged",
+          "has_gap_or_seizure"
+        ],
+        [
+          "cma_random_sample_not_flagged",
+          "n"
+        ]
+      ],
+      "fmt": "pct1"
+    },
+    "unflag_hi": {
+      "file": "flags",
+      "op": "wilson_hi",
+      "paths": [
+        [
+          "cma_random_sample_not_flagged",
+          "has_gap_or_seizure"
+        ],
+        [
+          "cma_random_sample_not_flagged",
+          "n"
+        ]
+      ],
+      "fmt": "pct1"
+    },
+    "look_n": {
+      "file": "look",
+      "op": "len",
+      "path": [],
+      "fmt": "int"
+    },
+    "casket_sentence": {
+      "file": "look",
+      "path": [
+        "id=cma-120924",
+        "matches",
+        0,
+        "provenanceSentence"
+      ],
+      "fmt": "raw"
+    },
+    "casket_title": {
+      "file": "look",
+      "path": [
+        "id=cma-120924",
+        "matches",
+        0,
+        "title"
+      ],
+      "fmt": "raw"
+    },
+    "casket_name": {
+      "file": "look",
+      "path": [
+        "id=cma-120924",
+        "matches",
+        0,
+        "matchedName"
+      ],
+      "fmt": "raw"
+    },
+    "casket_gap_first": {
+      "file": "look",
+      "path": [
+        "id=cma-120924",
+        "gap_years",
+        0
+      ],
+      "fmt": "raw"
+    },
+    "casket_gap_last": {
+      "file": "look",
+      "path": [
+        "id=cma-120924",
+        "gap_years",
+        -1
+      ],
+      "fmt": "raw"
+    },
+    "look_title_1": {
+      "file": "look",
+      "path": [
+        "id=cma-149041",
+        "matches",
+        0,
+        "title"
+      ],
+      "fmt": "raw"
+    },
+    "look_title_2": {
+      "file": "look",
+      "path": [
+        "id=cma-141485",
+        "matches",
+        0,
+        "title"
+      ],
+      "fmt": "raw"
+    },
+    "look_sent_1": {
+      "file": "look",
+      "path": [
+        "id=cma-149041",
+        "matches",
+        0,
+        "provenanceSentence"
+      ],
+      "fmt": "raw"
+    },
+    "look_sent_2": {
+      "file": "look",
+      "path": [
+        "id=cma-141485",
+        "matches",
+        0,
+        "provenanceSentence"
+      ],
+      "fmt": "raw"
+    },
+    "look_name_1": {
+      "file": "look",
+      "path": [
+        "id=cma-149041",
+        "matches",
+        0,
+        "matchedName"
+      ],
+      "fmt": "raw"
+    },
+    "look_name_2": {
+      "file": "look",
+      "path": [
+        "id=cma-141485",
+        "matches",
+        0,
+        "matchedName"
+      ],
+      "fmt": "raw"
+    },
+    "names_matched": {
+      "file": "stats",
+      "path": [
+        "names_join",
+        "works_with_any_match_not_museum_held_whole_window"
+      ],
+      "fmt": "int"
+    },
+    "verified_gap_total": {
+      "file": "stats",
+      "path": [
+        "names_join",
+        "verified_has_a_gap_works"
+      ],
+      "fmt": "int"
+    },
+    "key_gap_wrong": {
+      "file": "key",
+      "path": [
+        "by_product_label",
+        "Has a gap",
+        "key_disagrees_with",
+        "Can't tell"
+      ],
+      "fmt": "int"
+    },
+    "cma_flag_fd_pct": {
+      "file": "flags",
+      "op": "ratio",
+      "paths": [
+        [
+          "final_label_counts",
+          "Fully documented"
+        ],
+        [
+          "ai_checked"
+        ]
+      ],
+      "fmt": "pct0"
+    },
+    "unflag_fd_pct": {
+      "file": "flags",
+      "op": "ratio",
+      "paths": [
+        [
+          "cma_random_sample_not_flagged",
+          "final_label_counts",
+          "Fully documented"
+        ],
+        [
+          "cma_random_sample_not_flagged",
+          "n"
+        ]
+      ],
+      "fmt": "pct0"
+    },
+    "key_gap_pct": {
+      "file": "key",
+      "op": "ratio",
+      "paths": [
+        [
+          "by_product_label",
+          "Has a gap",
+          "key_agrees"
+        ],
+        [
+          "by_product_label",
+          "Has a gap",
+          "product_said"
+        ]
+      ],
+      "fmt": "pct1"
+    },
+    "aic_dec_k": {
+      "file": "site",
+      "path": [
+        "museums",
+        0,
+        "sample",
+        "decidable_gap",
+        "k"
+      ],
+      "fmt": "int"
+    },
+    "aic_dec_n": {
+      "file": "site",
+      "path": [
+        "museums",
+        0,
+        "sample",
+        "decidable_gap",
+        "n"
+      ],
+      "fmt": "int"
+    },
+    "aic_dec_pct": {
+      "file": "site",
+      "path": [
+        "museums",
+        0,
+        "sample",
+        "decidable_gap",
+        "pct"
+      ],
+      "fmt": "pct1"
+    },
+    "aic_dec_lo": {
+      "file": "site",
+      "path": [
+        "museums",
+        0,
+        "sample",
+        "decidable_gap",
+        "lo"
+      ],
+      "fmt": "pct1"
+    },
+    "aic_dec_hi": {
+      "file": "site",
+      "path": [
+        "museums",
+        0,
+        "sample",
+        "decidable_gap",
+        "hi"
+      ],
+      "fmt": "pct1"
+    },
+    "aic_gap_whole_k": {
+      "file": "site",
+      "path": [
+        "museums",
+        0,
+        "sample",
+        "gap_whole",
+        "k"
+      ],
+      "fmt": "int"
+    },
+    "aic_gap_between_k": {
+      "file": "site",
+      "path": [
+        "museums",
+        0,
+        "sample",
+        "gap_between",
+        "k"
+      ],
+      "fmt": "int"
+    },
+    "cma_dec_k": {
+      "file": "site",
+      "path": [
+        "museums",
+        1,
+        "sample",
+        "decidable_gap",
+        "k"
+      ],
+      "fmt": "int"
+    },
+    "cma_dec_n": {
+      "file": "site",
+      "path": [
+        "museums",
+        1,
+        "sample",
+        "decidable_gap",
+        "n"
+      ],
+      "fmt": "int"
+    },
+    "cma_dec_pct": {
+      "file": "site",
+      "path": [
+        "museums",
+        1,
+        "sample",
+        "decidable_gap",
+        "pct"
+      ],
+      "fmt": "pct1"
+    },
+    "cma_dec_lo": {
+      "file": "site",
+      "path": [
+        "museums",
+        1,
+        "sample",
+        "decidable_gap",
+        "lo"
+      ],
+      "fmt": "pct1"
+    },
+    "cma_dec_hi": {
+      "file": "site",
+      "path": [
+        "museums",
+        1,
+        "sample",
+        "decidable_gap",
+        "hi"
+      ],
+      "fmt": "pct1"
+    },
+    "cma_gap_whole_k": {
+      "file": "site",
+      "path": [
+        "museums",
+        1,
+        "sample",
+        "gap_whole",
+        "k"
+      ],
+      "fmt": "int"
+    },
+    "cma_gap_between_k": {
+      "file": "site",
+      "path": [
+        "museums",
+        1,
+        "sample",
+        "gap_between",
+        "k"
+      ],
+      "fmt": "int"
+    },
+    "nga_dec_k": {
+      "file": "site",
+      "path": [
+        "museums",
+        2,
+        "sample",
+        "decidable_gap",
+        "k"
+      ],
+      "fmt": "int"
+    },
+    "nga_dec_n": {
+      "file": "site",
+      "path": [
+        "museums",
+        2,
+        "sample",
+        "decidable_gap",
+        "n"
+      ],
+      "fmt": "int"
+    },
+    "nga_dec_pct": {
+      "file": "site",
+      "path": [
+        "museums",
+        2,
+        "sample",
+        "decidable_gap",
+        "pct"
+      ],
+      "fmt": "pct1"
+    },
+    "nga_dec_lo": {
+      "file": "site",
+      "path": [
+        "museums",
+        2,
+        "sample",
+        "decidable_gap",
+        "lo"
+      ],
+      "fmt": "pct1"
+    },
+    "nga_dec_hi": {
+      "file": "site",
+      "path": [
+        "museums",
+        2,
+        "sample",
+        "decidable_gap",
+        "hi"
+      ],
+      "fmt": "pct1"
+    },
+    "nga_gap_whole_k": {
+      "file": "site",
+      "path": [
+        "museums",
+        2,
+        "sample",
+        "gap_whole",
+        "k"
+      ],
+      "fmt": "int"
+    },
+    "nga_gap_between_k": {
+      "file": "site",
+      "path": [
+        "museums",
+        2,
+        "sample",
+        "gap_between",
+        "k"
+      ],
+      "fmt": "int"
+    },
+    "rijks_works": {
+      "file": "site",
+      "path": [
+        "museums",
+        3,
+        "works_total"
+      ],
+      "fmt": "int"
+    },
+    "all_works": {
+      "file": "site",
+      "op": "sum",
+      "paths": [
+        [
+          "museums",
+          0,
+          "works_total"
+        ],
+        [
+          "museums",
+          1,
+          "works_total"
+        ],
+        [
+          "museums",
+          2,
+          "works_total"
+        ],
+        [
+          "museums",
+          3,
+          "works_total"
+        ]
+      ],
+      "fmt": "int"
+    },
+    "rijks_sample_n": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "RIJKS",
+        "random_sample",
+        "n"
+      ],
+      "fmt": "int"
+    },
+    "rijks_cant_tell_pct": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "RIJKS",
+        "random_sample",
+        "final_label_pct",
+        "Can't tell"
+      ],
+      "fmt": "pct0"
+    },
+    "rijks_gap_lo": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "RIJKS",
+        "random_sample",
+        "has_gap_95ci_pct",
+        0
+      ],
+      "fmt": "pct1"
+    },
+    "rijks_gap_hi": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "RIJKS",
+        "random_sample",
+        "has_gap_95ci_pct",
+        1
+      ],
+      "fmt": "pct1"
+    },
+    "rijks_gap_pct": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "RIJKS",
+        "random_sample",
+        "final_label_pct",
+        "Has a gap"
+      ],
+      "fmt": "pct1"
+    },
+    "rijks_gap_n": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "RIJKS",
+        "random_sample",
+        "final_label_counts",
+        "Has a gap"
+      ],
+      "fmt": "int"
+    },
+    "rijks_population": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "RIJKS",
+        "random_sample",
+        "population"
+      ],
+      "fmt": "int"
+    },
+    "rijks_est_lo": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "RIJKS",
+        "random_sample",
+        "estimated_has_a_gap_works",
+        0
+      ],
+      "fmt": "int"
+    },
+    "rijks_est_hi": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "RIJKS",
+        "random_sample",
+        "estimated_has_a_gap_works",
+        1
+      ],
+      "fmt": "int"
+    },
+    "rijks_cant_lo": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "RIJKS",
+        "random_sample",
+        "cant_tell_95ci_pct",
+        0
+      ],
+      "fmt": "pct0"
+    },
+    "rijks_cant_hi": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "RIJKS",
+        "random_sample",
+        "cant_tell_95ci_pct",
+        1
+      ],
+      "fmt": "pct0"
+    },
+    "rijks_scope": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "RIJKS",
+        "works_in_scope_with_text"
+      ],
+      "fmt": "int"
+    },
+    "rijks_dec_k": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "RIJKS",
+        "random_sample",
+        "decidable",
+        "has_gap"
+      ],
+      "fmt": "int"
+    },
+    "rijks_dec_n": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "RIJKS",
+        "random_sample",
+        "decidable",
+        "n"
+      ],
+      "fmt": "int"
+    },
+    "puam_sample_n": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "PUAM",
+        "random_sample",
+        "n"
+      ],
+      "fmt": "int"
+    },
+    "puam_cant_tell_pct": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "PUAM",
+        "random_sample",
+        "final_label_pct",
+        "Can't tell"
+      ],
+      "fmt": "pct0"
+    },
+    "puam_gap_lo": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "PUAM",
+        "random_sample",
+        "has_gap_95ci_pct",
+        0
+      ],
+      "fmt": "pct1"
+    },
+    "puam_gap_hi": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "PUAM",
+        "random_sample",
+        "has_gap_95ci_pct",
+        1
+      ],
+      "fmt": "pct1"
+    },
+    "puam_gap_pct": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "PUAM",
+        "random_sample",
+        "final_label_pct",
+        "Has a gap"
+      ],
+      "fmt": "pct1"
+    },
+    "puam_gap_n": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "PUAM",
+        "random_sample",
+        "final_label_counts",
+        "Has a gap"
+      ],
+      "fmt": "int"
+    },
+    "puam_population": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "PUAM",
+        "random_sample",
+        "population"
+      ],
+      "fmt": "int"
+    },
+    "puam_est_lo": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "PUAM",
+        "random_sample",
+        "estimated_has_a_gap_works",
+        0
+      ],
+      "fmt": "int"
+    },
+    "puam_est_hi": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "PUAM",
+        "random_sample",
+        "estimated_has_a_gap_works",
+        1
+      ],
+      "fmt": "int"
+    },
+    "puam_cant_lo": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "PUAM",
+        "random_sample",
+        "cant_tell_95ci_pct",
+        0
+      ],
+      "fmt": "pct0"
+    },
+    "puam_cant_hi": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "PUAM",
+        "random_sample",
+        "cant_tell_95ci_pct",
+        1
+      ],
+      "fmt": "pct0"
+    },
+    "puam_scope": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "PUAM",
+        "works_in_scope_with_text"
+      ],
+      "fmt": "int"
+    },
+    "puam_dec_k": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "PUAM",
+        "random_sample",
+        "decidable",
+        "has_gap"
+      ],
+      "fmt": "int"
+    },
+    "puam_dec_n": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "PUAM",
+        "random_sample",
+        "decidable",
+        "n"
+      ],
+      "fmt": "int"
+    },
+    "mia_sample_n": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "MIA",
+        "random_sample",
+        "n"
+      ],
+      "fmt": "int"
+    },
+    "mia_cant_tell_pct": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "MIA",
+        "random_sample",
+        "final_label_pct",
+        "Can't tell"
+      ],
+      "fmt": "pct0"
+    },
+    "mia_gap_lo": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "MIA",
+        "random_sample",
+        "has_gap_95ci_pct",
+        0
+      ],
+      "fmt": "pct1"
+    },
+    "mia_gap_hi": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "MIA",
+        "random_sample",
+        "has_gap_95ci_pct",
+        1
+      ],
+      "fmt": "pct1"
+    },
+    "mia_gap_pct": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "MIA",
+        "random_sample",
+        "final_label_pct",
+        "Has a gap"
+      ],
+      "fmt": "pct1"
+    },
+    "mia_gap_n": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "MIA",
+        "random_sample",
+        "final_label_counts",
+        "Has a gap"
+      ],
+      "fmt": "int"
+    },
+    "mia_population": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "MIA",
+        "random_sample",
+        "population"
+      ],
+      "fmt": "int"
+    },
+    "mia_est_lo": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "MIA",
+        "random_sample",
+        "estimated_has_a_gap_works",
+        0
+      ],
+      "fmt": "int"
+    },
+    "mia_est_hi": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "MIA",
+        "random_sample",
+        "estimated_has_a_gap_works",
+        1
+      ],
+      "fmt": "int"
+    },
+    "mia_cant_lo": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "MIA",
+        "random_sample",
+        "cant_tell_95ci_pct",
+        0
+      ],
+      "fmt": "pct0"
+    },
+    "mia_cant_hi": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "MIA",
+        "random_sample",
+        "cant_tell_95ci_pct",
+        1
+      ],
+      "fmt": "pct0"
+    },
+    "mia_scope": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "MIA",
+        "works_in_scope_with_text"
+      ],
+      "fmt": "int"
+    },
+    "mia_dec_k": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "MIA",
+        "random_sample",
+        "decidable",
+        "has_gap"
+      ],
+      "fmt": "int"
+    },
+    "mia_dec_n": {
+      "file": "stats",
+      "path": [
+        "museums",
+        "MIA",
+        "random_sample",
+        "decidable",
+        "n"
+      ],
+      "fmt": "int"
+    },
+    "agree_puam_pct": {
+      "file": "r5agree",
+      "path": [
+        "puam_sample",
+        "pct"
+      ],
+      "fmt": "pct0"
+    },
+    "agree_mia_pct": {
+      "file": "r5agree",
+      "path": [
+        "mia_sample",
+        "pct"
+      ],
+      "fmt": "pct0"
+    },
+    "puam_list_n": {
+      "file": "puamlist",
+      "path": [
+        "listed_in_scope"
+      ],
+      "fmt": "int"
+    },
+    "puam_list_hit": {
+      "file": "puamlist",
+      "path": [
+        "all_listed",
+        "has_gap_or_seizure"
+      ],
+      "fmt": "int"
+    },
+    "puam_list_pct": {
+      "file": "puamlist",
+      "path": [
+        "all_listed",
+        "has_gap_or_seizure_pct"
+      ],
+      "fmt": "pct1"
+    },
+    "puam_list_lo": {
+      "file": "puamlist",
+      "path": [
+        "all_listed",
+        "has_gap_or_seizure_95ci_pct",
+        0
+      ],
+      "fmt": "pct1"
+    },
+    "puam_list_hi": {
+      "file": "puamlist",
+      "path": [
+        "all_listed",
+        "has_gap_or_seizure_95ci_pct",
+        1
+      ],
+      "fmt": "pct1"
+    },
+    "puam_list_cant_pct": {
+      "file": "puamlist",
+      "path": [
+        "all_listed",
+        "final_label_pct",
+        "Can't tell"
+      ],
+      "fmt": "pct0"
+    },
+    "puam_unlisted_pct": {
+      "file": "puamlist",
+      "path": [
+        "random_sample_unlisted",
+        "has_gap_or_seizure_pct"
+      ],
+      "fmt": "pct1"
+    },
+    "puam_diff_lo": {
+      "file": "puamlist",
+      "path": [
+        "difference_listed_minus_unlisted_points",
+        "has_gap_or_seizure",
+        0
+      ],
+      "fmt": "raw"
+    },
+    "puam_diff_hi": {
+      "file": "puamlist",
+      "path": [
+        "difference_listed_minus_unlisted_points",
+        "has_gap_or_seizure",
+        1
+      ],
+      "fmt": "raw"
+    },
+    "museum_count": {
+      "file": "site",
+      "op": "len",
+      "path": [
+        "scope"
+      ],
+      "fmt": "int"
+    },
+    "explore_museums": {
+      "file": "explore",
+      "path": [
+        "museums"
+      ],
+      "op": "len",
+      "fmt": "int"
+    },
+    "explore_sample_total": {
+      "file": "explore",
+      "op": "sumlen",
+      "paths": [
+        [
+          "museums",
+          0,
+          "works"
+        ],
+        [
+          "museums",
+          1,
+          "works"
+        ],
+        [
+          "museums",
+          2,
+          "works"
+        ],
+        [
+          "museums",
+          3,
+          "works"
+        ],
+        [
+          "museums",
+          4,
+          "works"
+        ],
+        [
+          "museums",
+          5,
+          "works"
+        ]
+      ],
+      "fmt": "int"
+    }
+  }
+}

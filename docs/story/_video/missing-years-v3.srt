@@ -1,0 +1,92 @@
+1
+00:00:00,000 --> 00:00:07,160
+11.3 percent of the Chicago artworks I sampled have no owner on record for 1933 to 1945.
+
+2
+00:00:07,510 --> 00:00:11,801
+A random sample of 450 works from the Art Institute of Chicago.
+
+3
+00:00:12,151 --> 00:00:15,781
+A gap is not proof of wrongdoing. It is where a record could say more.
+
+4
+00:00:16,731 --> 00:00:20,902
+Here is what one looks like: a covered tureen at the Cleveland Museum of Art.
+
+5
+00:00:21,252 --> 00:00:25,197
+Thirteen years, and the museum's record names no owner for any of them.
+
+6
+00:00:26,147 --> 00:00:29,648
+And you can act on it. Every gap has an Ask the museum button.
+
+7
+00:00:29,998 --> 00:00:35,520
+It writes a polite email to the museum's own published address, and quotes the museum's own record.
+
+8
+00:00:35,870 --> 00:00:38,659
+You can read it and change it. The app sends nothing.
+
+9
+00:00:39,609 --> 00:00:45,474
+You do not have to come to my site. A free Chrome extension shows the same gap on the museum's own page.
+
+10
+00:00:45,824 --> 00:00:51,064
+This is the real extension on a saved Art Institute page. It only reads the page address.
+
+11
+00:00:52,014 --> 00:00:57,878
+Claude, an AI, reads each ownership text, and has to copy the exact sentence it used.
+
+12
+00:00:58,228 --> 00:01:03,925
+If that sentence is not in the museum's words, the event is thrown out. Then plain code picks the label.
+
+13
+00:01:04,875 --> 00:01:09,525
+I checked it against a 60-work answer key. 14 of 16 gap calls matched.
+
+14
+00:01:09,875 --> 00:01:13,548
+That key is a second AI and written rules, not a human expert.
+
+15
+00:01:14,498 --> 00:01:19,370
+It covers 6 museums and 72,352 European works.
+
+16
+00:01:19,720 --> 00:01:27,617
+Most records are too vague to say. 73 percent can't tell at Chicago, and 90 at Cleveland. I show that, instead of guessing.
+
+17
+00:01:28,567 --> 00:01:31,720
+Explore shows every museum and every year in one picture.
+
+18
+00:01:32,670 --> 00:01:35,974
+A provenance researcher warned me that name matches can be wrong.
+
+19
+00:01:36,324 --> 00:01:41,573
+So a match is never a finding. Only 6 works get a note asking a person to look closer.
+
+20
+00:01:42,523 --> 00:01:45,848
+The AI has read 18,039 of those works so far.
+
+21
+00:01:46,198 --> 00:01:51,415
+The answer key is AI, not a human expert, and no expert has checked my labels yet.
+
+22
+00:01:52,365 --> 00:01:58,565
+The data, a codebook and a short method paper are open. If you research provenance, I would like your help.
+
+23
+00:01:59,515 --> 00:02:02,872
+Missing Years. Try it at missing-years.vercel.app
+

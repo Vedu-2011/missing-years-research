@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+title: "Missing Years: reading museum ownership histories for 1933–1945 gaps"
+type: dataset
+version: "1.0"
+date-released: "2026-12-18"
+authors:
+  - name: "Vedhanth"
+repository-code: "https://github.com/Vedu-2011/missing-years-research"
+url: "https://missing-years.vercel.app"
+license: MIT
+abstract: >-
+  Reads the published ownership histories of six museums and labels which European works have years between
+  1933 and 1945 with no owner on record. A gap is not proof of wrongdoing.
+keywords:
+  - provenance
+  - Nazi-era
+  - museums
+  - open data

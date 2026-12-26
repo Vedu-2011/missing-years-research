@@ -1,0 +1,37 @@
+{
+ "mode": "live",
+ "generated_at": "2026-12-19",
+ "sources": [
+  {
+   "museum": "aic",
+   "url": "https://api.artic.edu/docs/",
+   "fetched_at": "2026-12-17"
+  },
+  {
+   "museum": "cma",
+   "url": "https://openaccess-api.clevelandart.org/",
+   "fetched_at": "2026-12-17"
+  },
+  {
+   "museum": "nga",
+   "url": "https://github.com/NationalGalleryOfArt/opendata",
+   "fetched_at": "2026-12-17"
+  },
+  {
+   "museum": "rijks",
+   "url": "https://data.rijksmuseum.nl/policy/",
+   "fetched_at": "2026-12-17"
+  },
+  {
+   "museum": "puam",
+   "url": "https://github.com/Princeton-University-Art-Museum/puam-api-docs",
+   "fetched_at": "2026-12-17"
+  },
+  {
+   "museum": "mia",
+   "url": "https://github.com/artsmia/collection",
+   "fetched_at": "2026-12-17"
+  }
+ ],
+ "note": "Museum open data (AIC, CMA, NGA, Rijksmuseum, Princeton, Mia), European works made before 1946 with a published ownership text."
+}

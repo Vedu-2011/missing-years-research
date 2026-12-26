@@ -1,0 +1,1632 @@
+{
+ "generated_at": "2026-12-19",
+ "pulled_at": "2026-12-17",
+ "reader_made": "2026-12-19",
+ "museums": [
+  {
+   "slug": "aic",
+   "works_total": 9100,
+   "made_1500_1945": 7038,
+   "made_before_1500": 2062,
+   "held_whole_window": 1241,
+   "other_1500_1945": 5797,
+   "sample": {
+    "n": 450,
+    "documented": {
+     "k": 69,
+     "n": 450,
+     "pct": 15.3,
+     "lo": 12.3,
+     "hi": 19
+    },
+    "gap": {
+     "k": 51,
+     "n": 450,
+     "pct": 11.3,
+     "lo": 8.7,
+     "hi": 14.6
+    },
+    "gap_whole": {
+     "k": 50,
+     "n": 450,
+     "pct": 11.1,
+     "lo": 8.5,
+     "hi": 14.4
+    },
+    "gap_between": {
+     "k": 1,
+     "n": 450,
+     "pct": 0.2,
+     "lo": 0,
+     "hi": 1.2
+    },
+    "seizure": {
+     "k": 3,
+     "n": 450,
+     "pct": 0.7,
+     "lo": 0.2,
+     "hi": 1.9
+    },
+    "seizure_check": {
+     "k": 0,
+     "n": 450,
+     "pct": 0,
+     "lo": 0,
+     "hi": 0.8
+    },
+    "cant_tell": {
+     "k": 327,
+     "n": 450,
+     "pct": 72.7,
+     "lo": 68.4,
+     "hi": 76.6
+    },
+    "seizure_count": 3,
+    "decidable_gap": {
+     "k": 51,
+     "n": 123,
+     "pct": 41.5,
+     "lo": 33.1,
+     "hi": 50.3
+    }
+   },
+   "checked_by_ai": 3557,
+   "verified_counts": {
+    "Fully documented": 2070,
+    "Has a gap": 67,
+    "Mentions seizure or forced sale": 17,
+    "Can't tell": 1403
+   },
+   "rule_gap_guesses_unverified": 657
+  },
+  {
+   "slug": "cma",
+   "works_total": 12339,
+   "made_1500_1945": 9818,
+   "made_before_1500": 2521,
+   "held_whole_window": 523,
+   "other_1500_1945": 9295,
+   "sample": {
+    "n": 300,
+    "documented": {
+     "k": 16,
+     "n": 300,
+     "pct": 5.3,
+     "lo": 3.3,
+     "hi": 8.5
+    },
+    "gap": {
+     "k": 13,
+     "n": 300,
+     "pct": 4.3,
+     "lo": 2.5,
+     "hi": 7.3
+    },
+    "gap_whole": {
+     "k": 10,
+     "n": 300,
+     "pct": 3.3,
+     "lo": 1.8,
+     "hi": 6
+    },
+    "gap_between": {
+     "k": 3,
+     "n": 300,
+     "pct": 1,
+     "lo": 0.3,
+     "hi": 2.9
+    },
+    "seizure": {
+     "k": 1,
+     "n": 300,
+     "pct": 0.3,
+     "lo": 0.1,
+     "hi": 1.9
+    },
+    "seizure_check": {
+     "k": 0,
+     "n": 300,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    },
+    "cant_tell": {
+     "k": 270,
+     "n": 300,
+     "pct": 90,
+     "lo": 86.1,
+     "hi": 92.9
+    },
+    "seizure_count": 1,
+    "decidable_gap": {
+     "k": 13,
+     "n": 30,
+     "pct": 43.3,
+     "lo": 27.4,
+     "hi": 60.8
+    }
+   },
+   "checked_by_ai": 2308,
+   "verified_counts": {
+    "Fully documented": 394,
+    "Has a gap": 77,
+    "Mentions seizure or forced sale": 11,
+    "Can't tell": 1826
+   },
+   "rule_gap_guesses_unverified": 265
+  },
+  {
+   "slug": "nga",
+   "works_total": 32123,
+   "made_1500_1945": 30404,
+   "made_before_1500": 1719,
+   "held_whole_window": 2,
+   "other_1500_1945": 30402,
+   "sample": {
+    "n": 300,
+    "documented": {
+     "k": 44,
+     "n": 300,
+     "pct": 14.7,
+     "lo": 11.1,
+     "hi": 19.1
+    },
+    "gap": {
+     "k": 8,
+     "n": 300,
+     "pct": 2.7,
+     "lo": 1.4,
+     "hi": 5.2
+    },
+    "gap_whole": {
+     "k": 8,
+     "n": 300,
+     "pct": 2.7,
+     "lo": 1.4,
+     "hi": 5.2
+    },
+    "gap_between": {
+     "k": 0,
+     "n": 300,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    },
+    "seizure": {
+     "k": 0,
+     "n": 300,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    },
+    "seizure_check": {
+     "k": 0,
+     "n": 300,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    },
+    "cant_tell": {
+     "k": 248,
+     "n": 300,
+     "pct": 82.7,
+     "lo": 78,
+     "hi": 86.5
+    },
+    "seizure_count": 0,
+    "decidable_gap": {
+     "k": 8,
+     "n": 52,
+     "pct": 15.4,
+     "lo": 8,
+     "hi": 27.5
+    }
+   },
+   "checked_by_ai": 9324,
+   "verified_counts": {
+    "Fully documented": 3448,
+    "Has a gap": 108,
+    "Mentions seizure or forced sale": 48,
+    "Can't tell": 5720
+   },
+   "rule_gap_guesses_unverified": 693
+  },
+  {
+   "slug": "rijks",
+   "works_total": 1509,
+   "made_1500_1945": 1421,
+   "made_before_1500": 88,
+   "held_whole_window": 347,
+   "other_1500_1945": 1074,
+   "sample": {
+    "n": 300,
+    "documented": {
+     "k": 107,
+     "n": 300,
+     "pct": 35.7,
+     "lo": 30.5,
+     "hi": 41.2
+    },
+    "gap": {
+     "k": 6,
+     "n": 300,
+     "pct": 2,
+     "lo": 0.9,
+     "hi": 4.3
+    },
+    "gap_whole": {
+     "k": 4,
+     "n": 300,
+     "pct": 1.3,
+     "lo": 0.5,
+     "hi": 3.4
+    },
+    "gap_between": {
+     "k": 2,
+     "n": 300,
+     "pct": 0.7,
+     "lo": 0.2,
+     "hi": 2.4
+    },
+    "seizure": {
+     "k": 0,
+     "n": 300,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    },
+    "seizure_check": {
+     "k": 0,
+     "n": 300,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    },
+    "cant_tell": {
+     "k": 187,
+     "n": 300,
+     "pct": 62.3,
+     "lo": 56.7,
+     "hi": 67.6
+    },
+    "seizure_count": 0,
+    "decidable_gap": {
+     "k": 6,
+     "n": 113,
+     "pct": 5.3,
+     "lo": 2.5,
+     "hi": 11.1
+    }
+   },
+   "checked_by_ai": 553,
+   "verified_counts": {
+    "Fully documented": 245,
+    "Has a gap": 12,
+    "Mentions seizure or forced sale": 4,
+    "Can't tell": 292
+   },
+   "rule_gap_guesses_unverified": 5
+  },
+  {
+   "slug": "puam",
+   "works_total": 9409,
+   "made_1500_1945": 6598,
+   "made_before_1500": 2811,
+   "held_whole_window": 2636,
+   "other_1500_1945": 3962,
+   "sample": {
+    "n": 300,
+    "documented": {
+     "k": 39,
+     "n": 300,
+     "pct": 13,
+     "lo": 9.7,
+     "hi": 17.3
+    },
+    "gap": {
+     "k": 6,
+     "n": 300,
+     "pct": 2,
+     "lo": 0.9,
+     "hi": 4.3
+    },
+    "gap_whole": {
+     "k": 5,
+     "n": 300,
+     "pct": 1.7,
+     "lo": 0.7,
+     "hi": 3.8
+    },
+    "gap_between": {
+     "k": 1,
+     "n": 300,
+     "pct": 0.3,
+     "lo": 0.1,
+     "hi": 1.9
+    },
+    "seizure": {
+     "k": 0,
+     "n": 300,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    },
+    "seizure_check": {
+     "k": 0,
+     "n": 300,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    },
+    "cant_tell": {
+     "k": 255,
+     "n": 300,
+     "pct": 85,
+     "lo": 80.5,
+     "hi": 88.6
+    },
+    "seizure_count": 0,
+    "decidable_gap": {
+     "k": 6,
+     "n": 45,
+     "pct": 13.3,
+     "lo": 6.3,
+     "hi": 26.2
+    }
+   },
+   "checked_by_ai": 1736,
+   "verified_counts": {
+    "Fully documented": 267,
+    "Has a gap": 63,
+    "Mentions seizure or forced sale": 4,
+    "Can't tell": 1402
+   },
+   "rule_gap_guesses_unverified": 193
+  },
+  {
+   "slug": "mia",
+   "works_total": 7872,
+   "made_1500_1945": 7727,
+   "made_before_1500": 145,
+   "held_whole_window": 3507,
+   "other_1500_1945": 4220,
+   "sample": {
+    "n": 300,
+    "documented": {
+     "k": 12,
+     "n": 300,
+     "pct": 4,
+     "lo": 2.3,
+     "hi": 6.9
+    },
+    "gap": {
+     "k": 7,
+     "n": 300,
+     "pct": 2.3,
+     "lo": 1.1,
+     "hi": 4.7
+    },
+    "gap_whole": {
+     "k": 7,
+     "n": 300,
+     "pct": 2.3,
+     "lo": 1.1,
+     "hi": 4.7
+    },
+    "gap_between": {
+     "k": 0,
+     "n": 300,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    },
+    "seizure": {
+     "k": 0,
+     "n": 300,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    },
+    "seizure_check": {
+     "k": 0,
+     "n": 300,
+     "pct": 0,
+     "lo": 0,
+     "hi": 1.3
+    },
+    "cant_tell": {
+     "k": 281,
+     "n": 300,
+     "pct": 93.7,
+     "lo": 90.3,
+     "hi": 95.9
+    },
+    "seizure_count": 0,
+    "decidable_gap": {
+     "k": 7,
+     "n": 19,
+     "pct": 36.8,
+     "lo": 19.1,
+     "hi": 59
+    }
+   },
+   "checked_by_ai": 561,
+   "verified_counts": {
+    "Fully documented": 22,
+    "Has a gap": 10,
+    "Mentions seizure or forced sale": 5,
+    "Can't tell": 524
+   },
+   "rule_gap_guesses_unverified": 100
+  }
+ ],
+ "scope": [
+  {
+   "slug": "aic",
+   "with_provenance": 35856,
+   "dated_before_1946": 25151,
+   "no_usable_date": 3406,
+   "in_scope": 9100,
+   "text_mentions_1933_45_year": 3141
+  },
+  {
+   "slug": "cma",
+   "with_provenance": 31447,
+   "dated_before_1946": 25982,
+   "no_usable_date": 0,
+   "in_scope": 12339,
+   "text_mentions_1933_45_year": 1633
+  },
+  {
+   "slug": "nga",
+   "with_provenance": 82085,
+   "dated_before_1946": 46609,
+   "no_usable_date": 40,
+   "in_scope": 32123,
+   "text_mentions_1933_45_year": 9023
+  },
+  {
+   "slug": "rijks",
+   "with_provenance": 3251,
+   "dated_before_1946": 3226,
+   "no_usable_date": 1,
+   "in_scope": 1509,
+   "text_mentions_1933_45_year": 330
+  },
+  {
+   "slug": "puam",
+   "with_provenance": 43475,
+   "dated_before_1946": 20783,
+   "no_usable_date": 11793,
+   "in_scope": 9409,
+   "text_mentions_1933_45_year": 951
+  },
+  {
+   "slug": "mia",
+   "with_provenance": 13670,
+   "dated_before_1946": 8899,
+   "no_usable_date": 129,
+   "in_scope": 7872,
+   "text_mentions_1933_45_year": 260
+  }
+ ],
+ "seizure": [
+  {
+   "museum": "aic",
+   "object_id": "100226",
+   "title": "Daisies",
+   "artist": "Henri Matisse",
+   "date_made": "1939",
+   "quote": "Confiscated by the Einsatzstab Reichsleiter Rosenberg (ERR), German Embassy, Paris [ERR inventory card mentioned above].",
+   "url": "https://www.artic.edu/artworks/100226",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "aic",
+   "object_id": "100264",
+   "title": "Hercules and the Hydra of Lerna",
+   "artist": "Gustave Moreau",
+   "date_made": "c. 1876",
+   "quote": "confiscated by the Einsatzstab Reichsleiter Rosenberg (E.R.R.), before January 15, 1943 [January 15, 1943 is the date the drawing was entered into the E.R.R.’s records at the Jeu de Paume Museum in Paris; see ERR card W162]",
+   "url": "https://www.artic.edu/artworks/100264",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "aic",
+   "object_id": "111456",
+   "title": "Virgin and Child",
+   "artist": "Jan Gossart",
+   "date_made": "c. 1520",
+   "quote": "confiscated by the Einsatzstab Reichsleiter Rosenberg (E.R.R.) from the Banque de l’Union Parisienne where it had been placed on deposit [Consolidated Interrogation Report no. 2, 1945, p. 27 and May 26, 2000 report of Louis Amigues in curatorial file]",
+   "url": "https://www.artic.edu/artworks/111456",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "aic",
+   "object_id": "118978",
+   "title": "Red-Haired Girl",
+   "artist": "Emil Nolde",
+   "date_made": "1919",
+   "quote": "confiscated by German government in “Degenerate Art” campaign, 1937.",
+   "url": "https://www.artic.edu/artworks/118978",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "aic",
+   "object_id": "144965",
+   "title": "Bust of Anne-Marie-Louise Thomas de Domangeville de Sérilly, Comtesse de Pange",
+   "artist": "Jean Antoine Houdon",
+   "date_made": "1780",
+   "quote": "confiscated by the Nazis, 1938 [the bust was first taken to the Zentral-Depot, Neue Burg, Vienna to be inventoried. This and the following according to AR 1080, Zentral Depot Karteien; copy in curatorial object file]",
+   "url": "https://www.artic.edu/artworks/144965",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "aic",
+   "object_id": "185836",
+   "title": "The Visitation Dinner, illustration for The Life and Opinions of Tristram Shandy, Gentleman",
+   "artist": "Lovis Corinth",
+   "date_made": "c. 1907",
+   "quote": "confiscated by the Gestapo, 1942",
+   "url": "https://www.artic.edu/artworks/185836",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "aic",
+   "object_id": "191565",
+   "title": "Girl in Yellow and Blue with Guitar",
+   "artist": "Henri Matisse",
+   "date_made": "1939",
+   "quote": "confiscated by the Einsatzstab Reichsleiter Rosenberg (ERR), German Embassy, Paris [this and the following according to Cultural Plunder by the Einsatzstab Reichsleiter Rosenberg: Database of Art Objects at the Jeu de Paume, Paul Rosenberg Collection, ERR inventory no. PR 32; photocopy in curatorial file]",
+   "url": "https://www.artic.edu/artworks/191565",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "aic",
+   "object_id": "20669",
+   "title": "La Source",
+   "artist": "Albert-Ernest Carrier-Belleuse",
+   "date_made": "1864",
+   "quote": "confiscated by the Nazis for Hitler’s projected museum at Linz, 1939 [see source cited above]",
+   "url": "https://www.artic.edu/artworks/20669",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "aic",
+   "object_id": "215327",
+   "title": "In a Railway Carriage (After a Night's Journey)",
+   "artist": "Adolph Friedrich Erdmann von Menzel",
+   "date_made": "1851",
+   "quote": "his forced sale: Hans W. Lange, Berlin, Feb. 7, 1939, lot 21.",
+   "url": "https://www.artic.edu/artworks/215327",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "aic",
+   "object_id": "279926",
+   "title": "Gondola Cup with a Figure of Spring",
+   "artist": "Artist not named by the museum",
+   "date_made": "1600–20",
+   "quote": "confiscated by the Einsatzstab Reichsleiter Rosenberg (ERR), May 1940 [this and the following according to ERR no. R 4172; copy in curatorial object file]",
+   "url": "https://www.artic.edu/artworks/279926",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "aic",
+   "object_id": "279927",
+   "title": "Pierced Footed Bowl",
+   "artist": "Artist not named by the museum",
+   "date_made": "1600-50",
+   "quote": "confiscated by the Einsatzstab Reichsleiter Rosenberg (ERR),May 1940 [this and the following according to ERR nos. R 4112 or R 4114; copies in curatorial object file]",
+   "url": "https://www.artic.edu/artworks/279927",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "aic",
+   "object_id": "284311",
+   "title": "A triptych: central panel: The Madonna and Child Enthroned, with saints and God the Father; the wings: The Annunciation; The Nativity; and The Crucifixion",
+   "artist": "Niccolò di Tommaso",
+   "date_made": "14th century",
+   "quote": "confiscated by the State of Prussia, by Nov. 14, 1939 [this and the following according to Geheimes Staatsarchiv Preußischer Kulturbesitz, Rep. 151, IC, Nr. 10082, SPK Berlin Archive]",
+   "url": "https://www.artic.edu/artworks/284311",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "aic",
+   "object_id": "3590",
+   "title": "Beaker with Cover",
+   "artist": "Artist not named by the museum",
+   "date_made": "c. 1500",
+   "quote": "confiscated by the Gesellschaft zur Verwaltung und Verwertung von Vermögenschaften m.b.H., Sept. 14, 1938 [Abschrift des Inventars der Sammlung R.G., object GU 665; Lillie 2003]",
+   "url": "https://www.artic.edu/artworks/3590",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "aic",
+   "object_id": "38919",
+   "title": "Sheet of Studies with the Head of the Fornarina and Hands of Madame de Senonnes",
+   "artist": "Jean Auguste Dominique Ingres",
+   "date_made": "1814/16",
+   "quote": "confiscated by the Einsatzstab Reichsleiter Rosenberg (E.R.R.), before January 15, 1943 [January 15, 1943 is the date the drawing was entered into the E.R.R.’s records at the Jeu de Paume Museum in Paris]",
+   "url": "https://www.artic.edu/artworks/38919",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "aic",
+   "object_id": "61959",
+   "title": "Gabriel de Saint-Aubin Executing the Portrait of the Bishop of Chartres",
+   "artist": "Gabriel Jacques de Saint-Aubin",
+   "date_made": "1768",
+   "quote": "confiscated by the Einsatzstab Reichsleiter Rosenberg, 1940 [ERR inventory no. BoR 177]",
+   "url": "https://www.artic.edu/artworks/61959",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "aic",
+   "object_id": "94131",
+   "title": "On the Terrace of a Hotel in Bordighera: The Painter Jean Martin Reviews His Bill (Illustration for Edmond Renoir’s “L’étiquette”)",
+   "artist": "Pierre-Auguste Renoir",
+   "date_made": "1881",
+   "quote": "confiscated by the Einsatzstab Reichsleiter Rosenberg (ERR), Sept. 15, 1940 [ERR card PR 154]",
+   "url": "https://www.artic.edu/artworks/94131",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "cma",
+   "object_id": "129265",
+   "title": "Interior with an Etruscan Vase (Intérieur au vase étrusque)",
+   "artist": "Henri Matisse",
+   "date_made": "1940",
+   "quote": "Confiscated by Nazi ERR (Einsatzstab Reichsleiter Rosenberg), sent to Paris",
+   "url": "https://clevelandart.org/art/1952.153",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "cma",
+   "object_id": "135661",
+   "title": "Diana and Her Nymphs Departing for the Hunt",
+   "artist": "Peter Paul Rubens",
+   "date_made": "c. 1615",
+   "quote": "Probably 1905-1940: Édouard [1868-1949] and Germaine [1884-1975] de Rothschild, Ferrières, confiscated by the Einsatzstab Reichsleiter Rosenberg (ERR)1",
+   "url": "https://clevelandart.org/art/1959.190",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "cma",
+   "object_id": "142298",
+   "title": "Antiochus and Stratonice",
+   "artist": "Jean-Auguste-Dominique Ingres",
+   "date_made": "c. 1838",
+   "quote": "Seized by the Germans in 1941.",
+   "url": "https://clevelandart.org/art/1966.13",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "cma",
+   "object_id": "684923",
+   "title": "Gold Box",
+   "artist": "Juste-Aurèle Meissonnier",
+   "date_made": "1728–29",
+   "quote": "1941–1945: Confiscated by Einsatzstab",
+   "url": "https://clevelandart.org/art/2026.12",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "cma",
+   "object_id": "159501",
+   "title": "Landscape with Peasants Dancing",
+   "artist": "David Teniers",
+   "date_made": "c. 1645–50",
+   "quote": "Ingalls 1949: Rosenberg & Stiebel, New York, NY, sold to Jane Taft Ingalls 1946-1949: Baron Louis de Rothschild [1882-1955], East Barnard, VT, sold to Rosenberg & Stiebel 1945-1946: In possession of the United States Forces in Austria (USFA), restituted to Louis de Rothschild 1938-1945: In possession of the Nazis; selected by Hitler for the Führermuseum, Linz Probably 1911-1938: Baron Louis de Rothschild [1882-1955], Vienna, confiscated by the Nazis Probably until 1911: Baron Albert de Rothschild [1844- 1911], Vienna, by descent to his son, Baron Louis de Rothschild",
+   "url": "https://clevelandart.org/art/1996.271",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "cma",
+   "object_id": "125895",
+   "title": "Portrait of a Woman, probably Aeltje Dircksdr. Pater",
+   "artist": "Frans Hals",
+   "date_made": "1638",
+   "quote": "AR705), by descent to his son, Baron Albert von Rothschild Probably 1874-1911: Baron Albert von Rothschild (1844-1911), Vienna, by descent to his son, Alphonse von Rothschild Probably 1911-1938: Baron Alphonse von Rothschild (1878-1942), until confiscated by the Nazis in March 1938. 1938-1945: In the possession of the Nazis.",
+   "url": "https://clevelandart.org/art/1948.137",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "cma",
+   "object_id": "149663",
+   "title": "Fountain of Venus",
+   "artist": "François Boucher",
+   "date_made": "1756",
+   "quote": "1934-1940: Maurice de Rothschild [1881-1957], Paris, confiscated by the Einsatzstab Reichsleiter Rosenberg",
+   "url": "https://clevelandart.org/art/1979.55",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "cma",
+   "object_id": "137331",
+   "title": "Landscape with a Church by a Torrent",
+   "artist": "Jacob van Ruisdael",
+   "date_made": "c. 1670",
+   "quote": "1962-: The Cleveland Museum of Art, Cleveland, Ohio 1949-1962: Jane Taft Ingalls [1874-1962], Cleveland, OH, upon her death, held in trust by the estate Estate of Jane Taft Ingalls, by bequest to the Cleveland Museum of Art 1949: (Rosenberg & Stiebel, New York, NY, sold to Jane Taft Ingalls) 1946-1949: Baroness Clarice von Rothschild [1894-1967], widow of Baron Alphonse, New York, NY, sold to Rosenberg & Stiebel 1945-1946: In possession of the Allies, restituted to Clarice von Rothschild, widow of Alphonse1 1938-1945: In possession of the Nazis; selected by Hitler for the Führermuseum, Linz1 Probably 1905-1938: Baron Alphonse von Rothschild, Vienna [1878-1942], confiscated by the Nazis 1874-1905: Baron Nathaniel von Rothschild, Vienna [1836-1905], by descent to his nephew, Baron Alphonse von Rothschild Probably 1873-1874: Baron Anselm von Rothschild [1803-1874], Vienna, by descent to his son, Baron Nathaniel von Rothschild 1873: (Rochebousseau sale, Pillet, Paris, May 5-8, 1873, no. 198, sold to Guénot)1 Until 1873: Marquis de La Rochebousseau",
+   "url": "https://clevelandart.org/art/1962.256",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "cma",
+   "object_id": "148071",
+   "title": "Tabernacle Relief with Flanking Angels",
+   "artist": "Tullio Lombardo",
+   "date_made": "c. 1480–1500",
+   "quote": "Heinrich Miller con Aicholz (Vienna, Austria), by forced sale to the City of Vienna, 1938",
+   "url": "https://clevelandart.org/art/1975.105",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "cma",
+   "object_id": "140337",
+   "title": "Woman Reading",
+   "artist": "Nicolas-Bernard Lépicié",
+   "date_made": "1769",
+   "quote": "1938-probably 1940: (Georges Wildenstein, Paris, France, owned in share with Galerie Cailleux, confiscated by the Einsatzstab Reichsleiter Rosenberg)",
+   "url": "https://clevelandart.org/art/1964.288",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "cma",
+   "object_id": "125161",
+   "title": "Portrait of Stefano della Bella",
+   "artist": "Wenceslaus Hollar",
+   "date_made": "1649",
+   "quote": "Note: During World War II, when it belong to Baron Alphonse von Rothschild, this painting, along with many others, was confiscated by the Germans, stored in an Austrian salt mine, ultimately destined for the Gemaldegalerie, Vienna.",
+   "url": "https://clevelandart.org/art/1947.137",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "8103",
+   "title": "Port Scene (Hafenbild)",
+   "artist": "Ernst Ludwig Kirchner",
+   "date_made": "1908",
+   "quote": "[1] Confiscated in 1937 by the German government as \"degenerate art,\" no.",
+   "url": "https://www.nga.gov/artworks/8103",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "34651",
+   "title": "Carrack, Heading to the Right",
+   "artist": "Italian 15th Century",
+   "date_made": "c. 1480/1500",
+   "quote": "[1]This print inventory no. 824 of the Rudolf Gutmann collection confiscated by the Nazis in Austria in 1938.",
+   "url": "https://www.nga.gov/artworks/34651",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "34657",
+   "title": "The Lovers Surprised by Death",
+   "artist": "Hans Burgkmair I",
+   "date_made": "1510",
+   "quote": "[1]This print is inventory no. 804 of the Rudolf Gutmann collection confiscated by the Nazis in Austria in 1938.",
+   "url": "https://www.nga.gov/artworks/34657",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "34659",
+   "title": "The Risen Christ",
+   "artist": "Jacopo de' Barbari",
+   "date_made": "c. 1503/1504",
+   "quote": "[1]This print inventory no. 833 of the Rudolf Gutmann collection confiscated by the Nazis in Austria in 1938.",
+   "url": "https://www.nga.gov/artworks/34659",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "34660",
+   "title": "Nude Woman Holding a Mirror (Allegory of Vanitas)",
+   "artist": "Jacopo de' Barbari",
+   "date_made": "c. 1503/1504",
+   "quote": "[1] This print is inventory no. 829 of the Rudolf Gutmann collection confiscated by the Nazis in Austria in 1938.",
+   "url": "https://www.nga.gov/artworks/34660",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "34661",
+   "title": "Bookplate of Hieronymus Baumgartner",
+   "artist": "Barthel Beham",
+   "date_made": "c. 1530",
+   "quote": "[1] This print is inventory no. 838 of the Rudolf Gutmann collection confiscated by the Nazis in Austria in 1938.",
+   "url": "https://www.nga.gov/artworks/34661",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "34662",
+   "title": "Standard Bearer, Drummer, and Piper",
+   "artist": "Sebald Beham, after Barthel Beham",
+   "date_made": "1543",
+   "quote": "[1]This print inventory no. 834 of the Rudolf Gutmann collection confiscated by the Nazis in Austria in 1938.",
+   "url": "https://www.nga.gov/artworks/34662",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "34700",
+   "title": "The Virgin and Child Adored by Frederic the Wise of Saxony",
+   "artist": "Lucas Cranach the Elder",
+   "date_made": "1472–1553",
+   "quote": "[1]This print is inventory no. 772 of the Rudolf Gutmann collection confiscated by the Nazis in Austria in 1938.",
+   "url": "https://www.nga.gov/artworks/34700",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "34782",
+   "title": "The Jack of Parrots",
+   "artist": "Master PW of Cologne",
+   "date_made": "c. 1500",
+   "quote": "[1]This print is inventory no. 828 of the Rudolf Gutmann collection confiscated by the Nazis in Austria in 1938.",
+   "url": "https://www.nga.gov/artworks/34782",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "36441",
+   "title": "Solomon Worshipping False Gods",
+   "artist": "Master MZ",
+   "date_made": "1501",
+   "quote": "[1]This print is inventory no. 799 of the Rudolf Gutmann collection confiscated by the Nazis in Austria in 1938.",
+   "url": "https://www.nga.gov/artworks/36441",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "36477",
+   "title": "Saint Sebastian",
+   "artist": "Jacopo de' Barbari",
+   "date_made": "c. 1509",
+   "quote": "[1]This print is inventory no. 830 of the Rudolf Gutmann collection confiscated by the Nazis in Austria in 1938.",
+   "url": "https://www.nga.gov/artworks/36477",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "39247",
+   "title": "Twelve Children Dancing",
+   "artist": "Domenico Campagnola",
+   "date_made": "1517",
+   "quote": "[1]This print inventory no. 846 of the Rudolf Gutmann collection confiscated by the Nazis in Austria in 1938.",
+   "url": "https://www.nga.gov/artworks/39247",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "41679",
+   "title": "Bishop Altobello Averoldo",
+   "artist": "Francesco Francia",
+   "date_made": "c. 1505",
+   "quote": "This painting was among the Rothschild collections confiscated by the Nazis in Austria in 1938.",
+   "url": "https://www.nga.gov/artworks/41679",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "41715",
+   "title": "Ciborium for the Sacrament",
+   "artist": "Florentine 15th Century, possibly after a model by Desiderio da Settignano (stem with integral base); Florentine 19th Century (dome, enclosure, base beneath enclosure, finial, bottom plinth)",
+   "date_made": "1460s-c.1470 (stem with integral base); probably 1860s-c. 1870 (dome, enclosure, base beneath enclosure); 1870s (finial, bottom plinth)",
+   "quote": "[2] This object appears to have been part of the Vienna collection of Alphons de Rothschild that was confiscated by the Nazis in 1938 and stored at the Kunsthistoriches Museum in Vienna.",
+   "url": "https://www.nga.gov/artworks/41715",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "41718",
+   "title": "Giuseppe Balsamo, Comte di Cagliostro",
+   "artist": "Jean-Antoine Houdon",
+   "date_made": "1786",
+   "quote": "The bust was in Paris when the Nazis invaded in 1940 and was confiscated with other portions of the Seligmann family collections at that time.",
+   "url": "https://www.nga.gov/artworks/41718",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "45886",
+   "title": "Portrait of a Man",
+   "artist": "Lucas Cranach the Elder",
+   "date_made": "1522",
+   "quote": "This painting was confiscated by the Nazis in 1938 with others in the Lederer collection.",
+   "url": "https://www.nga.gov/artworks/45886",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "45887",
+   "title": "Portrait of a Woman",
+   "artist": "Lucas Cranach the Elder",
+   "date_made": "1522",
+   "quote": "This painting was confiscated by the Nazis in 1938 with others in the Lederer collection.",
+   "url": "https://www.nga.gov/artworks/45887",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "46120",
+   "title": "Portrait of a Young Man",
+   "artist": "Attributed to Hans Holbein the Younger",
+   "date_made": "c. 1520/1530",
+   "quote": "[2] This painting was confiscated by the Nazis from the Louis de Rothschild collection in Vienna in 1938 and was destined for Hitler's planned museum in Linz, Austria.",
+   "url": "https://www.nga.gov/artworks/46120",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "52157",
+   "title": "On the Jetty",
+   "artist": "Eugène Boudin",
+   "date_made": "c. 1869/1870",
+   "quote": "[1] This painting was confiscated by the Nazi Einsatzstab Reichsleiter Rosenberg (ERR) from the Levy de Benzion collection in France.",
+   "url": "https://www.nga.gov/artworks/52157",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "52167",
+   "title": "Madame Stumpf and Her Daughter",
+   "artist": "Jean-Baptiste-Camille Corot",
+   "date_made": "1872",
+   "quote": "[3] According to a letter from Alexandre Rosenberg dated 27 June 1977, in NGA curatorial files, the painting was confiscated with others from the Rosenberg collection in France in 1940, traced to a Swiss collection in 1945, and returned to the Rosenbergs in 1947.",
+   "url": "https://www.nga.gov/artworks/52167",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "52199",
+   "title": "Place du Carrousel, Paris",
+   "artist": "Camille Pissarro",
+   "date_made": "1900",
+   "quote": "[2] This painting was confiscated by the ERR in France during World War II, with other objects from the Stahl collection that were stored in a bank vault with objects from the Wildenstein collection (ERR card UNB331, as _Ansicht des Louvres, Paris_.",
+   "url": "https://www.nga.gov/artworks/52199",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "53126",
+   "title": "La Bretonnerie in the Department of Indre",
+   "artist": "Gustave Courbet",
+   "date_made": "1856",
+   "quote": "It was deposited with part of the Rosenberg collection at the Banque Nationale pour le Commerce et l'Industrie in Libourne, from which it was confiscated by the Nazi's ERR on 28 April 1941 (see Rosenberg claim file, National Archives RG260/OMGUS/Records of the Museum, Fine Arts and Archives Section/Cultural Property Claims Applications/ Box 743, copies in NGA curatorial files).",
+   "url": "https://www.nga.gov/artworks/53126",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "53128",
+   "title": "Still Life",
+   "artist": "André Derain",
+   "date_made": "1913",
+   "quote": "[2] Confiscated on 25 August 1937 by the German government as \"degenerate art,\" and sold through the Buchholz Gallery in Berlin, one of the agents appointed by the German government's Commission for the Exploitation of Degenerate Art to sell objects purged from German museums.",
+   "url": "https://www.nga.gov/artworks/53128",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "53141",
+   "title": "Peasants Celebrating Twelfth Night",
+   "artist": "David Teniers the Younger",
+   "date_made": "1635",
+   "quote": "a Baron Robert Gendebien owned the painting in 1939 and was involved in its restitution after it was confiscated during World War II",
+   "url": "https://www.nga.gov/artworks/53141",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "66423",
+   "title": "Pianist and Checker Players",
+   "artist": "Henri Matisse",
+   "date_made": "1924",
+   "quote": "[2] This painting was confiscated by the ERR with others from the Rosenberg collection in France in 1941 (ERR Inventory card UNB335, National Archives RG 260/Property Division/Box 22).",
+   "url": "https://www.nga.gov/artworks/66423",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "66424",
+   "title": "Still Life with Sleeping Woman",
+   "artist": "Henri Matisse",
+   "date_made": "1940",
+   "quote": "[1]This painting was confiscated by the ERR in 1941 with others from the Rosenberg collection in France (see inventory of Rosenberg-Bernstein collection, National Archives RG260/Box 470/file XI, and ERR inventory card UNB322, National Archives RG260/Property Division/Box 22, copies NGA curatorial files).",
+   "url": "https://www.nga.gov/artworks/66424",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "66489",
+   "title": "Three Studies of Ludovic Halévy Standing",
+   "artist": "Edgar Degas",
+   "date_made": "c. 1880",
+   "quote": "[1] During World War II the drawing was confiscated by the Nazi Einsatzstab Reichsleiter Rosenberg (ERR, no.",
+   "url": "https://www.nga.gov/artworks/66489",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "66581",
+   "title": "Three Studies of Ludovic Halévy Standing",
+   "artist": "Edgar Degas",
+   "date_made": "c. 1880",
+   "quote": "[1] During World War II the drawing was confiscated by the Nazi Einsatzstab Reichsleiter Rosenberg (ERR, no.",
+   "url": "https://www.nga.gov/artworks/66581",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "69596",
+   "title": "Reclining Nude",
+   "artist": "Ernst Ludwig Kirchner",
+   "date_made": "1907",
+   "quote": "The print was therefore probably confiscated in 1937 by the German government as \"degenerate art,\" and sold by one of the agents appointed by the German government's Commission for the Exploitation of Degenerate Art to sell objects purged from German institution, although it has not been identified with a specific object on the official list of Degenerate Art confiscation from Jena (original, Nati",
+   "url": "https://www.nga.gov/artworks/69596",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "69600",
+   "title": "Three Bathers by Stones",
+   "artist": "Ernst Ludwig Kirchner",
+   "date_made": "1913",
+   "quote": "[1] Confiscated in 1937 by the German government as \"degenerate art,\" no.",
+   "url": "https://www.nga.gov/artworks/69600",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "71071",
+   "title": "Woman Seated in an Armchair",
+   "artist": "Henri Matisse",
+   "date_made": "1940",
+   "quote": "[1] This painting was confiscated by the ERR in 1941 with others from the Rosenberg collection in France (ERR inventory card PR34, National Archives RG260/Property Division/Box 19, copy NGA curatorial files).",
+   "url": "https://www.nga.gov/artworks/71071",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "75766",
+   "title": "Design for a Funeral Monument",
+   "artist": "François Boucher",
+   "date_made": "c. 1767",
+   "quote": "[1] This drawing was among the Rothschild collections confiscated by the Nazis in Austria in 1938 and stored at the monastery in Kremsmünster, from where it was later evacuated to the salt mine at Alt Aussee.",
+   "url": "https://www.nga.gov/artworks/75766",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "92996",
+   "title": "Self-Portrait",
+   "artist": "Henri Fantin-Latour",
+   "date_made": "1861",
+   "quote": "During World War II the painting was confiscated by the Nazi Einsatzstab Reichsleiter Rosenberg (ERR) from the David-Weill collection in France, and recovered at Alt Aussee.",
+   "url": "https://www.nga.gov/artworks/92996",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "93030",
+   "title": "Rue de Rivoli and Pavillon Marsan",
+   "artist": "François Etienne Villeret",
+   "date_made": "1800–1866",
+   "quote": "During World War II the drawing was confiscated by the Nazi Einsatzstab Reichsleiter Rosenberg (ERR, no.",
+   "url": "https://www.nga.gov/artworks/93030",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "96655",
+   "title": "Still Life with Flowers and Fruit",
+   "artist": "Jan van Huysum",
+   "date_made": "c. 1715",
+   "quote": "[1] This painting was confiscated by the Nazis from the Louis de Rothschild collection in Vienna in 1938 and was destined for Adolf Hitler's planned museum in Linz, Austria.",
+   "url": "https://www.nga.gov/artworks/96655",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "119049",
+   "title": "Calvary",
+   "artist": "Master of the Death of Saint Nicholas of Münster",
+   "date_made": "c. 1470/1480",
+   "quote": "[1] The painting was confiscated by the Nazis in July 1940 from the collection of André Seligmann and taken to the Germany Embassy in Paris (See _Verzeichnis der im Juli 1940 durch die Geheime Feldpolizei in Paris gesicherten und in die Deutsche Botschaft überbrachten Gegenstände aus jüdischen Kunsthandlungen_, p. 8-9, National Archives RG260/Ardelia Hall Collection/Box 469/File VII and ERR card n",
+   "url": "https://www.nga.gov/artworks/119049",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "120957",
+   "title": "English Step Dancers",
+   "artist": "Ernst Ludwig Kirchner",
+   "date_made": "1911",
+   "quote": "[1] Confiscated in 1937 by the German government as \"degenerate art,\" no.",
+   "url": "https://www.nga.gov/artworks/120957",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "133871",
+   "title": "Rearing Stallion",
+   "artist": "Severo da Ravenna",
+   "date_made": "c. 1500-1510",
+   "quote": "[2] The bronze is no. 478 in the inventory of Gutmann’s collection confiscated by the Nazis in 1938 (copy in NGA curatorial files) and brought to the so-called Central Depot for Seized Collections in the Neue Burg.",
+   "url": "https://www.nga.gov/artworks/133871",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "136012",
+   "title": "Work Table",
+   "artist": "Pierre Bonnard",
+   "date_made": "1926/1937",
+   "quote": "[2] During World War II the painting was confiscated from the Rosenberg collection by the Nazi Einsatzstab Reichsleiter Rosenberg (ERR).",
+   "url": "https://www.nga.gov/artworks/136012",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "139279",
+   "title": "Shriveled Leaves",
+   "artist": "Friedrich Olivier",
+   "date_made": "1817",
+   "quote": "Schmidl was forced to sell off the valuable drawings that she had inherited from her parents in order to pay the newly imposed \"Jewish Property Tax\" and for her general livelihood.",
+   "url": "https://www.nga.gov/artworks/139279",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "139458",
+   "title": "River Landscape with Ferry",
+   "artist": "Salomon van Ruysdael",
+   "date_made": "1649",
+   "quote": "He left behind most of his gallery's stock of paintings, including the Ruysdael, and with the rest of the Goudstikker paintings, it was confiscated by the Nazis later the same year and delivered to Hermann Göring; see _Rapport inzake de Kunsthandel v.h J Goudstikker NV in oprichtung per 13 September 1940_, Bijlage III, \"Staat van Schilderijen, gekocht door den",
+   "url": "https://www.nga.gov/artworks/139458",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "144298",
+   "title": "Bagpipe Player",
+   "artist": "Hendrick ter Brugghen",
+   "date_made": "1624",
+   "quote": "Klemperer was forced to surrender the painting when he left Germany in 1938.",
+   "url": "https://www.nga.gov/artworks/144298",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "152792",
+   "title": "Jockey",
+   "artist": "Ernst Ludwig Kirchner",
+   "date_made": "1909",
+   "quote": "[1] Confiscated in 1937 by the German government as \"degenerate art,\" no.",
+   "url": "https://www.nga.gov/artworks/152792",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "154342",
+   "title": "Composer Klemperer",
+   "artist": "Ernst Ludwig Kirchner",
+   "date_made": "1916",
+   "quote": "[1] Confiscated in 1937 by the German government as \"degenerate art,\" no.",
+   "url": "https://www.nga.gov/artworks/154342",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "154346",
+   "title": "Young Woman with a Child (Mädchen mit Kind)",
+   "artist": "Ernst Ludwig Kirchner",
+   "date_made": "1919",
+   "quote": "[1] Confiscated in 1937 by the German government as \"degenerate art,\" no.",
+   "url": "https://www.nga.gov/artworks/154346",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "154391",
+   "title": "Men Splashing in the Reeds (Sich Spritzende Männer im Schilf)",
+   "artist": "Ernst Ludwig Kirchner",
+   "date_made": "1910",
+   "quote": "[1] Confiscated in 1937 by the German government as \"degenerate art,\" no.",
+   "url": "https://www.nga.gov/artworks/154391",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "163917",
+   "title": "A Woman Feeding a Parrot, with a Page",
+   "artist": "Caspar Netscher",
+   "date_made": "1666",
+   "quote": "After the Germans occupied Belgium during World War II, the painting was confiscated with the rest of the Andriesse collection on 3 December 1941 by the Einsatztab Reichsleiter Rosenberg (ERR no.",
+   "url": "https://www.nga.gov/artworks/163917",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "nga",
+   "object_id": "216037",
+   "title": "The Slaughtered Hog",
+   "artist": "Jan Victors",
+   "date_made": "1653",
+   "quote": "[3] This painting, along with other works from the Haas collection, was confiscated by the German Nazi authorities in 1938 from the Haas home in Vienna and deposited in the Zentraldepot für beschlagnahmte Sammlungen in that city.",
+   "url": "https://www.nga.gov/artworks/216037",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "rijks",
+   "object_id": "200111712",
+   "title": "Allegory of the Stadtholdership of Prince Frederick Henry",
+   "artist": "Adriaen Pietersz van de Venne",
+   "date_made": "1642",
+   "quote": "forced sale to W.A. Hofer, Berlin, for Hermann Göring, 19 September 1940",
+   "url": "https://www.rijksmuseum.nl/en/collection/SK-C-1343",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "rijks",
+   "object_id": "200111817",
+   "title": "Scene from the Wedding of Messalina and Gaius Sillius",
+   "artist": "Nicolaes Knupfer",
+   "date_made": "c. 1645 - c. 1650",
+   "quote": "confiscated by the Nazis from their children, Château de Chambon, near Tulle, 1943",
+   "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4779",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "rijks",
+   "object_id": "20027845",
+   "title": "A Man Writing at his Desk",
+   "artist": "Jan Ekels (II)",
+   "date_made": "1784",
+   "quote": "from whom confiscated by the Nazi's for Adolph Hitler's Führermuseum, Linz, 1939",
+   "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4130",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "rijks",
+   "object_id": "20028577",
+   "title": "The Doctor’s Visit",
+   "artist": "Elisabeth Geertruida Wassenbergh",
+   "date_made": "1750 - 1760",
+   "quote": "confiscated by the Nazis from his children, Château de Chambon, near Tulle, for Adolph Hitler’s Führermuseum, 1943",
+   "url": "https://www.rijksmuseum.nl/en/collection/SK-A-3740",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "puam",
+   "object_id": "138352",
+   "title": "Ulysses and Epeus Debating the Construction of the Trojan Horse",
+   "artist": "Samuel Bottschild",
+   "date_made": "ca. 1693",
+   "quote": "seized by Nazis in 1939",
+   "url": "https://artmuseum.princeton.edu/collection/objects/138352",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "puam",
+   "object_id": "24637",
+   "title": "The Visitation",
+   "artist": "Wolf Huber; Hans Dürer; German",
+   "date_made": "ca. 1520",
+   "quote": "seized by the Nazis, 1938, and held at Alt Aussee",
+   "url": "https://artmuseum.princeton.edu/collection/objects/24637",
+   "found_by_word_scan": true
+  },
+  {
+   "museum": "puam",
+   "object_id": "28384",
+   "title": "River Landscape in Moonlight",
+   "artist": "Aert van der Neer",
+   "date_made": "ca. 1645–55",
+   "quote": "seized by the Nazis, March 1938 and held at Alt Aussee",
+   "url": "https://artmuseum.princeton.edu/collection/objects/28384",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "puam",
+   "object_id": "34115",
+   "title": "Saint Bartholomew",
+   "artist": "Pinturicchio (Bernardino Di Betto)",
+   "date_made": "ca. 1497",
+   "quote": "seized and sold by order of the French courts under the Vichy government during Nazi occupation [2]",
+   "url": "https://artmuseum.princeton.edu/collection/objects/34115",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "mia",
+   "object_id": "1238",
+   "title": "Drinking cup",
+   "artist": "Jörg Ruel",
+   "date_made": "c. 1600",
+   "quote": "Maximilian von Goldschmidt-Rothschild, Palais Rothschild, Frankfurt am Main (until 1938, inv. 1938, no. G.R. 668, in Great Hall;  forced sale, November 11 1938, to city of Frankfurt under National Socialist persecution)[1]",
+   "url": "https://collections.artsmia.org/art/1238",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "mia",
+   "object_id": "1271",
+   "title": "Modern Bohemia",
+   "artist": "Ernst Ludwig Kirchner",
+   "date_made": "1924",
+   "quote": "[1] The work was likely removed from the Museum Folkwang during the confiscation of modern art from Germany's museums in the first two weeks of July, 1937 by the Nazis.",
+   "url": "https://collections.artsmia.org/art/1271",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "mia",
+   "object_id": "1426",
+   "title": "Tower Bridge, London",
+   "artist": "Oskar Kokoschka",
+   "date_made": "1925",
+   "quote": "confiscated by Nazis as degenerate art",
+   "url": "https://collections.artsmia.org/art/1426",
+   "found_by_word_scan": true
+  },
+  {
+   "museum": "mia",
+   "object_id": "111619",
+   "title": "St. Paul and St. Barnabas at Lystra",
+   "artist": "Willem de Poorter",
+   "date_made": "1636",
+   "quote": "Looted by the Nazi authorities, after May 1940",
+   "url": "https://collections.artsmia.org/art/111619",
+   "found_by_word_scan": false
+  },
+  {
+   "museum": "mia",
+   "object_id": "9255",
+   "title": "Standing Female Nude, Study for Saint Bathilde",
+   "artist": "Jean-Auguste-Dominique Ingres",
+   "date_made": "1843–44",
+   "quote": "seized by the Nazis April 11, 1941",
+   "url": "https://collections.artsmia.org/art/9255",
+   "found_by_word_scan": true
+  }
+ ],
+ "seizure_check": [
+  {
+   "museum": "aic",
+   "object_id": "7122",
+   "title": "Seated Boy",
+   "artist": "Max Beckmann",
+   "date_made": "1918",
+   "quote": "sequestrated Aug. 28, 1937 by the Reichsministerium für Volksaufklärung und Propaganda, Berlin (EK 6173)",
+   "url": "https://www.artic.edu/artworks/7122",
+   "found_by_word_scan": false
+  }
+ ],
+ "method": {
+  "heldout_n": 60,
+  "label_agree": 56,
+  "label_agree_pct": 93.3,
+  "kappa": 0.821,
+  "definite_n": 16,
+  "definite_agree": 12,
+  "note": "Two ways of reading the text (a rule parser and Claude) fed the same timeline code. The agreement numbers measure how well the two readers agree; the answer key (below) checks the product label against a separate reading."
+ },
+ "validation": {
+  "reader_version": "round 2 (job 020); rules + prompt A frozen from round 1 + round 5 (job 050: Princeton + Mia samples, Princeton Nazi-era list check) + round 6 (job 060: targeted run, every work naming 1933-45 or a seizure word) + round 7 (job 070: Getty sample + seizure-word text scan)",
+  "heldout_all": {
+   "n": 90,
+   "agree": 86,
+   "pct": 95.6
+  },
+  "built_on_museums": [
+   "aic",
+   "cma",
+   "nga"
+  ],
+  "heldout_by_museum": {
+   "AIC": {
+    "n": 20,
+    "pct": 100
+   },
+   "CMA": {
+    "n": 20,
+    "pct": 95
+   },
+   "NGA": {
+    "n": 20,
+    "pct": 85
+   }
+  },
+  "third_pass_run": 4,
+  "answer_key": {
+   "n": 60,
+   "agree": 58,
+   "pct": 96.7,
+   "lo": 88.6,
+   "hi": 99.1,
+   "what_this_is": "AI+rules answer key: blind Opus labeller reading LABEL-RULES.md + text only, plus my own adjudication of every disagreement. NOT a human expert key.",
+   "sampling": "20 per museum, seeded, stratified by PRODUCT label (Has a gap 5, seizure 4, Fully documented 5, Can't tell 6; NGA has no seizure works), excluding round-1 dev/held-out works and museum-held-whole-window works. Because Has-a-gap works are over-sampled (they are the weakest label), overall accuracy here is a floor-ish estimate, not a population rate.",
+   "by_label": [
+    {
+     "label": "Has a gap",
+     "said": 16,
+     "agrees": 14
+    },
+    {
+     "label": "Fully documented",
+     "said": 17,
+     "agrees": 17
+    },
+    {
+     "label": "Mentions seizure or forced sale",
+     "said": 8,
+     "agrees": 8
+    },
+    {
+     "label": "Can't tell",
+     "said": 19,
+     "agrees": 19
+    }
+   ],
+   "by_museum": [
+    {
+     "museum": "AIC",
+     "n": 20,
+     "agree": 20
+    },
+    {
+     "museum": "CMA",
+     "n": 20,
+     "agree": 19
+    },
+    {
+     "museum": "NGA",
+     "n": 20,
+     "agree": 19
+    }
+   ],
+   "gap_years_identical": 13,
+   "gap_years_of": 13
+  },
+  "names": {
+   "works_with_match": 3111,
+   "verified_gap_works": 103,
+   "verified_gap_with_match": 3,
+   "hand_check": [
+    {
+     "what": "random matches, Rothschild names left out",
+     "n": 40,
+     "right": 37
+    },
+    {
+     "what": "random exact, initial and phrase matches, Rothschild included",
+     "n": 40,
+     "right": 39
+    },
+    {
+     "what": "random spelling-variant (fuzzy) matches",
+     "n": 20,
+     "right": 20
+    }
+   ]
+  },
+  "spend_usd": 152.45
+ },
+ "cma_flags": {
+  "gap_or_seizure_lo": 2.8,
+  "gap_or_seizure_hi": 6.6,
+  "not_flagged_n": 290,
+  "not_flagged_gap_or_seizure": 13,
+  "listed_by_museum": 470,
+  "listed_in_scope": 463,
+  "ai_checked": 463,
+  "gap_or_seizure": 20,
+  "cant_tell": 384,
+  "documented": 59
+ },
+ "museum_agreement": [
+  {
+   "slug": "rijks",
+   "n": 300,
+   "agree": 227,
+   "pct": 75.7,
+   "kappa": 0.51,
+   "note": "r2 random samples agreed ~93% (see stats.json); Rijks is lower because the reader was built on AIC/CMA/NGA text, not Rijks text",
+   "hand_corrected": 11
+  },
+  {
+   "slug": "puam",
+   "n": 300,
+   "agree": 253,
+   "pct": 84.3,
+   "kappa": 0.505,
+   "note": "",
+   "hand_corrected": 3
+  },
+  {
+   "slug": "mia",
+   "n": 300,
+   "agree": 281,
+   "pct": 93.7,
+   "kappa": 0.542,
+   "note": "",
+   "hand_corrected": 0
+  }
+ ],
+ "own_lists": [
+  {
+   "slug": "cma",
+   "list_name": "Cleveland's Nazi-era provenance research list",
+   "listed_by_museum": 470,
+   "listed_in_scope": 463,
+   "compare": {
+    "ai_checked": 463,
+    "gap_or_seizure": {
+     "k": 20,
+     "n": 463,
+     "pct": 4.3,
+     "lo": 2.8,
+     "hi": 6.6
+    },
+    "cant_tell": 384,
+    "documented": 59,
+    "read_all": null,
+    "versus": null
+   }
+  },
+  {
+   "slug": "puam",
+   "list_name": "Princeton's two Nazi-era lists (the museum's own package names)",
+   "listed_by_museum": 746,
+   "listed_in_scope": 689,
+   "compare": {
+    "ai_checked": 547,
+    "gap_or_seizure": {
+     "k": 14,
+     "n": 547,
+     "pct": 2.6,
+     "lo": 1.5,
+     "hi": 4.2
+    },
+    "cant_tell": 513,
+    "documented": 20,
+    "read_all": 689,
+    "versus": {
+     "n": 261,
+     "gap_or_seizure": {
+      "k": 5,
+      "n": 261,
+      "pct": 1.9,
+      "lo": 0.8,
+      "hi": 4.4
+     },
+     "diff_lo": -2.1,
+     "diff_hi": 2.7
+    }
+   }
+  }
+ ],
+ "other_museum_flags": [
+  {
+   "museum": "AIC",
+   "status": "no public per-object Nazi-era list or field found"
+  },
+  {
+   "museum": "NGA",
+   "status": "not retrieved: nga.gov pages answer automated requests with a Cloudflare challenge (HTTP 403). I did not bypass it."
+  },
+  {
+   "museum": "NEPIP",
+   "status": "nepip.org now redirects to an AAM archive page, no object list reachable"
+  }
+ ],
+ "prior_work": {
+  "source": "https://doi.org/10.5281/zenodo.15655528 (Mariani 2023, CC-BY 4.0)",
+  "records": 11392,
+  "in_our_aic_set": 11375,
+  "covers_in_scope": 5666
+ },
+ "ai_checked_total": 18039
+}

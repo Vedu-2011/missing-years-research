@@ -1,0 +1,9 @@
+# Expert feedback log — Missing Years
+
+| Who (role) | Date | What they said | Quote permission | What changed |
+|---|---|---|---|---|
+| A provenance researcher (no permission to name or quote) | December 2026, email | Glad that Missing Years says a gap is not proof. Matching names against public lists is useful, but common names and inconsistent spellings produce many false matches, so a person must confirm every match against the underlying records. | **NO.** Asked, not given. Paraphrase by role only: no name, no quote, nothing else about who they are. | Name matches show only as "a person should look closer", never as a finding. |
+| A museum professional (no permission to name or quote) | December 2026, email | Online records are incomplete, and research is ongoing. Museums do not share one machine-readable standard and each writes its records in its own way, so ask each museum about its own data. | **NO.** Asked, not given. Paraphrase by role only: no name, no quote, nothing else about who they are. | Not changed in the reader yet. Written into "What's next" in the Devpost draft. |
+| Professor Johanna Drucker, UCLA Graduate School of Education & Information Studies (**named: written permission, Dec 20 2026 8:32 AM PT**) | Dec 20 2026, email | "This is an impressive project, very sophisticated in terms of data, statistics, processing, and concept." "...the project falls squarely into the digital art history category." "Again, highly impressive and sophisticated. Bodes well for your future work." Said provenance AI is not her technical area. | **YES**, in writing ("You have my permission to cite the email"). Quote only her own words; say it is not a review of the labels. | Added her quote to the Devpost write-up. /experts page still to add (fix job). |
+
+Source: docs/PLAN.md, "Expert feedback". (Root rule asks for docs/FEEDBACK.md; kept here because this job could only touch docs/story/. The planner can move it.)
